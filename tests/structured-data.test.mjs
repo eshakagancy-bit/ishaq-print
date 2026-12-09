@@ -4,6 +4,7 @@ import test from "node:test";
 import {
   LOCAL_BUSINESS_ID,
   ORGANIZATION_ID,
+  buildBlogPostingStructuredData,
   buildBreadcrumbStructuredData,
   buildHomeStructuredData,
   buildProductStructuredData,
@@ -101,6 +102,24 @@ test("BreadcrumbList uses absolute URLs", () => {
 test("JSON-LD serialization escapes HTML-significant opening brackets", () => {
   assert.equal(serializeStructuredData({ value: "</script>" }).includes("</script>"), false);
   assert.match(serializeStructuredData({ value: "</script>" }), /\\u003c\/script>/);
+});
+
+test("BlogPosting uses the article canonical, eligible cover and authored data with safe serialization", () => {
+  const path = "/blog/" + encodeURIComponent("اختيار-طابعة-wf-c5390");
+  const title = "اختيار طابعة WF-C5390 </script>";
+  const posting = buildBlogPostingStructuredData({ title, path, description: "ملخص تجريبي", image: "/api/blog/media/id/original",
+    author: "فريق وكالة إسحاق", published: "2026-12-01T09:00:00Z", modified: "2026-12-08T12:00:00Z" });
+  assert.equal(posting["@type"], "BlogPosting");
+  assert.equal(posting.url, new URL(path, ORGANIZATION_ID).href);
+  assert.equal(posting.mainEntityOfPage, posting.url);
+  assert.deepEqual(posting.author, { "@type": "Organization", name: "فريق وكالة إسحاق" });
+  assert.equal(posting.publisher["@id"], ORGANIZATION_ID);
+  assert.equal(posting.datePublished, "2026-12-01T09:00:00Z");
+  assert.equal(posting.dateModified, "2026-12-08T12:00:00Z");
+  assert.deepEqual(posting.image, [new URL("/api/blog/media/id/original", ORGANIZATION_ID).href]);
+  const output = serializeStructuredData([posting, buildBreadcrumbStructuredData([{ name: title, path }])]);
+  assert.equal(output.includes("</script>"), false);
+  assert.equal(JSON.parse(output)[0].headline, title);
 });
 
 test("all product detail pages emit Product and Breadcrumb JSON-LD", () => {

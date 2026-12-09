@@ -1,3 +1,4 @@
+import StorefrontBlogArticles from "../../storefront-blog-articles";
 import type { Metadata } from "next";
 import Image from "../../storefront-image";
 import Link from "next/link";
@@ -145,7 +146,8 @@ export default async function PrinterDetailsPage({ params, searchParams }: PageP
         {pageContent?.faq.some((item) => item.question) ? <section id="faq"><h2>الأسئلة الشائعة</h2><div className="printer-faq">{pageContent.faq.filter((item) => item.question).map((item, index) => <details key={`${item.question}-${index}`}><summary>{item.question}</summary>{item.answer && <p>{item.answer}</p>}</details>)}</div></section> : null}
         {similarProducts.length > 0 && <section id="similar-products"><h2>منتجات مشابهة</h2><div className="similar-printers">{similarProducts.map((printer) => <Link href={`/printers/${getPrinterSlug(printer)}`} key={printer.id}><Image src={printer.image || "/brand/eshak-logo.png"} alt={printer.name} width={320} height={230} sizes="(max-width: 600px) 82vw, 240px" /><b>{printer.name}</b><span>{getPrinterCategoryLabel(printer.printerCategory)}</span></Link>)}</div></section>}
       </div>
-      <CartDrawerOverlay/>
+      <StorefrontBlogArticles target={product.id} />
+    <CartDrawerOverlay/>
       <StorefrontFooter settings={settings} />
     </main></>
   );

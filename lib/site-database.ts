@@ -610,6 +610,26 @@ export async function getProductById(id: number) {
   });
 }
 
+export async function getPublicProductsByIds(ids: readonly number[]) {
+  if (!ids.length) return [];
+  const products = await withDatabaseRetry(async () => {
+    const result = await getSupabaseAdmin().from("products").select(PRODUCT_SELECT)
+      .in("id", ids).in("category", PUBLIC_ENABLED_CATEGORIES.flatMap(storedCategories));
+    databaseError("تعذّر تحميل المنتجات", result.error);
+    return new Map(((result.data ?? []) as ProductRow[]).map((row) => [row.id, productFromRow(row)]));
+  });
+  return ids.flatMap((id) => {
+    const product = products.get(id);
+    if (!product) return [];
+    const models = product.models ?? [];
+    if (models.length && !models.some((model) => {
+      if (!model.isActive || model.availability === "out_of_stock") return false;
+      return !model.variants?.length || model.variants.some((variant) => variant.isActive && variant.availability !== "out_of_stock");
+    })) return [];
+    return [product];
+  });
+}
+
 export async function replaceSiteData(settings: SiteSettings, products: StoredProduct[]) {
   const client = getSupabaseAdmin();
   const result = await client.rpc("replace_site_data", {

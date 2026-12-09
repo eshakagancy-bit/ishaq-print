@@ -1,3 +1,4 @@
+import StorefrontBlogArticles from "../storefront-blog-articles";
 import { notFound } from "next/navigation";
 import { getCategoryData } from "../../lib/site-database";
 import CategoryProductsClient from "../category-products-client";
@@ -15,5 +16,5 @@ export const dynamic = "force-dynamic";
 export default async function LaserInksPage() {
   if (!isPublicCategoryEnabled("laser_inks")) notFound();
   const data = await getCategoryData("laser_inks");
-  return <CategoryProductsClient category="laser_inks" products={data.products} settings={data.settings} />;
+  return <CategoryProductsClient category="laser_inks" products={data.products} settings={data.settings} relatedArticles={<StorefrontBlogArticles target="laser_inks" />} />;
 }

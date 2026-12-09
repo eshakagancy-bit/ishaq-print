@@ -18,6 +18,8 @@ import QuickViewModal from "./quick-view-modal";
 import { productPriceLabel } from "./product-commerce";
 import StorefrontFooter from "./storefront-footer";
 import PublicSearchControl from "./global-search-drawer";
+import BlogLink from "./blog/blog-link";
+import type { ReactNode } from "react";
 import { CartDrawerOverlay, CartHeaderButton } from "./order-cart-ui";
 import ProductCardCartButton from "./product-card-cart-button";
 import PublicTopBar from "./public-topbar";
@@ -45,7 +47,9 @@ function filterProductsByCurrentFields(products: StoredProduct[], normalizedQuer
   return products.filter((product) => `${product.name} ${product.family} ${product.description}`.toLocaleLowerCase("ar").includes(normalizedQuery));
 }
 
-export default function CategoryProductsClient({ category, products, settings }: { category: PublicEnabledCategory; products: StoredProduct[]; settings: SiteSettings }) {
+export default function CategoryProductsClient({ category, products, settings, relatedArticles }: {
+  category: PublicEnabledCategory; products: StoredProduct[]; settings: SiteSettings; relatedArticles?: ReactNode;
+}) {
   const router = useRouter();
   const [query, setQuery] = useState("");
   const [favorites, setFavorites] = useState<number[]>([]);
@@ -85,7 +89,7 @@ export default function CategoryProductsClient({ category, products, settings }:
 
   return <main id="main-content" tabIndex={-1} className="category-products-page" data-category={category} dir="rtl">
     <PublicTopBar settings={settings}/>
-    <header className="category-products-header"><div className="container"><Link className="collection-brand" href="/" aria-label="وكالة إسحاق العالمية"><Image src="/brand/eshak-logo.png" alt="وكالة إسحاق العالمية" width={160} height={70} sizes="160px" loading="eager" fetchPriority="low" /></Link><nav aria-label="التنقل الرئيسي"><Link href="/">الرئيسية</Link><Link href="/categories">الفئات</Link><Link href="/printers">الطابعات</Link><Link href="/inks">الأحبار</Link><Link href="/papers">الأوراق</Link></nav><div className="collection-header-actions"><CartHeaderButton compact/><PublicSearchControl/><Link href="/?favorites=1" aria-label={`المفضلة، ${favorites.length} منتجات`}>المفضلة <b>{favorites.length}</b></Link></div></div></header>
+    <header className="category-products-header"><div className="container"><Link className="collection-brand" href="/" aria-label="وكالة إسحاق العالمية"><Image src="/brand/eshak-logo.png" alt="وكالة إسحاق العالمية" width={160} height={70} sizes="160px" loading="eager" fetchPriority="low" /></Link><nav aria-label="التنقل الرئيسي"><Link href="/">الرئيسية</Link><Link href="/categories">الفئات</Link><Link href="/printers">الطابعات</Link><Link href="/inks">الأحبار</Link><Link href="/papers">الأوراق</Link><BlogLink href="/blog">المدونة</BlogLink></nav><div className="collection-header-actions"><CartHeaderButton compact/><PublicSearchControl/><Link href="/?favorites=1" aria-label={`المفضلة، ${favorites.length} منتجات`}>المفضلة <b>{favorites.length}</b></Link></div></div></header>
     <section className="container category-products-content">
       <nav className="collection-breadcrumb" aria-label="مسار الصفحة"><Link href="/">الرئيسية</Link><span aria-hidden="true">/</span><b>{categoryLabels[category]}</b></nav>
       <div className="category-products-title"><div><span>مجموعة المنتجات</span><h1>{categoryLabels[category]}</h1></div></div>
@@ -100,6 +104,7 @@ export default function CategoryProductsClient({ category, products, settings }:
         </article>;
       })}</div> : <div className="empty-state"><b>{query.trim() ? "لا توجد نتائج مطابقة" : `لا توجد منتجات في ${categoryLabels[category]} حاليًا`}</b><p>{query.trim() ? "جرّب البحث باسم آخر." : "يمكنك العودة لاحقًا أو التواصل معنا لمعرفة المتوفر."}</p></div>}
     </section>
+    {relatedArticles}
     <StorefrontFooter settings={settings} />
     <CartDrawerOverlay/>
     {selected && <QuickViewModal id={selected.id} title={displayName(selected)} categoryLabel={categoryLabels[category]} family={selected.family} badge={selected.badge} availabilityLabel={category === "papers" ? getPaperAvailabilityLabel(selected) : null} description={selected.description} price={isLaserInkCategory(selected.category) ? undefined : selected.price} images={selected.images?.length ? selected.images : selected.paperSpecifications?.images?.length ? selected.paperSpecifications.images : selected.inkSpecifications?.images?.length ? selected.inkSpecifications.images : [selected.image]} rows={selectedRows} detailsHref={`/${isInkCategory(selected.category) ? "inks" : category}/${productSlug(selected)}`} models={selected.models} whatsappHref={whatsappLink(category, selected)} whatsappLabel="اعرف السعر والتوفر" trigger={quickViewTrigger} onClose={closeQuickView} />}

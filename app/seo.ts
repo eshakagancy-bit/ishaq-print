@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_NAME, SITE_URL } from "./seo-constants.js";
+import { SITE_NAME } from "./seo-constants.js";
 
 export { SITE_NAME, SITE_URL } from "./seo-constants.js";
 export const DEFAULT_SOCIAL_IMAGE = "/brand/eshak-logo.png";

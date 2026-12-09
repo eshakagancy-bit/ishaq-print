@@ -15,8 +15,12 @@ export const contentSecurityPolicy = [
 ].join("; ");
 
 export function getSecurityHeaders(environment = process.env.NODE_ENV) {
+  const analytics = /^G-[A-Z0-9]{4,20}$/.test(process.env.NEXT_PUBLIC_BLOG_GA_ID ?? "");
+  const policy = analytics ? contentSecurityPolicy
+    .replace("script-src 'self' 'unsafe-inline'", "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com")
+    .replace("connect-src 'self'", "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com") : contentSecurityPolicy;
   return [
-    { key: "Content-Security-Policy", value: contentSecurityPolicy },
+    { key: "Content-Security-Policy", value: policy },
     { key: "X-Content-Type-Options", value: "nosniff" },
     { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
     ...(environment === "production"

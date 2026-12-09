@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "printers",
+    "name": "الطابعات",
+    "active": true,
+    "catalogCategory": "printers"
+  },
+  {
+    "slug": "inks",
+    "name": "الأحبار",
+    "active": true,
+    "catalogCategory": "inks"
+  },
+  {
+    "slug": "laser-toner",
+    "name": "أحبار الليزر",
+    "active": true,
+    "catalogCategory": "laser_inks"
+  },
+  {
+    "slug": "printing-paper",
+    "name": "ورق الطباعة",
+    "active": true,
+    "catalogCategory": "papers"
+  },
+  {
+    "slug": "maintenance",
+    "name": "الصيانة",
+    "active": true,
+    "catalogCategory": null
+  },
+  {
+    "slug": "comparisons",
+    "name": "المقارنات",
+    "active": true,
+    "catalogCategory": null
+  },
+  {
+    "slug": "buying-guides",
+    "name": "أدلة الشراء",
+    "active": true,
+    "catalogCategory": null
+  },
+  {
+    "slug": "tips",
+    "name": "النصائح",
+    "active": true,
+    "catalogCategory": null
+  }
+]

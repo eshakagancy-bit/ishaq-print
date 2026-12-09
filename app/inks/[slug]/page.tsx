@@ -1,3 +1,4 @@
+import StorefrontBlogArticles from "../../storefront-blog-articles";
 import type { Metadata } from "next";
 import Image from "../../storefront-image";
 import Link from "next/link";
@@ -97,5 +98,6 @@ export default async function InkDetailsPage({ params, searchParams }: PageProps
       {specifications?.uses.length ? <section id="uses"><h2>الاستخدامات المناسبة</h2><div className="printer-content-cards">{specifications.uses.map((item, index) => <article key={`${item}-${index}`}><p>{item}</p></article>)}</div></section> : null}
       {laserInk && activeModels.length > 0 ? <section id="compatible-models" aria-labelledby="compatible-models-title"><h2 id="compatible-models-title">موديلات أحبار الليزر والتوافق</h2><div className="printer-content-cards">{activeModels.map((model) => <article key={model.id ?? model.model}><h3 dir="ltr">{model.model}</h3>{model.partNumber?.trim() ? <p>Part Number: <b dir="ltr">{model.partNumber}</b></p> : null}{model.compatibility?.trim() ? <p>التوافق: {model.compatibility}</p> : null}</article>)}</div></section> : null}
     </div>
+    <StorefrontBlogArticles target={product.id} />
     <CartDrawerOverlay/><StorefrontFooter settings={settings} /></main></>;
 }

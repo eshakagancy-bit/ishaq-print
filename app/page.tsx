@@ -1,6 +1,7 @@
 import { getHeroData, getHomeData } from "../lib/site-database";
 import { applyDefaultHeroCategoriesCta } from "./hero-cta";
 import HomeClient from "./home-client";
+import StorefrontBlogArticles from "./storefront-blog-articles";
 import { isPublicCategoryEnabled, isPublicCategoryUrl } from "./public-categories";
 import {
   defaultHeroSettings,
@@ -33,6 +34,7 @@ export default async function Home() {
       initialProducts={siteData.products.filter((product) => isPublicCategoryEnabled(product.category))}
       initialHeroSlides={publicHeroSlides.length ? publicHeroSlides : fallbackHeroSlides}
       initialHeroSettings={heroData.settings}
+      latestArticles={<StorefrontBlogArticles />}
     />
   </>;
 }

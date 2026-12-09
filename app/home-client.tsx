@@ -47,6 +47,8 @@ import { announceHeaderDrawer, HEADER_DRAWER_EVENT, type HeaderDrawerName } from
 import ProductCardCartButton from "./product-card-cart-button";
 import ProductModelChips from "./product-model-chips";
 import SearchResultModelMatches from "./search-result-model-matches";
+import StorefrontSearchResults, { STOREFRONT_PRODUCT_RESULT_LIMIT } from "./storefront-search-results";
+import BlogLink from "./blog/blog-link";
 import StorefrontCategoryLinks, { STOREFRONT_CATEGORY_ORDER } from "./storefront-category-links";
 import { isInkCategory } from "./laser-inks";
 import { getProductDetailsHref } from "./product-details-href";
@@ -86,6 +88,7 @@ type HomeClientProps = {
   initialHeroSlides: HeroSlide[];
   initialHeroSettings: HeroSettings;
   initialPage?: "home" | "maintenance";
+  latestArticles?: ReactNode;
 };
 
 type MobileNavSection = "home" | "categories" | "search" | "contact";
@@ -318,6 +321,7 @@ export default function HomeClient({
   initialHeroSlides,
   initialHeroSettings,
   initialPage = "home",
+  latestArticles,
 }: HomeClientProps) {
   const [settings] = useState<SiteSettings>(() => {
     const nextSettings = { ...defaultSiteSettings, ...initialSettings };
@@ -389,7 +393,6 @@ export default function HomeClient({
     window.addEventListener(HEADER_DRAWER_EVENT, closeForCart);
     return () => window.removeEventListener(HEADER_DRAWER_EVENT, closeForCart);
   }, []);
-  const normalizedSearchQuery = searchQuery.trim();
   const matchingSearchProducts = useMemo(() => searchProductResults(
     products,
     searchQuery,
@@ -818,6 +821,7 @@ export default function HomeClient({
           <nav className="drawer-nav" aria-label="قائمة الموقع">
             {usesRouteNavigation ? <Link href="/" onClick={() => setActiveHeaderDrawer("closed")}><DrawerIcon name="home"/><span>الرئيسية</span></Link> : <a href="#home" onClick={(event) => { event.preventDefault(); openHomeView(); }}><DrawerIcon name="home"/><span>الرئيسية</span></a>}
             <Link href="/categories" onClick={() => setActiveHeaderDrawer("closed")}><DrawerIcon name="grid"/><span>جميع المنتجات</span></Link>
+            <BlogLink href="/blog" onClick={() => setActiveHeaderDrawer("closed")}><DrawerIcon name="link"/><span>المدونة</span></BlogLink>
             <button type="button" onClick={openWishlist}><DrawerIcon name="heart"/><span>قائمة الرغبات</span>{favorites.length > 0 && <b>{favorites.length}</b>}</button>
             <button type="button" onClick={openSearch}><DrawerIcon name="search"/><span>البحث</span></button>
             <a href={generalWaLink(settings.generalWhatsapp)} target="_blank" rel="noreferrer" onClick={() => setActiveHeaderDrawer("closed")}><DrawerIcon name="headset"/><span>استشارات ومبيعات</span></a>
@@ -847,11 +851,11 @@ export default function HomeClient({
             <h2 id="search-drawer-title">ابحث في موقعنا</h2>
           </div>
           <div className="search-drawer-controls">
-            <label className="search-scope-field" htmlFor="global-search-scope"><span>نطاق البحث</span><select id="global-search-scope" value={searchScope} onChange={(event) => setSearchScope(event.target.value as ProductSearchScope)}><option value="all">جميع الفئات</option><option value="printers">الطابعات</option><option value="inks">الأحبار</option><option value="papers">الأوراق</option></select></label>
-            <label className="global-search-field" htmlFor="global-search-input"><span className="sr-only">البحث عن منتج</span><input ref={searchInputRef} id="global-search-input" type="search" dir="auto" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} placeholder="ابحث عن منتج..." autoComplete="off"/><DrawerIcon name="search"/>{searchQuery && <button type="button" onClick={() => setSearchQuery("")} aria-label="مسح البحث"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button>}</label>
+            <label className="search-scope-field" htmlFor="global-search-scope"><span>فئات المنتجات</span><select id="global-search-scope" value={searchScope} onChange={(event) => setSearchScope(event.target.value as ProductSearchScope)}><option value="all">جميع الفئات</option><option value="printers">الطابعات</option><option value="inks">الأحبار</option><option value="papers">الأوراق</option></select></label>
+            <label className="global-search-field" htmlFor="global-search-input"><span className="sr-only">البحث عن منتج أو مقال</span><input ref={searchInputRef} id="global-search-input" type="search" dir="auto" value={searchQuery} onChange={(event) => setSearchQuery(event.target.value)} placeholder="ابحث عن منتج أو مقال…" maxLength={100} autoComplete="off"/><DrawerIcon name="search"/>{searchQuery && <button type="button" onClick={() => setSearchQuery("")} aria-label="مسح البحث"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button>}</label>
           </div>
-          <div className="search-drawer-results" aria-live="polite">
-            {!normalizedSearchQuery ? <div className="search-drawer-state"><DrawerIcon name="search"/><p>ابدأ بالبحث عن منتج</p><span>ابحث بالاسم أو الموديل أو النوع.</span></div> : matchingSearchProducts.length ? <><p className="search-result-count">{matchingSearchProducts.length} {matchingSearchProducts.length === 1 ? "نتيجة" : "نتائج"}</p><div className="search-results-list">{matchingSearchProducts.map((result) => {
+          <StorefrontSearchResults open={searchOpen} query={searchQuery} productCount={searchQuery.trim() ? matchingSearchProducts.length : 0}>
+            {matchingSearchProducts.slice(0, STOREFRONT_PRODUCT_RESULT_LIMIT).map((result) => {
               const product = result.product;
               const href = getProductDetailsHref(product);
               const name = getProductDisplayName(product);
@@ -859,8 +863,8 @@ export default function HomeClient({
                 <Link href={href} className="search-result-item" onClick={() => setActiveHeaderDrawer("closed")}><span className="search-result-image"><Image src={imageSrcOrFallback(product.image)} alt="" width={88} height={88} sizes="72px" draggable={false}/></span><span className="search-result-copy"><strong dir="auto">{name}</strong><small dir="auto">{getHomeProductCategoryLine(product)}</small></span><svg className="search-result-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></Link>
                 {product.inkSpecifications?.colorMode ? <SearchResultModelMatches matches={result.matchedModels} productHref={href} productName={name} query={searchQuery} onNavigate={() => setActiveHeaderDrawer("closed")}/> : null}
               </article>;
-            })}</div></> : <div className="search-drawer-state no-results" role="status"><h3>لا توجد نتائج مطابقة</h3><p>جرّب كلمة بحث أخرى أو اختر فئة مختلفة.</p></div>}
-          </div>
+            })}
+          </StorefrontSearchResults>
         </aside>
       </div>
 
@@ -940,6 +944,8 @@ export default function HomeClient({
       </div></section>
 
       </>}
+
+      {pageView === "home" && latestArticles}
 
       {pageView === "maintenance" && <div className="maintenance-page">
         <section className="maintenance-page-hero" aria-labelledby="maintenance-page-title">

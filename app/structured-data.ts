@@ -144,6 +144,30 @@ export function buildBreadcrumbStructuredData(items: BreadcrumbItem[]): JsonLdOb
   };
 }
 
+export function buildBlogPostingStructuredData(article: {
+  title: string; description: string; path: string; image?: string;
+  author: string; published: string; modified: string;
+}): JsonLdObject {
+  const url = absoluteSiteUrl(article.path);
+  const authorType = article.author === SITE_NAME || /^فريق\s/u.test(article.author) ? "Organization" : "Person";
+  return compactObject([
+    ["@context", "https://schema.org"],
+    ["@type", "BlogPosting"],
+    ["@id", `${url}#article`],
+    ["url", url],
+    ["mainEntityOfPage", url],
+    ["headline", article.title],
+    ["description", article.description],
+    ["image", article.image ? [absoluteSiteUrl(article.image)] : undefined],
+    ["datePublished", article.published],
+    ["dateModified", article.modified],
+    ["inLanguage", "ar"],
+    ["author", { "@type": authorType, name: article.author }],
+    ["publisher", { "@type": "Organization", "@id": ORGANIZATION_ID, name: SITE_NAME, url: SITE_URL,
+      logo: { "@type": "ImageObject", url: absoluteSiteUrl("/brand/eshak-logo.png") } }],
+  ]);
+}
+
 export function serializeStructuredData(data: JsonLdObject | JsonLdObject[]) {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }

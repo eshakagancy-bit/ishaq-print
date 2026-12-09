@@ -1,3 +1,4 @@
+import StorefrontBlogArticles from "../storefront-blog-articles";
 import { notFound } from "next/navigation";
 import { getCategoryData } from "../../lib/site-database";
 import CategoryProductsClient from "../category-products-client";
@@ -14,5 +15,5 @@ export const dynamic = "force-dynamic";
 export default async function PapersPage() {
   if (!isPublicCategoryEnabled("papers")) notFound();
   const data = await getCategoryData("papers");
-  return <CategoryProductsClient category="papers" products={data.products} settings={data.settings} />;
+  return <CategoryProductsClient category="papers" products={data.products} settings={data.settings} relatedArticles={<StorefrontBlogArticles target="papers" />} />;
 }

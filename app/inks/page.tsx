@@ -1,3 +1,4 @@
+import StorefrontBlogArticles from "../storefront-blog-articles";
 import { notFound } from "next/navigation";
 import { getCategoryData } from "../../lib/site-database";
 import CategoryProductsClient from "../category-products-client";
@@ -14,5 +15,5 @@ export const dynamic = "force-dynamic";
 export default async function InksPage() {
   if (!isPublicCategoryEnabled("inks")) notFound();
   const data = await getCategoryData("inks");
-  return <CategoryProductsClient category="inks" products={data.products} settings={data.settings} />;
+  return <CategoryProductsClient category="inks" products={data.products} settings={data.settings} relatedArticles={<StorefrontBlogArticles target="inks" />} />;
 }

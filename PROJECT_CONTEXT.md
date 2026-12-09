@@ -166,6 +166,10 @@ eshak-global-agency-vercel/
   - طلب تعديل المنتج (`PATCH /api/site`) يتطلب مصفوفة `models` كاملة حتى إن لم تتغير. القائمة الفارغة تعني المسح الصريح؛ حذف الحقل أو إرساله بقيمة غير صالحة يُرفض قبل الوصول لقاعدة البيانات.
 - `replace_product_models(p_product_id bigint, p_models jsonb)`
 
+### مصدر المدوّنة وإدارة المحتوى
+
+تقرأ المدوّنة JSON محلياً من `content/blog/articles.json` و`content/blog/categories.json` عبر `lib/blog-public.ts`. تُولّد صفحات المقالات المعتمدة مسبقاً وتُجدّد دورياً لقراءة الكتالوج والإعدادات. لا تستدعي المدوّنة عقود Supabase الخاصة بالمقالات في هذا الإصدار. تبقى لوحة إدارة المتجر على مساراتها، وتُدار مسودات المقالات من فرع Git محلي. [إدارة المحتوى المحلي](docs/blog/LOCAL_CONTENT.md) · [سجل الإصدار](docs/blog/RELEASE_CHECKLIST.md)
+
 ---
 
 ## 6. نظام المصادقة والأمان (Authentication & Security)

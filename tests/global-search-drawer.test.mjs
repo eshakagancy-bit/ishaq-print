@@ -46,11 +46,11 @@ test("search uses real loaded products and normalized name, brand, type and cate
 });
 
 test("search results remain compact semantic links with states and complete focus handling", async () => {
-  const home = await read("app/home-client.tsx");
+  const [home, results] = await Promise.all([read("app/home-client.tsx"), read("app/storefront-search-results.tsx")]);
   assert.match(home, /href=\{href\} className="search-result-item"/);
   assert.match(home, /getHomeProductCategoryLine\(product\)/);
-  assert.match(home, /ابدأ بالبحث عن منتج/);
-  assert.match(home, /لا توجد نتائج مطابقة/);
+  assert.match(results, /ابدأ بالبحث عن منتج أو مقال/);
+  assert.match(results, /لا توجد نتائج مطابقة/);
   assert.match(home, /searchInputRef\.current\?\.focus\(\)/);
   assert.match(home, /if \(event\.key === "Escape"\)/);
   assert.match(home, /searchButton\?\.focus\(\)/);

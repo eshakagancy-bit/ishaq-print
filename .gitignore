@@ -41,3 +41,8 @@ test-artifacts/
 # typescript
 next-env.d.ts
 *.tsbuildinfo
+
+# Unpublished blog content and editorial packages belong to local Git only.
+/content/blog/drafts/
+/docs/blog/editorial/phase-11b/
+/docs/blog/editorial/phase-11c/
