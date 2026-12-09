@@ -1,1 +1,6305 @@
-[]
+[
+  {
+    "slug": "epson-l8050-guide",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-01-epson-l8050-guide",
+      "title": "دليل شراء طابعة EPSON L8050 في اليمن",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "printers",
+      "excerpt": "تعرف على استخدامات L8050 في طباعة الصور، ومزاياها وحدودها، وكيف تختار الورق والحبر وتحسب تكلفة الصورة قبل الشراء.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كنت تدير استوديو تصوير أو مشروعاً منزلياً لإنتاج الصور، فقد تكون طابعة EPSON EcoTank L8050 خياراً مناسباً عندما تتركز طلباتك على المقاسات الصغيرة وحتى A4. لكن الاختيار لا يعتمد على عدد الألوان وحده؛ فحجم المطبوعات والورق ونوع العمل وتكاليف التشغيل عوامل تستحق الدراسة قبل دفع ثمن الجهاز."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ما الذي تقدمه L8050؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تقدم إبسون في صفحتها الإقليمية هذا الموديل كطابعة صور نافثة للحبر بستة ألوان من نوع Dye، وبمقاس يصل إلى A4. تدعم الطباعة بلا إطار ضمن المقاسات المعتمدة، وتتيح الطباعة على الوجهين يدوياً. وهي موجهة للطباعة وليست جهازاً متعدد الوظائف للمسح والنسخ."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "العنصر"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "المواصفة أو الدلالة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "أقصى مقاس للصور"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "A4"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "نظام الحبر"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "خزانات بستة ألوان Dye"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الطباعة بلا إطار"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مدعومة وفق الوسائط والمقاسات المحددة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الطباعة المزدوجة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "يدوية"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الاستخدام الأساسي"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الصور والمطبوعات الملونة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لمن تناسب هذه الطابعة؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تناسب المصور الذي يحتاج إلى تسليم صور عائلية أو مطبوعات صغيرة، وصاحب متجر الهدايا الذي يريد إنتاج صور على وسائط معتمدة، والمستخدم المنزلي الذي يولي الصور أهمية أكبر من وظائف المستندات. أما من يحتاج إلى ملصقات كبيرة أو مسح عقود بصورة متكررة فعليه مقارنة جهاز أكبر أو جهاز متعدد الوظائف."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قبل شراء ورق الصور"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "حدد المقاس الأكثر طلباً، ثم اختر تشطيباً لامعاً أو مطفياً بحسب طريقة عرض الصور. اقرأ مواصفات الورق ومسار التغذية المسموح به، ولا تفترض أن كل ورق سميك صالح للطابعة. اطبع صورة اختبار واحدة قبل بدء طلبية كاملة، وافحص تدرج الألوان والتفاصيل في المناطق الداكنة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "احسب تكلفة الصورة الفعلية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "سجل تكلفة الحبر والورق المستهلكين وعدد الصور المقبولة، وأضف تكلفة العينات المرفوضة والصيانة عند حساب ربحية المشروع. لا تقسّم ثمن الحبر على رقم إنتاجية معلن وتتعامل معه كضمان؛ إذ يختلف الاستهلاك حسب الصورة والإعدادات وتكرار التشغيل. كما يستهلك الإعداد الأولي جزءاً من الحبر."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ما الذي تتحقق منه عند الشراء في اليمن؟"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "رقم الموديل الكامل ومواصفات النسخة التي يعرضها البائع."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "رقم عبوة الحبر الملائمة لكل لون وتوفرها الفعلي."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "المقاسات والوسائط المعتمدة وشروط استخدام أي ملحق خاص."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "شروط الضمان والصيانة وتكلفة المواد الاستهلاكية محلياً."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "إمكانية تجربة صورة من ملفاتك قبل اتخاذ القرار."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "أسئلة شائعة"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هل تناسب L8050 صور A3؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا، إذا كان هذا المقاس ضرورياً لطلباتك فادرس L18050 أو جهازاً آخر يدعم المقاس المطلوب."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هل تكفي ستة ألوان لضمان تطابق الصورة مع الشاشة؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا. يتأثر الناتج بالملف ومعايرة الشاشة ونوع الورق وإعدادات إدارة الألوان. لذلك يظل اختبار المطبوعات ضرورياً."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الخطوة التالية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تواصل مع فريق مبيعات وكالة إسحاق العالمية واذكر المقاسات التي تطبعها وعدد الصور المتوقع ونوع الورق. بهذه المعلومات يمكن مناقشة الجهاز والمواد المناسبة والتحقق من العرض المتاح دون افتراض سعر أو مخزون مسبق."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L8050",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/printers/ecotank/home-photo/ecotank-photo-l8050-c11ck37403"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — ink108",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson.eu/en_EU/products/ink-and-paper/ink-consumables/108-ecotank-black-ink-bottle/p/37265"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — color",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://corporate.epson/en/technology/overview/printer-inkjet/color-control.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "productIds": [
+        "1784644237712"
+      ],
+      "cover": {
+        "assetId": "8333f370-2119-48c4-9ae1-a8e13690697e",
+        "alt": "EPSON EcoTank L8050"
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false,
+    "images": [
+      {
+        "assetId": "8333f370-2119-48c4-9ae1-a8e13690697e",
+        "path": "/blog-images/epson-l8050.webp",
+        "alt": "EPSON EcoTank L8050",
+        "width": 1000,
+        "height": 736
+      }
+    ]
+  },
+  {
+    "slug": "epson-office-printers",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-02-epson-office-printers",
+      "title": "دليل اختيار طابعات إبسون للشركات والمكاتب",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "printers",
+      "excerpt": "دليل عملي لمقارنة احتياجات المكاتب من الطباعة والنسخ والمسح والشبكات، مع أمثلة من طابعات EPSON EcoTank.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختيار طابعة للمكتب قرار يؤثر في وقت الموظفين وتكلفة المستندات اليومية. قد تعمل طابعة منزلية بصورة جيدة في مكتب صغير، لكنها تصبح غير ملائمة عندما تتراكم ملفات المسح أو يحتاج عدة موظفين إلى استخدامها معاً. ابدأ بوصف سير العمل قبل مقارنة الموديلات."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "حدد حجم العمل الحقيقي"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "راجع عدد الصفحات التي تنتجها خلال شهر نموذجي، ونسبة المستندات الملونة، وعدد المستخدمين، وأطول مهمة طباعة معتادة. فرّق بين عدد الصفحات وعدد أوراق المستندات؛ فقد تحتوي ورقة واحدة على وجهين يحتاجان إلى مسح أو طباعة."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كان العمل موسمياً، ضع في الحسبان أوقات الذروة مثل إعداد التقارير أو الاختبارات. لا تعتمد على متوسط الشهر وحده، لأن الجهاز الذي ينجز المهام العادية قد يؤخر العمل عند تزامن الطلبات."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ثلاثة أمثلة من EcoTank"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الموديل"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "وظيفة أو ميزة بارزة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "حالة الاستخدام المحتملة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L4260"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "طباعة ونسخ ومسح، وطباعة مزدوجة تلقائية"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مكتب صغير يعتمد A4"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L6270"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "متعدد الوظائف مع مغذٍ تلقائي وطباعة مزدوجة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "فريق يتعامل مع مستندات متكررة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L15150"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "طباعة A3+ ووظائف مكتبية متعددة تشمل الفاكس"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "أعمال تحتاج مقاسات أكبر"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هذه أمثلة من صفحات الشركة الإقليمية، وليست ترتيباً لأفضل الأجهزة أو تأكيداً لتوفرها في المتجر. راجع المقاس المدعوم لكل وظيفة على حدة، ولا تستنتج من دعم الطباعة A3+ أن جميع وظائف المسح والنسخ والطباعة المزدوجة تعمل بهذا المقاس."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اتصال الطابعة وإدارة العمل"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قد يكون اتصال Wi-Fi كافياً لمكتب صغير، بينما يستفيد فريق أكبر من الاتصال السلكي عندما يدعمه الموديل. حدد مكان الجهاز وتغطية الشبكة وطريقة إضافة الطابعة للحواسيب. ضع سياسة وصول مناسبة إذا كانت المستندات تحتوي معلومات مالية أو بيانات عملاء."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المغذي التلقائي أم سطح المسح؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يقلل مغذي المستندات التلقائي ADF الحاجة إلى وضع كل ورقة يدوياً. لكنه لا يعني بالضرورة المسح على الوجهين. تحقق من هذه الوظيفة تحديداً إذا كان فريقك يحوّل عقوداً طويلة إلى ملفات رقمية."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قارن تكلفة التشغيل لا ثمن الجهاز فقط"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "احسب الحبر والورق والصيانة ووقت الموظفين الذي تستغرقه المهام. اطلب تجربة لطباعة مستند يشبه مستندات العمل اليومية. وقارن السرعات تحت ظروف اختبار متكافئة، لا بين وضع المسودة في جهاز ووضع الجودة العادية في جهاز آخر."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قائمة الشراء للمكتب"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "عدد الموظفين الذين سيشاركون الطابعة."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "مقاسات الطباعة والمسح المطلوبة."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "ضرورة الطباعة أو المسح المزدوج تلقائياً."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "نوع الشبكة ومساحة تركيب الجهاز."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "المواد الاستهلاكية وخطة الصيانة."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "استشارة قبل القرار"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "أرسل لفريق مبيعات وكالة إسحاق العالمية وصفاً لعمل المكتب وعدد الصفحات والمستخدمين والمقاسات. يمكن عندئذ مقارنة الخيارات وفق المهمة الفعلية والتحقق من المواصفات والضمان والتوفر قبل الشراء."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L4260",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/en/printers/ecotank/home-plus/ecotank-home-l4260-c11cj63411"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L6270",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson.ae/printers/ecotank/business/ecotank-business-l6270-c11cj61407"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L15150",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/printers/ecotank/business-plus/ecotank-business-l15150-c11ch72403"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "productIds": [
+        "1784644019059",
+        "1784644090902",
+        "1784573307385"
+      ],
+      "cover": {
+        "assetId": "87dd5326-f094-491c-9eb1-3aab23903c48",
+        "alt": "EPSON EcoTank L6270"
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false,
+    "images": [
+      {
+        "assetId": "87dd5326-f094-491c-9eb1-3aab23903c48",
+        "path": "/blog-images/epson-l6270.webp",
+        "alt": "EPSON EcoTank L6270",
+        "width": 1000,
+        "height": 736
+      }
+    ]
+  },
+  {
+    "slug": "epson-ink-selection",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-03-epson-ink-selection",
+      "title": "كيف تختار الحبر المناسب لطابعة EPSON؟",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "inks",
+      "excerpt": "تعلم كيفية التحقق من رقم الحبر وتوافقه مع موديل إبسون والسوق، وتجنب خلط أنواع الحبر أو الاعتماد على لون العبوة وحده.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختيار الحبر الصحيح يبدأ من اسم الطابعة الكامل ورقم المادة الاستهلاكية المعتمدة لها. تشابه عبوتين في الحجم أو اللون أو شكل الغطاء لا يثبت توافقهما. وقد تكون العبوة مناسبة لسلسلة معينة لكنها غير مخصصة لجهاز آخر يبدو مشابهاً لها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "خطوات التحقق من التوافق"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "اقرأ اسم الموديل من ملصق الجهاز أو صفحة معلومات الطابعة، لا من اسم مختصر على إعلان قديم."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "افتح صفحة الدعم الخاصة بالموديل في سوقه، وابحث عن قائمة الأحبار المعتمدة."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "طابق رقم القطعة واللون ونوع نظام التعبئة مع العبوة المعروضة."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "راجع تاريخ الصلاحية وحالة الإغلاق وتعليمات التخزين."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "استشر البائع إذا اختلف رقم المنتج بين العبوة الموجودة لديك والبديل المعروض."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الفرق بين Dye وPigment"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يستخدم حبر Dye مادة ملونة مذابة، بينما يعتمد الحبر الصبغي Pigment على جسيمات ملونة معلقة. هذه تسميتان لطبيعة الحبر وليستا ترخيصاً بتبديلهما. قد يضم الجهاز الواحد نوعين مختلفين، كما في مواصفات L4260 الإقليمية التي تحدد حبراً أسود صبغياً وألواناً من نوع Dye."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختيار النوع الصحيح يرتبط بتصميم منظومة الطباعة وطريقة تفاعل الحبر مع الورق. لا تستخدم حبر الصور في جهاز المستندات أو العكس لمجرد أنهما من العلامة نفسها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "مثال على قراءة رقم العبوة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تسرد إبسون الأوروبية عبوة الأسود EcoTank 108 ضمن المواد المتوافقة مع L8050 وL18050. هذا مثال على أهمية الرجوع إلى قائمة توافق موثقة؛ وليس تصريحاً بأن كل عبوة تحمل رقماً قريباً أو اسم L8050 مناسبة للنسخة الموجودة لديك في اليمن. يجب مطابقة المنطقة ورقم القطعة الفعلي قبل التعبئة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ماذا تفعل قبل إعادة التعبئة؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "احتفظ بالعبوة مغلقة حتى الحاجة إليها. ضع الطابعة على سطح مستوٍ واتبع تعليمات الموديل بشأن طريقة التعبئة وحدود الخزان. تحقق من اللون قبل فتح منفذ التعبئة، ولا تضف حبرًا مجهول النوع فوق حبر موجود. إذا وقع خطأ في التعبئة، توقف عن الطباعة واطلب إرشاد الصيانة بدلاً من محاولة إصلاحه بالتنظيف المتكرر."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الإنتاجية والتكلفة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تختلف إنتاجية العبوة باختلاف تغطية الصفحة والورق والإعدادات وتكرار الاستخدام. لذلك احسب التكلفة على أساس أعمالك المعتادة، وميّز بين سعر العبوة وبين عدد المطبوعات المقبولة التي تنتجها فعلياً."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "معلومات تساعد فريق المبيعات"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "عند طلب الحبر، أرسل صورة واضحة لملصق الموديل ورقم العبوة السابقة واللون المطلوب. أخبر فريق وكالة إسحاق العالمية إن كان الجهاز يستخدم أحباراً سبق تغييرها، لتحديد ما يحتاج إلى مراجعة قبل الشراء أو التعبئة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — ink108",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson.eu/en_EU/products/ink-and-paper/ink-consumables/108-ecotank-black-ink-bottle/p/37265"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — ink",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd4/cpd41543/source/printers/source/ink_functions/concepts/purchase_ink_latin_tanks.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L4260",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/en/printers/ecotank/home-plus/ecotank-home-l4260-c11cj63411"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — inkspec",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd5/cpd58342/source/specifications/references/et15000_l14150/spex_ink_spc_et15000_l14150.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "productIds": [
+        "1784644237712",
+        "1784643389192",
+        "1784644019059"
+      ]
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  },
+  {
+    "slug": "original-vs-compatible-ink",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-04-original-vs-compatible-ink",
+      "title": "الفرق بين الحبر الأصلي والحبر البديل",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "inks",
+      "excerpt": "مقارنة عملية بين الحبر الأصلي والبديل والمتجدد والمقلد، مع طريقة لتقييم التوافق والتكلفة والمخاطر قبل اتخاذ القرار.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قد يبدو الحبر البديل فرصة لتقليل المصروفات، لكن المقارنة الصحيحة لا تتوقف عند سعر العبوة. يجب أن تراعي التوافق وثبات النتائج ومعدل المطبوعات المرفوضة وشروط الضمان. ولا يعني ارتفاع السعر وحده أن المادة مناسبة لطابعتك."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ما المقصود بالأصلي والبديل؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الحبر الأصلي هو المنتج الذي تطرحه الشركة المصنّعة للطابعة أو تحت علامتها ضمن سلسلة محددة. البديل المتوافق منتج من شركة أخرى يعلن صاحبه ملاءمته لموديلات معينة. أما العبوة المعاد تعبئتها فهي مادة استُخدم وعاؤها من قبل. والمنتج المقلد هو ما يُقدّم على نحو مضلل باعتباره أصلياً. لا يصح التعامل مع جميع هذه الأنواع كأنها فئة واحدة."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "المعيار"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الأصلي"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "البديل المتوافق"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مرجع التوافق"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "قائمة الشركة المصنّعة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "قائمة المورد ووثائق الاختبار"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "السعر"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "يُقارن بالعرض الفعلي"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "قد يختلف كثيراً بين الموردين"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "المسؤولية عن المشكلات"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "وفق شروط ضمان الجهاز والمادة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "وفق شروط المورد والضمان المطبقة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لماذا يؤثر الحبر في جودة المطبوعات؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تضبط الطابعة طريقة توزيع الألوان تبعاً لنظام الحبر والورق. لذلك قد تتغير درجة اللون أو تفاصيل الظلال عند تغيير المادة المستهلكة. ويهم ذلك المصور أكثر من مستخدم يطبع مستندات داخلية، لكنه لا يجعل توافق الحبر أمراً ثانوياً لأي منهما."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هل البديل يلغي الضمان؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا يمكن إصدار حكم عام على كل جهاز أو سوق. اقرأ شروط الضمان الفعلية، واستفسر عن الأضرار المرتبطة بمواد غير معتمدة قبل استخدامها. لا تعتبر عبارة المورد «متوافق» ضماناً من الشركة المصنّعة للطابعة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "طريقة تقييم التكلفة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كانت لديك مادة بديلة موثقة ومناسبة، قيّم عرضها بناء على تكلفة المطبوعات الصالحة للاستخدام، وليس ثمن العبوة فقط. أضف تكلفة إعادة الطباعة والوقت والتنظيف والصيانة إن وجدت. احتفظ ببيانات الدفعة والفاتورة لتسهيل تتبع أي مشكلة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "متى يكون الأصل أولى بالاختيار؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "عندما تعتمد على نتائج متكررة ومتجانسة للعملاء، أو تستخدم جهازاً جديداً ولا تملك مرجعاً فنياً موثوقاً لبديل معين، يكون الالتزام بمواد الشركة المصنّعة نقطة بداية عملية. وإذا فكرت في البديل فلا تخلط مواد مجهولة التركيب ولا تجربها بطريقة تخالف تعليمات الجهاز."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قبل الدفع"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اطلب رقم القطعة واللون والموديلات المتوافقة وبيان الشركة المنتجة وسياسة الاستبدال. تواصل مع مبيعات وكالة إسحاق العالمية لمناقشة هذه المعلومات واختيار المادة المناسبة لطابعتك واحتياجات عملك، دون الاعتماد على ادعاء عام بأن أي حبر يصلح لأي جهاز."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — inkspec",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd5/cpd58342/source/specifications/references/et15000_l14150/spex_ink_spc_et15000_l14150.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — ink",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd4/cpd41543/source/printers/source/ink_functions/concepts/purchase_ink_latin_tanks.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — color",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://corporate.epson/en/technology/overview/printer-inkjet/color-control.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  },
+  {
+    "slug": "laser-toner-guide",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-05-laser-toner-guide",
+      "title": "دليل اختيار خرطوشة حبر الليزر المناسبة",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "laser-toner",
+      "excerpt": "خطوات مطابقة خرطوشة التونر مع رقم طابعة الليزر، وفهم السعة ووحدة التصوير وتكلفة الصفحة قبل الشراء.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تستخدم طابعات الليزر مسحوق التونر بدلاً من الحبر السائل الموجود في الطابعات النافثة للحبر. وعند طلب خرطوشة جديدة، قد تؤدي أسماء المنتجات المتشابهة إلى شراء قطعة غير ملائمة. أفضل نقطة بداية هي رقم الموديل الكامل ورقم الخرطوشة المعتمد من الشركة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "كيف تعرف رقم الخرطوشة؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "افتح دليل الجهاز أو صفحة المواد الاستهلاكية الرسمية، وسجل رقم القطعة واللون. قارن ذلك بالملصق الموجود على الخرطوشة المستخدمة، مع الانتباه إلى أن القطعة السابقة قد لا تكون مرجعاً صحيحاً إذا كانت بديلة غير موثقة. تحقق من السوق الإقليمي، لأن أرقام الخراطيش المتوافقة قد تختلف حسب المنطقة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الفرق بين السعة القياسية والعالية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قد تتوفر لنفس عائلة الطابعة خراطيش بسعات مختلفة. لكن وجود نسخة عالية السعة لا يعني أنها تعمل مع كل موديل في العائلة. تأكد من قائمة التوافق أولاً، ثم قارن التكلفة وعدد الصفحات المعلن وفق منهجية القياس ذاتها."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "ما الذي تقارنه؟"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "السؤال الصحيح"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "رقم القطعة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "هل هو مدرج للموديل والمنطقة؟"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "اللون"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "هل الخرطوشة سوداء أم لون محدد؟"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الإنتاجية"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "هل الأرقام قابلة للمقارنة وبشروط اختبار واضحة؟"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "وحدة التصوير"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "هل هي جزء من الخرطوشة أم قطعة منفصلة؟"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "التونر ليس دائماً سبب ضعف الطباعة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "في بعض الأجهزة تكون وحدة التصوير مدمجة في الخرطوشة، وفي أخرى تكون مستقلة. إذا ظهرت خطوط متكررة أو لطخات أو خلفية رمادية، فلا تستبدل جميع القطع مباشرة. راجع رسالة الجهاز وصفحة التشخيص ودليل الصيانة. لا تفتح وحدة التثبيت الساخنة أو تفك الأجزاء التي لا يسمح دليل المستخدم بصيانتها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "احسب التكلفة بطريقة مفيدة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قسّم سعر الخرطوشة على عدد الصفحات المتوقع وفق نمط استخدامك، ثم أضف الورق وتكلفة وحدات التصوير والصيانة الدورية عند الحاجة. الإنتاجية المعلنة ليست وعداً ثابتاً؛ فالمستندات كثيفة التغطية قد تختلف عن أنماط الاختبار."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "مثال توضيحي"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كان لديك عرضان للخرطوشة نفسها بسعتين مختلفتين، قارن سعر كل عرض بالنسبة إلى إنتاجيته المعلنة تحت شروط متكافئة، ثم اسأل عن مدة التخزين ومعدل استهلاك مكتبك. قد لا تكون السعة الأكبر مناسبة إذا كانت المادة ستبقى فترة طويلة دون استخدام أو لم يثبت توافقها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ماذا ترسل إلى المبيعات؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "أرسل لفريق وكالة إسحاق العالمية اسم طابعة الليزر الكامل ورقم الخرطوشة الحالية واللون ورسالة الجهاز إن وجدت. يمكن بعد ذلك تحديد القطعة المناسبة والتحقق من العرض الفعلي بدلاً من التخمين اعتماداً على شكل الخرطوشة أو العلامة التجارية وحدها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "HP — الحبر والتونر والإنتاجية",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.hp.com/us-en/tech-takes/printers/glossary/ink-toner.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "HP — التوافق الإقليمي للخراطيش",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://support.hp.com/my-en/document/ish_2405837-1980674-16"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  },
+  {
+    "slug": "glossy-vs-matte-paper",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-06-glossy-vs-matte-paper",
+      "title": "الفرق بين ورق الطباعة اللامع والمطفي",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "printing-paper",
+      "excerpt": "تعرف على الفرق بين التشطيب اللامع والمطفي وكيف تختار ورقاً مناسباً لطابعتك والصور والمستندات وظروف العرض.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يغير سطح الورق طريقة رؤية الصورة، وقد يجعل التصميم نفسه يبدو مختلفاً بين ورق لامع وآخر مطفي. لكن المظهر ليس معيار الاختيار الوحيد؛ إذ يجب أن يكون الورق مناسباً لتقنية الطابعة ومقاسها ومسار تغذيتها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الورق اللامع"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يعكس السطح اللامع الضوء بصورة أوضح، وقد يكون ملائماً للصور التي يرغب صاحبها في مظهر حيوي. في المقابل قد تظهر انعكاسات مزعجة عند وضع الصورة أمام إضاءة مباشرة. لذلك جرّب الورق في المكان الذي ستعرض فيه المطبوعات، وليس تحت إضاءة المكتب فقط."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الورق المطفي"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يوفر التشطيب المطفي انعكاسات أقل عادة، وقد يناسب مواد القراءة واللوحات التي تُعرض تحت إضاءة قوية. لكنه لا يضمن أن تكون الألوان أهدأ أو أفضل في جميع الحالات؛ فالنتيجة تتأثر بطبقة الورق والحبر والملف وإعداد الطابعة."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الاستخدام"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "نقطة بداية للاختيار"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "صور عائلية وألبومات"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "لامع أو شبه لامع حسب الذوق"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "لوحات تحت إضاءة مباشرة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مطفي لتقليل الانعكاسات"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مواد تعليمية ومطبوعات نصية"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "سطح مناسب للقراءة والكتابة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "عينات للعملاء"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "جرّب التشطيبين قبل اعتماد الكمية"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الفرق بين ورق الليزر والنفث الحبري"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا يعني وجود طبقة لامعة أن الورق صالح لكل أنواع الطابعات. تحتاج طابعة الليزر إلى وسائط مصممة لتحمل عملية التثبيت، بينما يتطلب النفث الحبري سطحاً يتعامل مع الحبر السائل بصورة مناسبة. تحقق من تصريح التوافق الموجود على العبوة ودليل الطابعة. لا تضع ورق صور مخصصاً للنفث الحبري في جهاز ليزر لمجرد تطابق المقاس."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الوزن والسماكة والمقاس"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يعبّر الوزن بالغرام لكل متر مربع عن كتلة الورق بالنسبة إلى مساحته، لكنه ليس قياساً مباشراً لسماكته أو صلابته. قد تختلف ورقتان بالوزن نفسه في طريقة التغذية. لذلك راجع حدود الوسائط المعتمدة للدرج والمقاس وطريقة الطباعة المطلوبة، خاصة عند الطباعة على الوجهين أو بلا إطار."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إعدادات الطباعة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختر نوع الوسائط الموافق للورق في برنامج التشغيل. اطبع عينة صغيرة وافحص الحواف وجفاف السطح والتفاصيل قبل اعتماد كمية كبيرة. اترك المطبوعات تجف أو تبرد بحسب تعليمات المادة والطابعة، واحفظ الورق في عبوته بعيداً عن الرطوبة والغبار."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اطلب الورق بحسب الاستخدام"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "عند التواصل مع مبيعات وكالة إسحاق العالمية، اذكر موديل الطابعة ومقاس الورق والتشطيب المطلوب وعدد الأوراق والغرض من الطباعة. بهذه المعلومات يمكن التحقق من توافق الورق المعروض بدلاً من اختيار العبوة ذات الوزن الأعلى أو السعر الأقل بصورة عشوائية."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "HP — توافق الورق",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://support.hp.com/emea_middle_east-en/document/ish_5162816-5163501-16"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — color",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://corporate.epson/en/technology/overview/printer-inkjet/color-control.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  },
+  {
+    "slug": "print-banding-troubleshooting",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-07-print-banding-troubleshooting",
+      "title": "أسباب ظهور خطوط في الطباعة وطرق معالجتها",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "maintenance",
+      "excerpt": "خطوات تشخيص خطوط الطباعة في أجهزة النفث الحبري والليزر، بدءاً من اختبار الفوهات والورق والمحاذاة وحتى طلب الصيانة.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ظهور خطوط أفقية أو رأسية على الورق لا يعني بالضرورة تلف رأس الطباعة أو انتهاء الحبر. قد تكون المشكلة في إعداد الوسائط أو محاذاة الرأس أو مسار الورق. يساعد التشخيص التدريجي على تقليل استهلاك الحبر وتجنب تبديل قطع سليمة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ابدأ بتحديد شكل المشكلة"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الملاحظة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الخطوة الأولى"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "فراغات أو خطوط بيضاء في ألوان محددة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "اختبار الفوهات في الطابعة النافثة للحبر"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "خطوط تظهر فقط مع نوع ورق معين"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مراجعة نوع الوسائط واتجاه التحميل"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "نصوص غير متحاذية أو ظلال"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "فحص المحاذاة وفق دليل الموديل"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "علامات متكررة في طابعة ليزر"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "صفحة تشخيص الجودة ودليل الجهاز"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هذه مؤشرات للتشخيص وليست أحكاماً نهائية. احتفظ بعينة من المطبوعات قبل تغيير أي إعداد لتقارن النتيجة بعد كل خطوة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "خطوات تشخيص الطابعة النافثة للحبر"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "1. افحص الفوهات"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "شغّل اختبار الفوهات من أدوات الصيانة المعتمدة في جهازك. إذا ظهرت أجزاء مفقودة في النموذج، اتبع تعليمات تنظيف الرأس الخاصة بالموديل. إذا كان النموذج سليماً، فابحث عن الأسباب الأخرى بدلاً من تشغيل التنظيف بصورة متكررة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "2. راجع الورق والإعدادات"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تأكد من اختيار نوع الورق الصحيح وتحميل الوجه المخصص للطباعة، وافحص أدلة التغذية. جرّب ورقاً مناسباً معروف الحالة، ثم قارن وضع الجودة العادي بوضع المسودة عندما تسمح المهمة بذلك."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "3. راجع المحاذاة ومسار الورق"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كان اختبار الفوهات سليماً وبقيت الخطوط، راجع أدوات المحاذاة أو تنظيف مسار الورق التي يوفرها الجهاز. لا تستخدم أدوات حادة أو مذيبات أو تفك أجزاء داخلية دون تعليمات معتمدة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "متى تستخدم التنظيف العميق؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تستهلك دورة Power Cleaning كمية أكبر من الحبر. لا تبدأ بها تلقائياً؛ راجع دليل الجهاز وشروط مستوى الحبر والفترات المطلوبة بين عمليات التنظيف. تختلف هذه التعليمات بين الموديلات، وقد يؤدي تكرار التنظيف دون سبب إلى هدر الحبر دون معالجة أصل المشكلة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كانت الطابعة ليزر"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا تحتوي طابعة الليزر على فوهات حبر سائل، لذلك لا تنطبق عليها خطوات تنظيف رأس النفث الحبري. راجع رسائل التونر ووحدة التصوير، واطبع صفحة تشخيص إن أتاحها الجهاز. لا تلمس وحدة التثبيت الساخنة، واطلب الصيانة إذا احتاج الفحص إلى تفكيك أجزاء غير مخصصة للمستخدم."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "متى تتوقف وتطلب الدعم؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا استمرت الخطوط بعد الخطوات المسموح بها في دليل الجهاز أو ظهرت رسالة خطأ أو تسرب، أوقف التجارب غير الضرورية. أرسل لفريق وكالة إسحاق العالمية رقم الموديل وصورة لعينة الطباعة ونتيجة اختبار الفوهات إن وجدت، مع ذكر نوع الحبر والورق والإجراءات التي جربتها. يساعد ذلك في تحديد المسار الفني المناسب دون تبديل أجزاء عشوائياً."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — band",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd5/cpd56767/source/printers/source/troubleshooting/reference/problem_banding.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — فحص الفوهات وتنظيف الرأس",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd6/cpd62639/source/printers/source/ink_functions/tasks/et4810_l5590/checking_nozzles_lcd_et4810_l5590.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — power",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd6/cpd60206/source/printers/source/ink_functions/tasks/et2850_l4260/power_cleaning_lcd_et2850.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "HP — الحبر والتونر والإنتاجية",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.hp.com/us-en/tech-takes/printers/glossary/ink-toner.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "content": [
+              {
+                "type": "text",
+                "text": "دليل تشخيص جودة الطباعة في طابعات HP LaserJet",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://support.hp.com/us-en/document/ish_6893068-6893118-16"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  },
+  {
+    "slug": "printhead-care",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-08-printhead-care",
+      "title": "كيفية المحافظة على رأس الطباعة",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "maintenance",
+      "excerpt": "عادات تشغيل وتخزين وصيانة تساعد في الحفاظ على رأس الطباعة، مع توضيح متى تستخدم اختبار الفوهات ومتى تطلب الدعم الفني.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "رأس الطباعة في الجهاز النافث للحبر مسؤول عن إيصال قطرات الحبر إلى الورق بدقة. ويتأثر أداؤه بحالة الحبر ونظافة الجهاز وطريقة التشغيل. لا توجد طريقة تضمن عمراً محدداً للرأس، لكن العناية السليمة تساعد في تقليل المشكلات التي يمكن تجنبها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "حافظ على بيئة عمل مناسبة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ضع الجهاز على سطح ثابت في مكان يتوافق مع شروط الحرارة والرطوبة المذكورة في دليل الموديل. أبعده عن الغبار ومصادر الحرارة المباشرة، واترك مسافات التهوية المطلوبة. لا تغطِّ فتحات الجهاز أثناء العمل، ولا تخزن الورق قرب مصادر الرطوبة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "استخدم الحبر المعتمد للموديل"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "طابق رقم المادة الاستهلاكية قبل التعبئة، واحتفظ بالعبوات وفق تعليمات الشركة. راقب مستوى الحبر ولا تتجاوز حدود التعبئة. تجنب مزج مواد مجهولة أو تغيير نوع الحبر دون إجراء معتمد، لأن معالجة أخطاء التعبئة قد تتطلب تدخلاً فنياً."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "التشغيل المنتظم والإيقاف الصحيح"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قد يجف الحبر عند أطراف الفوهات إذا بقيت دون استخدام فترة طويلة. اتبع إرشادات التشغيل والتخزين الخاصة بطابعتك، ولا تضع جدول تنظيف قسرياً لكل الأجهزة. عند إنهاء العمل، استخدم إجراءات الإيقاف التي يحددها دليل الموديل، وتجنب قطع الكهرباء أثناء عمليات الطباعة أو الصيانة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اجعل اختبار الفوهات مرجعك"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "نتيجة الفحص"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "التصرف المناسب"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "النموذج مكتمل"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "لا حاجة إلى تنظيف لمجرد الاحتياط"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "فراغات في النموذج"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "اتبع تعليمات التنظيف العادي"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "استمرار الفراغات"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "راجع حدود التكرار والانتظار في الدليل"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "خطأ أو تسرب"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "توقف واطلب الدعم الفني"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "يستهلك التنظيف الحبر، ولذلك ينبغي استخدامه لمعالجة حاجة فعلية. لا تكرر Power Cleaning لمجرد أن الطابعة لم تُستخدم منذ فترة. تحقق من الشروط الخاصة بالموديل ومستوى الحبر قبل تشغيله."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا تنظف الرأس بطرق غير معتمدة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قد يتسبب الضغط اليدوي أو استعمال سوائل غير مخصصة أو لمس الفوهات في مشكلات إضافية. لا تفك الرأس أو تحقن سوائل داخله دون إجراء صيانة رسمي ينطبق على الجهاز وشخص مؤهل لتنفيذه. العناية الوقائية تختلف عن الإصلاح الداخلي."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "سجل الصيانة للمشروعات الصغيرة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "احتفظ بملاحظات عن تاريخ تغيير الحبر ونوع الورق ونتائج الاختبار وأي رسالة صيانة. عندما يظهر خلل يمكنك مقارنة الحالة الحالية بآخر نتيجة سليمة، وتحديد إن كان التغير حدث بعد تغيير المادة المستهلكة أو إعدادات الطباعة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "استشارة فنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كانت جودة الطباعة تتراجع أو كنت تستعد لتخزين جهاز لفترة طويلة، تواصل مع فريق وكالة إسحاق العالمية واذكر الموديل وظروف الاستخدام. اطلب تعليمات مناسبة للجهاز بدلاً من اتباع وصفة عامة قد لا تتوافق مع تصميم رأس الطباعة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — فحص الفوهات وتنظيف الرأس",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd6/cpd62639/source/printers/source/ink_functions/tasks/et4810_l5590/checking_nozzles_lcd_et4810_l5590.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — power",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd6/cpd60206/source/printers/source/ink_functions/tasks/et2850_l4260/power_cleaning_lcd_et2850.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — inkspec",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd5/cpd58342/source/specifications/references/et15000_l14150/spex_ink_spc_et15000_l14150.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  },
+  {
+    "slug": "epson-l8050-vs-l18050",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-09-epson-l8050-vs-l18050",
+      "title": "مقارنة EPSON L8050 وL18050",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "comparisons",
+      "excerpt": "مقارنة بين طابعتي الصور L8050 وL18050 من حيث المقاس ونظام الحبر والوسائط واحتياجات المصور وتكلفة التشغيل.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تتوجه طابعتا EPSON EcoTank L8050 وL18050 إلى مستخدمي طباعة الصور. تشتركان في بعض خصائص منظومة الألوان، لكن الفرق في مقاس الطباعة يجعل الاختيار مرتبطاً بطبيعة الطلبات. لا يحتاج كل مصور إلى جهاز A3+، كما لا يستطيع جهاز A4 تنفيذ جميع أعمال المقاسات الكبيرة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "جدول المقارنة"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "المواصفة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L8050"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L18050"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "أقصى مقاس للصور"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "A4"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "A3+"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "منظومة الألوان"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "ستة ألوان Dye"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "ستة ألوان Dye"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الطباعة بلا إطار"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مدعومة ضمن المقاسات المعتمدة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مدعومة ضمن المقاسات المعتمدة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الطباعة على الوجهين"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "يدوية"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "يدوية"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الاستخدام الأنسب"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الصور الصغيرة والمتوسطة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الصور الكبيرة وأعمال العرض"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المواصفات مستندة إلى صفحات EPSON للشرق الأوسط. تحقق من نسخة الجهاز المحددة قبل الشراء، خاصة عند استخدام وسائط خاصة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختر المقاس قبل أي شيء آخر"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كانت أغلب طلباتك صوراً صغيرة وصور A4، فابدأ بتقييم L8050. أما إذا كنت تنتج صور عرض أو مطبوعات أكبر بانتظام، فإن L18050 تفتح مجالاً أكبر للمقاسات. احسب مساحة الطباعة الفعلية بعد القص والهوامش، ولا تعتمد على اسم المقاس وحده."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هل جهاز A3+ يوفر المال دائماً؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ليس بالضرورة. قد يوسع نطاق الخدمات التي تقدمها، لكن عليك مقارنة سعر الجهاز والورق والمستهلكات ومساحة التشغيل ونسبة الطلبات الكبيرة. إذا كانت الطلبات الكبيرة نادرة، فقد يكون إسنادها مؤقتاً إلى مزود خارجي خياراً يستحق الدراسة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "جودة الصورة وإدارة الألوان"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا تكفي مقارنة عدد الألوان للحكم على التطابق البصري بين الجهازين. اختر ملفاً واحداً للعينات وورقاً مناسباً لكل جهاز، واستخدم إعدادات متكافئة، ثم افحص درجات البشرة والتدرجات والتفاصيل الدقيقة. عند مقارنة الصور الكبيرة، راعِ مسافة العرض التي يراها منها العميل."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "أسئلة قبل اتخاذ القرار"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "ما أكبر مقاس يطلبه عملاؤك فعلياً؟"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "كم مرة تحتاج إلى هذا المقاس في الشهر؟"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "هل تستطيع الحصول على الورق المناسب بصورة منتظمة؟"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "هل يحتاج المشروع إلى مسح ضوئي أو نسخ؟ إذا كان كذلك فادرس جهازاً إضافياً أو متعدد الوظائف."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "ما تكلفة الصورة المقبولة بعد احتساب العينات والمواد المستهلكة؟"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "القرار حسب طبيعة المشروع"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المصور الذي يركز على ألبومات وصور صغيرة يمكنه البدء بمقارنة عروض L8050. والمصور الذي يحتاج إلى تقديم أحجام أكبر بصفة منتظمة يمكنه تقييم L18050. لا نعطي أفضلية مطلقة لأحدهما لأن متطلبات العمل مختلفة."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تواصل مع مبيعات وكالة إسحاق العالمية واذكر المقاسات المتكررة ونوع الصور وحجم الإنتاج المتوقع، للتحقق من الخيارات المتاحة والمواد والضمان وفق العرض الفعلي."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L8050",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/printers/ecotank/home-photo/ecotank-photo-l8050-c11ck37403"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L18050",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/en/printers/ecotank/home-photo/ecotank-photo-l18050-c11ck38403"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "productIds": [
+        "1784644237712",
+        "1784643389192"
+      ],
+      "cover": {
+        "assetId": "99086275-0f97-44e4-a720-51bbb3dfc85f",
+        "alt": "EPSON EcoTank L18050"
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false,
+    "images": [
+      {
+        "assetId": "99086275-0f97-44e4-a720-51bbb3dfc85f",
+        "path": "/blog-images/epson-l18050.webp",
+        "alt": "EPSON EcoTank L18050",
+        "width": 1000,
+        "height": 736
+      }
+    ]
+  },
+  {
+    "slug": "epson-l3250-vs-l4260",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-10-epson-l3250-vs-l4260",
+      "title": "مقارنة EPSON L3250 وL4260",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "comparisons",
+      "excerpt": "مقارنة عملية بين L3250 وL4260 للمنزل والمكتب الصغير، تركز على الطباعة المزدوجة ووظائف الجهاز ونوع الاستخدام.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كنت تبحث عن طابعة خزان حبر متعددة الوظائف للمنزل أو مكتب صغير، فقد تجد L3250 وL4260 ضمن الخيارات التي تستحق المقارنة. تدعم كلتاهما الطباعة والنسخ والمسح، لكن طريقة التعامل مع المستندات ذات الوجهين وتركيبة الحبر من الفروق التي ينبغي فهمها."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المواصفات الأساسية"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "المعيار"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L3250"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "L4260"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "المقاس المكتبي الأساسي"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "A4"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "A4"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الوظائف"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "طباعة ونسخ ومسح"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "طباعة ونسخ ومسح"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الطباعة المزدوجة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "يدوية"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "تلقائية وفق الوسائط المدعومة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "تقنية الحبر بحسب الصفحة الإقليمية"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "Dye"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "أسود صبغي وألوان Dye"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مغذي المستندات التلقائي"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "غير موجود"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "غير موجود"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "استندت المقارنة إلى صفحة L3250 في الإمارات وصفحة L4260 للشرق الأوسط. يجب مطابقة النسخة المعروضة محلياً مع رقم الموديل وقائمة المستهلكات الإقليمية."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "متى تكفي L3250؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كانت مهامك تتكون من واجبات دراسية أو فواتير قصيرة أو نسخ متفرقة، فقد لا تكون إعادة إدخال الورق للطباعة على الوجه الآخر عبئاً كبيراً. قارن السعر الفعلي وتكلفة الحبر والورق قبل تحديد الخيار. لا تعتبر الجهاز مناسباً لمجرد أنه متعدد الوظائف؛ اختبر المهام التي تتكرر عندك."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "متى تبرز فائدة L4260؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كنت تطبع تقارير طويلة أو مذكرات أو ملفات تحتاج إلى وجهين بصورة مستمرة، فقد تقلل الطباعة المزدوجة التلقائية التدخل اليدوي واستهلاك الورق. لكن هذه الميزة لا تعني المسح المزدوج تلقائياً، ولا تعمل بالضرورة مع كل نوع ورق ومقاس."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هل الطباعة المزدوجة توفر نصف الحبر؟"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا. عند طباعة المحتوى نفسه على وجهين قد ينخفض عدد الأوراق المطلوبة، أما كمية الحبر فترتبط بالمحتوى وإعدادات الطباعة. لذلك افصل وفر الورق عن تكلفة الحبر في حسابك."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختر وفق سير العمل"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "جرب مستنداً من عشر صفحات مع إعداداتك المعتادة. لاحظ الوقت اللازم لتجهيزه وطباعة الوجهين وطريقة ترتيب الورق. إذا كان ذلك يتكرر يومياً، فقد تكون سهولة التشغيل ذات قيمة أكبر من فرق السعر الأولي. أما إذا كنت تحتاج إلى مسح رزم كاملة من المستندات، فادرس جهازاً يحتوي مغذياً تلقائياً بدلاً من الاقتصار على هذين الخيارين."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قبل الشراء"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تحقق من رقم الحبر المعتمد وشروط الضمان والاتصال المدعوم وملاءمة مساحة الجهاز. لا تفترض أن مواد أحد الموديلين تتوافق مع الآخر. تواصل مع فريق مبيعات وكالة إسحاق العالمية واذكر عدد الصفحات ونسبة الطباعة المزدوجة والحاجة إلى المسح، لتقييم الاختيار الأنسب والتحقق من العرض الحالي."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L3250",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson.ae/ar/printers/ecotank/home/ecotank-home-l3250-c11cj67418"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L4260",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/en/printers/ecotank/home-plus/ecotank-home-l4260-c11cj63411"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "productIds": [
+        "1784573456216",
+        "1784644019059"
+      ],
+      "cover": {
+        "assetId": "9b801901-5f82-405e-a9f7-3d8b91d9afc2",
+        "alt": "EPSON EcoTank L4260"
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false,
+    "images": [
+      {
+        "assetId": "9b801901-5f82-405e-a9f7-3d8b91d9afc2",
+        "path": "/blog-images/epson-l4260.webp",
+        "alt": "EPSON EcoTank L4260",
+        "width": 1000,
+        "height": 736
+      }
+    ]
+  },
+  {
+    "slug": "printer-buying-guide-yemen",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-11-printer-buying-guide-yemen",
+      "title": "الدليل الشامل لاختيار الطابعة المناسبة في اليمن",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "buying-guides",
+      "excerpt": "حدد احتياجاتك من الطباعة المنزلية والمكتبية والصور والليزر، وقارن التكلفة والوسائط والصيانة قبل شراء الطابعة في اليمن.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "شراء طابعة مناسبة يبدأ بتحديد المهمة، لا باختيار العلامة أو السعر. يحتاج الطالب إلى جهاز مختلف عن استوديو الصور، وقد تكون متطلبات شركة ذات عدة موظفين أكبر من احتياجات مستخدم منزلي. يساعدك هذا الدليل على بناء قائمة قصيرة من الأجهزة ثم مراجعة مواصفاتها وعروضها الفعلية."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "حدد نوع المحتوى وحجمه"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اكتب أكثر ثلاثة أنواع من المستندات التي تطبعها، والمقاسات التي تحتاج إليها، وعدد الصفحات الشهري التقريبي. سجل أيضاً الحاجة إلى الألوان والنسخ والمسح والطباعة على الوجهين. إذا كنت تطبع صوراً للبيع، حدد المقاسات والتشطيبات الأكثر طلباً."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "مقارنة التقنيات والاستخدامات"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "content": [
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "الاحتياج"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableHeader",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "خيار يستحق الدراسة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مستندات ودراسة واستخدام مختلط"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "نافثة للحبر متعددة الوظائف"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مستندات نصية بكميات متكررة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "ليزر أحادي اللون أو نافثة مناسبة للأعمال"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "صور ملونة متخصصة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "طابعة صور مخصصة"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مخططات ومطبوعات كبيرة"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "طابعة تدعم المقاس المطلوب"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tableRow",
+                "content": [
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "مكتب يمسح رزم المستندات"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "tableCell",
+                    "content": [
+                      {
+                        "type": "paragraph",
+                        "attrs": {
+                          "dir": "rtl"
+                        },
+                        "content": [
+                          {
+                            "type": "text",
+                            "text": "جهاز بمغذٍ تلقائي مناسب"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "هذه أمثلة للتوجيه وليست قواعد مطلقة. تختلف تكاليف الأداء بين الأجهزة الفعلية، ولا ينبغي افتراض أن الليزر أو النفث الحبري هو الأرخص في كل حالة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "أمثلة تساعدك على تضييق الخيارات"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "توضح صفحات الشركة أن L3250 جهاز A4 متعدد الوظائف، بينما تتوجه L8050 إلى طباعة الصور A4، وتقدم L15150 وظائف مكتبية ومقاسات طباعة أكبر. استخدم هذه الأمثلة لتحديد فئة الجهاز المطلوبة، ثم تحقق من الموديلات المعروضة فعلياً ومن المواصفات الدقيقة لكل وظيفة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تكلفة الملكية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اجمع سعر الشراء والمواد الاستهلاكية والورق والصيانة والوقت الذي تستغرقه المهام. اسأل عن سعر عبوات الحبر أو خراطيش التونر المناسبة ومدى توفرها وقت طلب العرض. لا تعتمد على رقم الإنتاجية الإعلاني دون قراءة شروطه."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ظروف التشغيل في موقعك"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تحقق من جهد التغذية ومتطلبات مكان التركيب والتوصيل بالشبكة. إذا كان مصدر الكهرباء غير مستقر في موقعك، ناقش وسائل الحماية المناسبة مع فني مؤهل، مستنداً إلى قدرة الجهاز ومتطلبات الشركة، دون توصيل معدات حماية غير مناسبة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "الضمان والدعم"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اطلب شروط الضمان مكتوبة ووضح الجهة المسؤولة عن الدعم. اسأل عن المواد الاستهلاكية المعتمدة وكيفية طلبها، وعن طريقة التعامل مع مشكلات الجودة. لا تفترض أن عرضاً في سوق آخر ينطبق تلقائياً على اليمن."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قائمة القرار النهائي"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "الوظائف والمقاسات الضرورية، وليس المزايا التي لن تستخدمها."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "تكلفة المواد والصيانة مقارنة بحجم العمل."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "توافق أنظمة التشغيل والشبكة ومكان التركيب."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "شروط الضمان وتوفر المستهلكات عند الطلب."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "اختبار مستند أو صورة يمثل عملك الحقيقي."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "تواصل مع مبيعات وكالة إسحاق العالمية بهذه القائمة، حتى تتم مناقشة خيارات تلائم احتياجاتك بدلاً من اختيار الطابعة بناءً على السعر وحده."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L3250",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson.ae/ar/printers/ecotank/home/ecotank-home-l3250-c11cj67418"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L8050",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/printers/ecotank/home-photo/ecotank-photo-l8050-c11ck37403"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — L15150",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.epson-middleeast.com/printers/ecotank/business-plus/ecotank-business-l15150-c11ch72403"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "HP — الحبر والتونر والإنتاجية",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.hp.com/us-en/tech-takes/printers/glossary/ink-toner.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "productIds": [
+        "1784573456216",
+        "1784644237712",
+        "1784573307385"
+      ],
+      "cover": {
+        "assetId": "0322d951-d148-4c43-9674-dc7230106673",
+        "alt": "EPSON EcoTank L15150"
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": true,
+    "images": [
+      {
+        "assetId": "0322d951-d148-4c43-9674-dc7230106673",
+        "path": "/blog-images/epson-l15150.webp",
+        "alt": "EPSON EcoTank L15150",
+        "width": 1000,
+        "height": 736
+      }
+    ]
+  },
+  {
+    "slug": "reduce-printing-costs",
+    "status": "published",
+    "article": {
+      "version": 1,
+      "sourceId": "ishaq-launch-12-reduce-printing-costs",
+      "title": "كيف تقلل تكاليف الطباعة دون التضحية بالجودة؟",
+      "author": "فريق تحرير وكالة إسحاق العالمية",
+      "categorySlug": "tips",
+      "excerpt": "طرق عملية لخفض هدر الورق والحبر والتونر وتحسين سير العمل، مع نموذج مبسط لحساب تكلفة المطبوعات المقبولة.",
+      "doc": {
+        "type": "doc",
+        "content": [
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا يبدأ خفض تكاليف الطباعة بشراء أرخص عبوة حبر. فقد تكون تكلفة إعادة الطباعة والورق التالف والوقت أكبر من فرق سعر المستهلكات. الهدف هو إنتاج المطبوع المطلوب بالجودة اللازمة من المحاولة الأولى، وتقليل الأعمال التي لا تحتاج إلى الطباعة أصلاً."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قس تكلفة المطبوعات الصالحة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "سجل مصروفات الحبر أو التونر والورق والصيانة خلال فترة محددة، وعدد المطبوعات المقبولة. اقسم مجموع المصروفات على هذا العدد لتكوين مؤشر تقريبي. إذا كنت تقارن أجهزة مختلفة، استخدم تعريفاً ثابتاً للصفحة أو الصورة وظروفاً متقاربة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 3,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "مثال حسابي توضيحي"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا بلغت تكلفة المواد 30 وحدة نقدية والورق 10 والصيانة الموزعة على الفترة 5، وأنتجت 900 صفحة مقبولة، فإن تكلفة الصفحة المقدرة تساوي 45 مقسومة على 900، أي 0.05 وحدة نقدية. الأرقام افتراضية وليست أسعاراً محلية أو إنتاجية لطابعة معينة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "اختر إعداد الجودة حسب المهمة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قد يكفي الوضع العادي أو الاقتصادي المدعوم للمراجعات الداخلية، بينما تحتاج الصور أو المستندات النهائية إلى إعدادات مختلفة. اطبع عينة قبل اعتماد الإعداد، ولا تستخدم وضعاً منخفض الجودة إذا أدى إلى صعوبة القراءة أو رفض المطبوع من العميل. اختر نوع الورق الصحيح لأن برنامج التشغيل يضبط توزيع الحبر بناء على الوسائط."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قلل هدر الورق"
+              }
+            ]
+          },
+          {
+            "type": "bulletList",
+            "content": [
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "استخدم المعاينة قبل الطباعة للتأكد من المقاس والاتجاه والهوامش."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "اطبع الصفحات المطلوبة فقط بدلاً من الملف الكامل."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "استخدم الوجهين للمستندات المناسبة إذا كان جهازك والورق يدعمان ذلك."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "اختبر التصميم الجديد بعينة واحدة قبل طباعة الدفعة."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "listItem",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "attrs": {
+                      "dir": "rtl"
+                    },
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "استخدم الملفات الرقمية عندما لا تكون النسخة الورقية ضرورية."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "حافظ على جودة الجهاز"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "لا تتجاهل مؤشرات انخفاض جودة الطباعة، لكن لا تكرر عمليات التنظيف دون تشخيص. استخدم اختبار الفوهات في الطابعات النافثة للحبر وفق الدليل، وتحقق من الورق والمحاذاة قبل اتخاذ إجراءات أوسع. يمنع ذلك استهلاك المواد في محاولات غير مفيدة."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "راجع شراء المواد الاستهلاكية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "قارن العروض بعد التأكد من رقم القطعة والتوافق، وراجع الإنتاجية وفق شروط اختبار متكافئة. اشترِ كميات تتناسب مع استهلاكك وقدرتك على التخزين. قد يبدو شراء كمية كبيرة أوفر، لكنه لا يفيد إذا بقيت المواد غير مستخدمة أو غير مناسبة للجهاز."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "ضع خطة شهرية بسيطة"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "حدد نسبة المطبوعات المرفوضة، وأسباب إعادة الطباعة، وأكثر أنواع الورق استهلاكاً. اختر إجراءً واحداً لتحسينه في الشهر التالي وقارن النتائج. إذا لم تنخفض التكلفة دون تراجع الجودة، أعد تقييم الإجراء بدلاً من الاستمرار فيه."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "إذا كنت تريد دراسة تكلفة تشغيل طابعة في المنزل أو المكتب أو الاستوديو، أرسل لفريق مبيعات وكالة إسحاق العالمية بيانات الموديل وحجم الطباعة وأنواع المواد التي تستخدمها، للتحقق من الخيارات الملائمة لعملك."
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "attrs": {
+              "level": 2,
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "المراجع الفنية"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — ink",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd4/cpd41543/source/printers/source/ink_functions/concepts/purchase_ink_latin_tanks.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "HP — الحبر والتونر والإنتاجية",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://www.hp.com/us-en/tech-takes/printers/glossary/ink-toner.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — color",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://corporate.epson/en/technology/overview/printer-inkjet/color-control.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "EPSON — فحص الفوهات وتنظيف الرأس",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "https://files.support.epson.com/docid/cpd6/cpd62639/source/printers/source/ink_functions/tasks/et4810_l5590/checking_nozzles_lcd_et4810_l5590.html"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "publishedAt": "2026-12-09T14:24:12.951Z",
+    "featured": false
+  }
+]
