@@ -8,6 +8,7 @@ import {
   defaultHeroSlides,
 } from "./site-defaults";
 import { buildHomeStructuredData, jsonLdScriptProps } from "./structured-data";
+import { publicBusinessSchedule } from "./business-hours";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -28,7 +29,7 @@ export default async function Home() {
   );
 
   return <>
-    <script {...jsonLdScriptProps(buildHomeStructuredData())} />
+    <script {...jsonLdScriptProps(buildHomeStructuredData(siteData.settings, publicBusinessSchedule(siteData.settings)))} />
     <HomeClient
       initialSettings={siteData.settings}
       initialProducts={siteData.products.filter((product) => isPublicCategoryEnabled(product.category))}

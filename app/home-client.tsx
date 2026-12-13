@@ -1,9 +1,10 @@
 "use client";
 
-import { getImageProps } from "next/image";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { isPreoptimizedImageSource, normalizeMediaUrl } from "../lib/media-url";
+import { normalizeMediaUrl } from "../lib/media-url";
+import { businessProfile } from "./business-profile.js";
 import { normalizeYemenPhone, specialistWhatsappHref, yemenTelHref, yemenWhatsappHref } from "./contact-links";
 import PublicTopBar from "./public-topbar";
 import {
@@ -36,7 +37,6 @@ import { getPrinterSlug } from "./printers/product-slug";
 import { getInkSlug } from "./inks/product-slug";
 import { getPaperSlug } from "./papers/product-slug";
 import InkImageCarousel from "./ink-image-carousel";
-import QuickViewModal from "./quick-view-modal";
 import { isPublicCategoryEnabled, productBelongsToPublicCategory, PUBLIC_CATEGORY_DETAILS } from "./public-categories";
 import { searchProductResults, type ProductSearchScope } from "./global-product-search";
 import { maintenanceContacts, maintenanceServices, maintenanceWhatsappHref } from "./maintenance-data";
@@ -54,8 +54,8 @@ import { isInkCategory } from "./laser-inks";
 import { getProductDetailsHref } from "./product-details-href";
 
 const HERO_IMAGE_SIZES = "100vw";
+const QuickViewModal = dynamic(() => import("./quick-view-modal"));
 const PRODUCT_CARD_IMAGE_SIZES = "(max-width: 430px) 145px, (max-width: 760px) 175px, (max-width: 1000px) 30vw, 280px";
-const PRODUCT_MODAL_IMAGE_SIZES = "(max-width: 760px) calc(100vw - 56px), 420px";
 const DEFAULT_IMAGE_SRC = "/brand/eshak-logo.png";
 const FAVORITES_STORAGE_KEY = "eshak-favorite-products";
 const allowedImagePrefixes = ["/api/media/", "/brand/", "/hero/", "/products/"];
@@ -239,17 +239,17 @@ function imageSrcOrFallback(value: string | null | undefined, fallback = DEFAULT
   return safeImageSrc(value) ?? fallback;
 }
 
-function ProductImage({ src, alt, modal = false }: { src: string; alt: string; modal?: boolean }) {
+function ProductImage({ src, alt }: { src: string; alt: string }) {
   const [resolvedSrc, setResolvedSrc] = useState(() => imageSrcOrFallback(src));
   return <Image
     src={resolvedSrc}
     alt={alt}
-    width={modal ? 700 : 560}
-    height={modal ? 600 : 440}
-    sizes={modal ? PRODUCT_MODAL_IMAGE_SIZES : PRODUCT_CARD_IMAGE_SIZES}
-    loading={modal ? "eager" : "lazy"}
-    placeholder="blur"
-    blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Crect width='16' height='12' fill='%23eef4f6'/%3E%3C/svg%3E"
+    width={560}
+    height={440}
+    sizes={PRODUCT_CARD_IMAGE_SIZES}
+    loading="lazy"
+    fetchPriority="low"
+    unoptimized={false}
     onError={() => setResolvedSrc(DEFAULT_IMAGE_SRC)}
     draggable={false}
   />;
@@ -361,6 +361,9 @@ export default function HomeClient({
   const [scrollRequest, setScrollRequest] = useState<{ targetId: string; sequence: number } | null>(null);
   const [activeHeroSlide, setActiveHeroSlide] = useState(0);
   const [outgoingHeroSlide, setOutgoingHeroSlide] = useState<number | null>(null);
+  const [pendingHeroSlide, setPendingHeroSlide] = useState<number | null>(null);
+  const [heroReady, setHeroReady] = useState(false);
+  const [failedHeroSlides, setFailedHeroSlides] = useState<number[]>([]);
   const [heroPaused, setHeroPaused] = useState(false);
   const [quickViewTrigger, setQuickViewTrigger] = useState<HTMLElement | null>(null);
   const categoryStripRef = useRef<HTMLElement | null>(null);
@@ -375,8 +378,8 @@ export default function HomeClient({
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const heroTouchStartX = useRef<number | null>(null);
   const activeHeroSlideRef = useRef(0);
+  const pendingHeroSlideRef = useRef<number | null>(null);
   const heroTransitionTimerRef = useRef<number | null>(null);
-  const nextHeroPreloadRef = useRef<HTMLImageElement | null>(null);
   const scrollRequestSequenceRef = useRef(0);
 
   const customerPhone = normalizeYemenPhone(settings.customerServicePhone, defaultSiteSettings.customerServicePhone);
@@ -411,70 +414,45 @@ export default function HomeClient({
     ],
   ), [products, searchQuery, searchScope]);
 
-  const showHeroSlide = useCallback((requestedIndex: number) => {
-    if (heroSlides.length < 2) return;
-    const nextIndex = (requestedIndex + heroSlides.length) % heroSlides.length;
-    const currentIndex = activeHeroSlideRef.current;
-    if (nextIndex === currentIndex) return;
+  const finishHeroSlideLoad = useCallback((index: number) => {
+    if (index === activeHeroSlideRef.current || index === pendingHeroSlideRef.current) setHeroReady(true);
+    if (index !== pendingHeroSlideRef.current) return;
 
+    const currentIndex = activeHeroSlideRef.current;
     if (heroTransitionTimerRef.current !== null) {
       window.clearTimeout(heroTransitionTimerRef.current);
     }
+    pendingHeroSlideRef.current = null;
+    setPendingHeroSlide(null);
     setOutgoingHeroSlide(currentIndex);
-    activeHeroSlideRef.current = nextIndex;
-    setActiveHeroSlide(nextIndex);
+    activeHeroSlideRef.current = index;
+    setActiveHeroSlide(index);
     heroTransitionTimerRef.current = window.setTimeout(() => {
       setOutgoingHeroSlide(null);
       heroTransitionTimerRef.current = null;
     }, 1500);
-  }, [heroSlides.length]);
+  }, []);
+
+  const showHeroSlide = useCallback((requestedIndex: number) => {
+    if (heroSlides.length < 2) return;
+    const nextIndex = (requestedIndex + heroSlides.length) % heroSlides.length;
+    const pendingIndex = nextIndex === activeHeroSlideRef.current ? null : nextIndex;
+    pendingHeroSlideRef.current = pendingIndex;
+    setPendingHeroSlide(pendingIndex);
+    if (pendingIndex !== null && pendingIndex === outgoingHeroSlide) finishHeroSlideLoad(pendingIndex);
+  }, [finishHeroSlideLoad, heroSlides.length, outgoingHeroSlide]);
 
   useEffect(() => {
-    if (!heroSettings.autoplayEnabled || heroPaused || heroSlides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
-    const timer = window.setInterval(() => {
-      showHeroSlide(activeHeroSlideRef.current + 1);
-    }, heroSettings.autoplayDelay);
-    return () => window.clearInterval(timer);
-  }, [heroPaused, heroSettings.autoplayDelay, heroSettings.autoplayEnabled, heroSlides.length, showHeroSlide]);
+    if (!heroReady || pendingHeroSlide !== null || !heroSettings.autoplayEnabled || heroPaused || heroSlides.length < 2 || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+    const timer = window.setTimeout(() => showHeroSlide(activeHeroSlideRef.current + 1), heroSettings.autoplayDelay);
+    return () => window.clearTimeout(timer);
+  }, [activeHeroSlide, heroReady, pendingHeroSlide, heroPaused, heroSettings.autoplayDelay, heroSettings.autoplayEnabled, heroSlides.length, showHeroSlide]);
 
   useEffect(() => () => {
     if (heroTransitionTimerRef.current !== null) {
       window.clearTimeout(heroTransitionTimerRef.current);
     }
   }, []);
-
-  useEffect(() => {
-    if (heroSlides.length < 2) return undefined;
-    let preloadTimer: number | null = null;
-    const preloadNextHero = () => {
-      preloadTimer = window.setTimeout(() => {
-        const nextIndex = (activeHeroSlide + 1) % heroSlides.length;
-        const src = imageSrcOrFallback(heroSlides[nextIndex]?.imageUrl, defaultHeroSlides[0].imageUrl);
-        const { props } = getImageProps({
-          src,
-          alt: "",
-          fill: true,
-          sizes: HERO_IMAGE_SIZES,
-          unoptimized: isPreoptimizedImageSource(src),
-        });
-        const preloadImage = new window.Image();
-        preloadImage.decoding = "async";
-        preloadImage.fetchPriority = "low";
-        preloadImage.sizes = props.sizes ?? HERO_IMAGE_SIZES;
-        preloadImage.srcset = props.srcSet ?? "";
-        preloadImage.src = props.src;
-        nextHeroPreloadRef.current = preloadImage;
-      }, 0);
-    };
-
-    if (document.readyState === "complete") preloadNextHero();
-    else window.addEventListener("load", preloadNextHero, { once: true });
-
-    return () => {
-      window.removeEventListener("load", preloadNextHero);
-      if (preloadTimer !== null) window.clearTimeout(preloadTimer);
-    };
-  }, [activeHeroSlide, heroSlides]);
 
   useEffect(() => {
     let storedFavorites: number[] = [];
@@ -488,7 +466,7 @@ export default function HomeClient({
       window.localStorage.removeItem(FAVORITES_STORAGE_KEY);
     }
     const hydrationTimer = window.setTimeout(() => {
-      setFavorites(storedFavorites);
+      if (storedFavorites.length) setFavorites(storedFavorites);
       setFavoritesReady(true);
     }, 0);
     return () => window.clearTimeout(hydrationTimer);
@@ -763,9 +741,9 @@ export default function HomeClient({
     heroTouchStartX.current = null;
   };
 
-  const toggleFavorite = (id: number) => setFavorites((current) =>
+  const toggleFavorite = useCallback((id: number) => setFavorites((current) =>
     current.includes(id) ? current.filter((item) => item !== id) : [...current, id]
-  );
+  ), []);
   const openQuickView = useCallback((product: Product, trigger: HTMLElement | null = null) => {
     setQuickViewTrigger(trigger ?? (document.activeElement instanceof HTMLElement ? document.activeElement : null));
     setSelected(product);
@@ -779,20 +757,30 @@ export default function HomeClient({
       : buildQuickViewSpecificationRows(selected)
     : [];
 
-  const renderProductCard = (product: Product) => {
-    const detailsHref = getProductDetailsHref(product);
-    const categoryLine = getHomeProductCategoryLine(product);
-    const brandLine = getHomeProductBrandLine(product);
-    return <article className="product-card" data-category={product.category} data-product-id={product.id} key={product.id}>
-      <Link className="product-card-link" href={detailsHref} aria-label={`عرض صفحة ${getProductDisplayName(product)}`} />
-      <div className="product-image">{product.category !== "printers" && product.badge?.trim() && <span className="product-badge">{product.badge}</span>}{product.category === "printers" || product.category === "papers" || isInkCategory(product.category) ? <ProductCardCartButton category={product.category === "printers" ? "printers" : product.category === "papers" ? "papers" : "inks"} productId={String(product.id)} productName={getProductDisplayName(product)} productUrl={detailsHref} image={product.image || DEFAULT_IMAGE_SRC} inkVariantCount={product.inkSpecifications?.variants.length} modelCount={(product.models ?? []).filter((model) => model.isActive).length}/> : null}<button type="button" className={favorites.includes(product.id) ? "heart active" : "heart"} onClick={() => toggleFavorite(product.id)} aria-label={favorites.includes(product.id) ? "إزالة من المفضلة" : "إضافة إلى المفضلة"} aria-pressed={favorites.includes(product.id)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6Z" /></svg></button><div className="product-image-link">{isInkCategory(product.category) ? <InkImageCarousel key={product.id} images={product.images?.length ? product.images : [product.image]} alt={getProductDisplayName(product)} variant="home-static" /> : <ProductImage src={product.image} alt={getProductDisplayName(product)} />}</div><button type="button" className="quick-view" onClick={(event) => openQuickView(product, event.currentTarget)} aria-label={`تفاصيل سريعة لـ ${getProductDisplayName(product)}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg><span>تفاصيل سريعة</span></button></div>
-      <div className="product-body">{brandLine && <span className="product-family" dir="auto">{brandLine}</span>}<div className="homepage-product-text-panel"><h3>{getProductDisplayName(product)}</h3>{categoryLine && <span className="product-category-line" dir="auto">{categoryLine}</span>}<ProductModelChips product={product} detailsHref={detailsHref} /></div></div>
-    </article>;
-  };
+  const homeProductSections = useMemo(() => {
+    if (pageView !== "home") return null;
+    const renderProductCard = (product: Product) => {
+      const detailsHref = getProductDetailsHref(product);
+      const categoryLine = getHomeProductCategoryLine(product);
+      const brandLine = getHomeProductBrandLine(product);
+      return <article className="product-card" data-category={product.category} data-product-id={product.id} key={product.id}>
+        <Link className="product-card-link" href={detailsHref} prefetch={false} aria-label={`عرض صفحة ${getProductDisplayName(product)}`} />
+        <div className="product-image">{product.category !== "printers" && product.badge?.trim() && <span className="product-badge">{product.badge}</span>}{product.category === "printers" || product.category === "papers" || isInkCategory(product.category) ? <ProductCardCartButton category={product.category === "printers" ? "printers" : product.category === "papers" ? "papers" : "inks"} productId={String(product.id)} productName={getProductDisplayName(product)} productUrl={detailsHref} image={product.image || DEFAULT_IMAGE_SRC} inkVariantCount={product.inkSpecifications?.variants.length} modelCount={(product.models ?? []).filter((model) => model.isActive).length}/> : null}<button type="button" className={favorites.includes(product.id) ? "heart active" : "heart"} onClick={() => toggleFavorite(product.id)} aria-label={favorites.includes(product.id) ? "إزالة من المفضلة" : "إضافة إلى المفضلة"} aria-pressed={favorites.includes(product.id)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6Z" /></svg></button><div className="product-image-link">{isInkCategory(product.category) ? <InkImageCarousel key={product.id} images={product.images?.length ? product.images : [product.image]} alt={getProductDisplayName(product)} variant="home-static" /> : <ProductImage src={product.image} alt={getProductDisplayName(product)} />}</div><button type="button" className="quick-view" onClick={(event) => openQuickView(product, event.currentTarget)} aria-label={`تفاصيل سريعة لـ ${getProductDisplayName(product)}`}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.6"/></svg><span>تفاصيل سريعة</span></button></div>
+        <div className="product-body">{brandLine && <span className="product-family" dir="auto">{brandLine}</span>}<div className="homepage-product-text-panel"><h3>{getProductDisplayName(product)}</h3>{categoryLine && <span className="product-category-line" dir="auto">{categoryLine}</span>}<ProductModelChips product={product} detailsHref={detailsHref} /></div></div>
+      </article>;
+    };
+    return STOREFRONT_CATEGORY_ORDER.map((categoryId) => {
+      const categoryProducts = products.filter((product) => productBelongsToPublicCategory(product.category, categoryId));
+      const productCards = categoryProducts.map(renderProductCard);
+      return <section className="home-category-section" id={`home-category-${categoryId}`} key={categoryId}>
+        <div className="home-category-heading"><h2>{PUBLIC_CATEGORY_DETAILS[categoryId].label}</h2><a href={PUBLIC_CATEGORY_DETAILS[categoryId].href}>عرض الكل <span aria-hidden="true">←</span></a></div>
+        {productCards.length ? <HomeProductSlider products={productCards} label={PUBLIC_CATEGORY_DETAILS[categoryId].label} /> : <p className="home-category-empty">لا توجد منتجات في هذا القسم حاليًا.</p>}
+      </section>;
+    });
+  }, [pageView, products, favorites, openQuickView, toggleFavorite]);
 
   return (
     <main id="main-content" tabIndex={-1} dir="rtl" className="home-page">
-      {pageView === "home" && <h1 className="seo-page-title">وكالة إسحاق العالمية للطابعات والأوراق والأحبار</h1>}
       <PublicTopBar settings={settings}/>
 
       <header className="header">
@@ -882,15 +870,21 @@ export default function HomeClient({
         <div className="hero-slide-stage">
           {heroSlides.map((slide, index) => (
             <article key={slide.id} className={index === activeHeroSlide ? "hero-slide active" : "hero-slide"} aria-hidden={index !== activeHeroSlide}>
-              {(index === activeHeroSlide || index === outgoingHeroSlide) && (
+              {(index === activeHeroSlide || index === outgoingHeroSlide || index === pendingHeroSlide) && (
                 <Image
-                  src={imageSrcOrFallback(slide.imageUrl, defaultHeroSlides[0].imageUrl)}
+                  src={failedHeroSlides.includes(index) ? defaultHeroSlides[0].imageUrl : slide.imageUrl}
                   alt={index === activeHeroSlide ? (slide.imageAlt || slide.title) : ""}
                   fill
                   sizes={HERO_IMAGE_SIZES}
                   className="hero-slide-image"
-                  priority={index === 0}
-                  fetchPriority={index === 0 ? "high" : "auto"}
+                  loading="eager"
+                  fetchPriority={index === 0 && !heroReady ? "high" : "auto"}
+                  unoptimized={false}
+                  onLoad={() => finishHeroSlideLoad(index)}
+                  onError={() => {
+                    if (failedHeroSlides.includes(index) || slide.imageUrl === defaultHeroSlides[0].imageUrl) finishHeroSlideLoad(index);
+                    else setFailedHeroSlides((current) => current.includes(index) ? current : [...current, index]);
+                  }}
                 />
               )}
             </article>
@@ -912,6 +906,11 @@ export default function HomeClient({
         </div>}
       </section>
 
+      <div className="container home-intro">
+        <h1>{businessProfile.name} للطابعات ومستلزمات الطباعة</h1>
+        <p>نوفر <Link href="/printers">طابعات إبسون</Link> و<Link href="/inks">أحبار الطابعات</Link> و<Link href="/papers">أوراق الطباعة</Link> للأفراد والشركات. زرنا في <a href="#contact">شارع صخر بصنعاء</a> أو استفسر عن التوصيل إلى محافظتك.</p>
+      </div>
+
       <section className="storefront-categories" id="categories" aria-labelledby="storefront-categories-title"><div className="container">
         <div className="storefront-section-heading"><h2 id="storefront-categories-title">تسوق حسب الفئة</h2></div>
         <StorefrontCategoryLinks products={products}/>
@@ -921,11 +920,7 @@ export default function HomeClient({
 
       {pageView === "home" && <>
       <section className="products-section" id="products"><div className="container">
-        <div className="home-category-sections">{STOREFRONT_CATEGORY_ORDER.map((categoryId) => {
-          const categoryProducts = products.filter((product) => productBelongsToPublicCategory(product.category, categoryId));
-          const productCards = categoryProducts.map(renderProductCard);
-          return <section className="home-category-section" id={`home-category-${categoryId}`} key={categoryId}><div className="home-category-heading"><h2>{PUBLIC_CATEGORY_DETAILS[categoryId].label}</h2><a href={PUBLIC_CATEGORY_DETAILS[categoryId].href}>عرض الكل <span aria-hidden="true">←</span></a></div>{categoryProducts.length ? <HomeProductSlider products={productCards} label={PUBLIC_CATEGORY_DETAILS[categoryId].label} /> : <p className="home-category-empty">لا توجد منتجات في هذا القسم حاليًا.</p>}</section>;
-        })}</div>
+        <div className="home-category-sections">{homeProductSections}</div>
       </div></section>
 
       <nav ref={categoryStripRef} className="category-strip home-category-strip storefront-quick-categories" aria-label="أقسام المنتجات">

@@ -52,7 +52,7 @@ test("the single-product save path updates only the matching id and preserves nu
     readFile(new URL("../app/api/site/route.ts", import.meta.url), "utf8"),
     readFile(new URL("../app/admin/admin-dashboard.tsx", import.meta.url), "utf8"),
   ]);
-  const updateProductSource = database.match(/export async function updateProduct[\s\S]+?\n}\n/)?.[0] ?? "";
+  const updateProductSource = database.match(/export async function updateProduct[\s\S]+?\r?\n}\r?\n/)?.[0] ?? "";
 
   assert.match(updateProductSource, /saveProductWithModels\(product, false\)/);
   assert.doesNotMatch(updateProductSource, /\.delete\(/);
@@ -102,8 +102,8 @@ test("daily product CRUD uses row-scoped insert, update and delete without repla
     readFile(new URL("../app/api/site/route.ts", import.meta.url), "utf8"),
     readFile(new URL("../app/admin/admin-dashboard.tsx", import.meta.url), "utf8"),
   ]);
-  const createSource = database.match(/export async function createProduct[\s\S]+?\n}\n/)?.[0] ?? "";
-  const deleteSource = database.match(/export async function removeProduct[\s\S]+?\n}\n/)?.[0] ?? "";
+  const createSource = database.match(/export async function createProduct[\s\S]+?\r?\n}\r?\n/)?.[0] ?? "";
+  const deleteSource = database.match(/export async function removeProduct[\s\S]+?\r?\n}\r?\n/)?.[0] ?? "";
 
   assert.match(createSource, /saveProductWithModels\(product, true\)/);
   assert.doesNotMatch(createSource, /replaceSiteData|\.update\(|\.delete\(/);

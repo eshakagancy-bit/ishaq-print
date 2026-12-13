@@ -13,7 +13,11 @@ body { margin:0; background:#fff; color:var(--ink); font-family:"Alexandria",Tah
 .skip-link { position:fixed; z-index:1000; top:10px; right:10px; padding:12px 16px; border-radius:8px; background:var(--navy); color:#fff; font-weight:800; transform:translateY(-160%); transition:transform .18s ease; }
 .skip-link:focus { transform:translateY(0); }
 :where(a,button,input,select,textarea,[tabindex]:not([tabindex="-1"])):focus-visible { outline:3px solid var(--cyan); outline-offset:3px; }
-.seo-page-title { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.home-intro { padding-block:clamp(20px,4vw,38px) 0; }
+.home-intro h1 { margin:0; color:var(--store-navy); font-size:clamp(22px,3.1vw,38px); line-height:1.45; }
+.home-intro p,.category-products-title p { max-width:68ch; margin:10px 0 0; color:var(--muted); line-height:1.85; }
+.home-intro a,.category-intro-links a { color:var(--cyan-dark); text-decoration:underline; text-underline-offset:.2em; }
+.category-intro-links { display:flex; flex-wrap:wrap; gap:8px 20px; margin-top:12px; }
 .sr-only { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 .product-family,.product-body h3,.category-product-content h2,.modal-content h2,.modal-specs dd,.printer-key-info dd,.printer-spec-table td,.printer-summary h1,.product-details-breadcrumb b,.similar-printers b { unicode-bidi:plaintext; }
 a { color:inherit; text-decoration:none; }
@@ -212,7 +216,7 @@ button { cursor:pointer; }
 .price strong { font-size:13px; color:var(--ink); }
 .product-footer>a { border:1px solid #b9dfe6; background:#f3fbfc; color:var(--cyan-dark); border-radius:7px; padding:9px 11px; font-size:10px; font-weight:800; transition:background .2s ease,border-color .2s ease; }
 .product-footer>a:hover { border-color:var(--cyan); background:#e8f8fa; }
-.categories-view,.hero-slider,.products-section { animation:view-enter .38s ease both; }
+.categories-view,.products-section { animation:view-enter .38s ease both; }
 .categories-index-page { min-height:100vh; overflow-x:clip; background:#f5f8f9; }
 .categories-index-header { border-bottom:1px solid var(--line); background:var(--main-header-background); }
 .categories-index-header .container { min-height:82px; display:flex; align-items:center; justify-content:space-between; gap:20px; }

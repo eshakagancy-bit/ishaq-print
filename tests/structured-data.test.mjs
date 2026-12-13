@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
+import { businessProfile } from "../app/business-profile.js";
+import { publicBusinessSchedule } from "../app/business-hours.ts";
 import {
   LOCAL_BUSINESS_ID,
   ORGANIZATION_ID,
@@ -48,8 +50,17 @@ const product = {
   }],
 };
 
-test("home JSON-LD defines linked Organization and LocalBusiness with real profiles", () => {
-  const data = buildHomeStructuredData();
+test("home JSON-LD links the approved Organization, LocalBusiness and WebSite", () => {
+  const settings = {
+    address: businessProfile.address,
+    salesPhone: "01472266",
+    customerServicePhone: businessProfile.phones.customerService,
+    generalWhatsapp: businessProfile.phones.consultation,
+    workWeekdays: businessProfile.hours.days,
+    workStartTime: businessProfile.hours.opens,
+    workEndTime: businessProfile.hours.closes,
+  };
+  const data = buildHomeStructuredData(settings, publicBusinessSchedule(settings));
   assert.equal(data["@context"], "https://schema.org");
   const graph = data["@graph"];
   assert.ok(Array.isArray(graph));
@@ -60,6 +71,19 @@ test("home JSON-LD defines linked Organization and LocalBusiness with real profi
   assert.equal(localBusiness.parentOrganization["@id"], ORGANIZATION_ID);
   assert.equal(organization.name, "وكالة إسحاق العالمية");
   assert.equal(organization.alternateName, "ESHAK INTERNATIONAL AGENCY");
+  assert.equal(localBusiness.telephone, "+967778989866");
+  assert.equal(localBusiness.address.streetAddress, "شارع صخر من جهة الدائري");
+  assert.deepEqual(localBusiness.contactPoint.map(({ telephone }) => telephone), ["+967774666202", "+9671472266", "+967777000725"]);
+  assert.deepEqual(localBusiness.openingHoursSpecification, {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"].map((day) => `https://schema.org/${day}`),
+    opens: "09:30",
+    closes: "22:00",
+  });
+  const webSite = graph.find((item) => item["@type"] === "WebSite");
+  assert.equal(webSite.name, organization.name);
+  assert.equal(webSite.url, organization.url);
+  assert.equal(webSite.publisher["@id"], ORGANIZATION_ID);
   assert.match(organization.logo, /^https:\/\/ishaq-print-zeta\.vercel\.app\//);
   assert.deepEqual(organization.sameAs, [
     "https://www.instagram.com/eshak_gruop_agancy",

@@ -1,0 +1,142 @@
+[
+  {
+    "version": 1,
+    "sourceId": "demo-buying-guide-01",
+    "title": "اختيار طابعة مكتبية",
+    "author": "فريق التحرير",
+    "categorySlug": "buying-guides",
+    "doc": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "ابدأ بمراجعة حجم الطباعة الشهري."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "version": 1,
+    "sourceId": "demo-table-guide-01",
+    "title": "مقارنة احتياجات الطباعة",
+    "author": "فريق التحرير",
+    "categorySlug": "buying-guides",
+    "productIds": [
+      "501"
+    ],
+    "doc": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2,
+            "dir": "rtl"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "الاستخدام المكتبي"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "تصفح الطابعات",
+              "marks": [
+                {
+                  "type": "link",
+                  "attrs": {
+                    "href": "/printers"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "content": [
+            {
+              "type": "tableRow",
+              "content": [
+                {
+                  "type": "tableHeader",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "الخيار"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "tableHeader",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "المقاس"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tableRow",
+              "content": [
+                {
+                  "type": "tableCell",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "الحبر النافث"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "tableCell",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "attrs": {
+                        "dir": "ltr"
+                      },
+                      "content": [
+                        {
+                          "type": "text",
+                          "text": "A4"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

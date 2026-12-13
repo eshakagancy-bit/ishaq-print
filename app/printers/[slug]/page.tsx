@@ -35,8 +35,8 @@ const getPrinter = (slug: string) => isPublicCategoryEnabled("printers") ? getPr
 
 function getWhatsappLink(product: StoredProduct, request: "quote" | "specialist") {
   const message = request === "quote"
-    ? `مرحبًا مجموعة إسحاق العالمية، أريد طلب عرض سعر للطابعة: ${product.name}.`
-    : `مرحبًا مجموعة إسحاق العالمية، أريد التواصل مع المختص بخصوص الطابعة: ${product.name}.`;
+    ? `مرحبًا وكالة إسحاق العالمية، أريد طلب عرض سعر للطابعة: ${product.name}.`
+    : `مرحبًا وكالة إسحاق العالمية، أريد التواصل مع المختص بخصوص الطابعة: ${product.name}.`;
   return specialistWhatsappHref("printers", message);
 }
 
@@ -94,7 +94,7 @@ export default async function PrinterDetailsPage({ params, searchParams }: PageP
         <div className="container">
           <Link href="/printers" className="printer-back-link">العودة إلى الطابعات</Link>
           <Link href="/" aria-label="الصفحة الرئيسية">
-            <Image src="/brand/eshak-logo.png" alt="مجموعة إسحاق العالمية" width={170} height={74} sizes="170px" loading="eager" fetchPriority="low" />
+            <Image src="/brand/eshak-logo.png" alt="وكالة إسحاق العالمية" width={170} height={74} sizes="170px" loading="eager" fetchPriority="low" />
           </Link>
           <div className="detail-header-actions"><CartHeaderButton/><PublicSearchControl variant="icon"/></div>
         </div>

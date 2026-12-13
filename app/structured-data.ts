@@ -1,5 +1,8 @@
-import type { StoredProduct } from "./site-defaults";
+import type { SiteSettings, StoredProduct } from "./site-defaults";
 import { SITE_NAME, SITE_URL } from "./seo-constants.js";
+import { businessProfile } from "./business-profile.js";
+import type { publicBusinessSchedule } from "./business-hours";
+import { normalizeYemenPhone } from "./contact-links-core.js";
 
 type JsonLdObject = Record<string, unknown>;
 
@@ -19,6 +22,9 @@ type ProductStructuredDataInput = {
 
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 export const LOCAL_BUSINESS_ID = `${SITE_URL}/#localbusiness`;
+const schemaWeekdays = {
+  sat: "Saturday", sun: "Sunday", mon: "Monday", tue: "Tuesday", wed: "Wednesday", thu: "Thursday", fri: "Friday",
+} as const;
 
 const SOCIAL_PROFILE_URLS = [
   "https://www.instagram.com/eshak_gruop_agancy",
@@ -36,22 +42,25 @@ function compactObject(entries: Array<[string, unknown]>) {
   }));
 }
 
-export function buildHomeStructuredData(): JsonLdObject {
+export function buildHomeStructuredData(
+  settings: Pick<SiteSettings, "address" | "salesPhone" | "customerServicePhone" | "generalWhatsapp">,
+  schedule: ReturnType<typeof publicBusinessSchedule>,
+): JsonLdObject {
   const shared = {
     name: SITE_NAME,
-    alternateName: "ESHAK INTERNATIONAL AGENCY",
+    alternateName: businessProfile.englishName,
     url: SITE_URL,
     logo: absoluteSiteUrl("/brand/eshak-logo.png"),
-    telephone: "+967778989866",
+    telephone: businessProfile.phones.primary,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "شارع صخر - بداية الدائري",
-      addressLocality: "صنعاء",
-      addressCountry: "YE",
+      streetAddress: settings.address.replace(/^صنعاء\s*[–-]\s*/, ""),
+      addressLocality: businessProfile.city,
+      addressCountry: businessProfile.countryCode,
     },
     areaServed: {
       "@type": "Country",
-      name: "Yemen",
+      name: businessProfile.country,
     },
     sameAs: [...SOCIAL_PROFILE_URLS],
   };
@@ -69,6 +78,26 @@ export function buildHomeStructuredData(): JsonLdObject {
         "@id": LOCAL_BUSINESS_ID,
         ...shared,
         parentOrganization: { "@id": ORGANIZATION_ID },
+        contactPoint: [
+          { "@type": "ContactPoint", contactType: "customer service", telephone: `+${normalizeYemenPhone(settings.customerServicePhone, businessProfile.phones.customerService)}` },
+          { "@type": "ContactPoint", contactType: "sales", telephone: `+${normalizeYemenPhone(settings.salesPhone, businessProfile.phones.sales)}` },
+          { "@type": "ContactPoint", contactType: "consultation", telephone: `+${normalizeYemenPhone(settings.generalWhatsapp, businessProfile.phones.consultation)}` },
+        ],
+        ...(schedule.days.length > 0 && { openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: schedule.days.map(({ id }) => `https://schema.org/${schemaWeekdays[id]}`),
+          opens: schedule.opens,
+          closes: schedule.closes,
+        } }),
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: SITE_NAME,
+        alternateName: businessProfile.englishName,
+        url: SITE_URL,
+        inLanguage: "ar",
+        publisher: { "@id": ORGANIZATION_ID },
       },
     ],
   };

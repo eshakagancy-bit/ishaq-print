@@ -29,7 +29,7 @@ test("Hero admin recommends and previews the adopted 2048 by 1152 WebP format", 
   assert.match(styles, /\.hero-slides-row img \{[^}]*height:auto;[^}]*aspect-ratio:16\/9;[^}]*object-fit:contain;/);
 });
 
-test("Hero keeps selective preoptimized-image bypass instead of disabling optimization globally", async () => {
+test("Hero requests responsive images while other storefront images retain their defaults", async () => {
   const [hero, wrapper, config] = await Promise.all([
     read("app/home-client.tsx"),
     read("app/storefront-image.tsx"),
@@ -38,6 +38,7 @@ test("Hero keeps selective preoptimized-image bypass instead of disabling optimi
 
   assert.match(hero, /import Image from "\.\/storefront-image"/);
   assert.match(wrapper, /isPreoptimizedImageSource/);
-  assert.match(wrapper, /unoptimized=\{Boolean\(unoptimized \|\| preoptimized\)\}/);
+  assert.match(wrapper, /unoptimized=\{unoptimized \?\? preoptimized\}/);
+  assert.match(hero, /className="hero-slide-image"[\s\S]*?unoptimized=\{false\}/);
   assert.doesNotMatch(config, /unoptimized\s*:\s*true/);
 });

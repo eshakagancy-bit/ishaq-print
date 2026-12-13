@@ -1,0 +1,684 @@
+{
+  "production": "https://ishaq-print-zeta.vercel.app",
+  "date": "2026-12-13",
+  "sitemapCount": 119,
+  "productCount": 99,
+  "products": [
+    {
+      "id": 1784573307385,
+      "slug": "1784573307385-epson-ecotank-l15150",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573307385-epson-ecotank-l15150",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573307385-epson-ecotank-l15150"
+    },
+    {
+      "id": 1784573381539,
+      "slug": "1784573381539-epson-ecotank-l3210",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573381539-epson-ecotank-l3210",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573381539-epson-ecotank-l3210"
+    },
+    {
+      "id": 1784573456216,
+      "slug": "1784573456216-epson-ecotank-l3250",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573456216-epson-ecotank-l3250",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573456216-epson-ecotank-l3250"
+    },
+    {
+      "id": 1784573491085,
+      "slug": "1784573491085-epson-workforce-enterprise-wf-c20750",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573491085-epson-workforce-enterprise-wf-c20750",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573491085-epson-workforce-enterprise-wf-c20750"
+    },
+    {
+      "id": 1784573512133,
+      "slug": "1784573512133-epson-workforce-enterprise-am-c6000",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573512133-epson-workforce-enterprise-am-c6000",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573512133-epson-workforce-enterprise-am-c6000"
+    },
+    {
+      "id": 1784573531690,
+      "slug": "1784573531690-epson-workforce-enterprise-am-c4000",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573531690-epson-workforce-enterprise-am-c4000",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573531690-epson-workforce-enterprise-am-c4000"
+    },
+    {
+      "id": 1784573559103,
+      "slug": "1784573559103-epson-workforce-enterprise-am-c5000",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573559103-epson-workforce-enterprise-am-c5000",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573559103-epson-workforce-enterprise-am-c5000"
+    },
+    {
+      "id": 1784573642246,
+      "slug": "1784573642246-epson-workforce-pro-wf-c878r",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573642246-epson-workforce-pro-wf-c878r",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573642246-epson-workforce-pro-wf-c878r"
+    },
+    {
+      "id": 1784573671884,
+      "slug": "1784573671884-epson-workforce-pro-wf-c8610",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573671884-epson-workforce-pro-wf-c8610",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573671884-epson-workforce-pro-wf-c8610"
+    },
+    {
+      "id": 1784573705610,
+      "slug": "1784573705610-epson-workforce-pro-wf-c579r",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573705610-epson-workforce-pro-wf-c579r",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573705610-epson-workforce-pro-wf-c579r"
+    },
+    {
+      "id": 1784573743180,
+      "slug": "1784573743180-epson-workforce-wf-7835dtwf",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573743180-epson-workforce-wf-7835dtwf",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784573743180-epson-workforce-wf-7835dtwf"
+    },
+    {
+      "id": 1784643035858,
+      "slug": "1784643035858-epson-ecotank-l11050",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784643035858-epson-ecotank-l11050",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784643035858-epson-ecotank-l11050"
+    },
+    {
+      "id": 1784643389192,
+      "slug": "1784643389192-epson-ecotank-l18050",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784643389192-epson-ecotank-l18050",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784643389192-epson-ecotank-l18050"
+    },
+    {
+      "id": 1784644019059,
+      "slug": "1784644019059-epson-ecotank-l4260",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644019059-epson-ecotank-l4260",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644019059-epson-ecotank-l4260"
+    },
+    {
+      "id": 1784644090902,
+      "slug": "1784644090902-epson-ecotank-l6270",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644090902-epson-ecotank-l6270",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644090902-epson-ecotank-l6270"
+    },
+    {
+      "id": 1784644156480,
+      "slug": "1784644156480-epson-ecotank-l6490",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644156480-epson-ecotank-l6490",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644156480-epson-ecotank-l6490"
+    },
+    {
+      "id": 1784644237712,
+      "slug": "1784644237712-epson-ecotank-l8050",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644237712-epson-ecotank-l8050",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644237712-epson-ecotank-l8050"
+    },
+    {
+      "id": 1784644328775,
+      "slug": "1784644328775-epson-ecotank-l8180",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644328775-epson-ecotank-l8180",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784644328775-epson-ecotank-l8180"
+    },
+    {
+      "id": 1784646231295,
+      "slug": "1784646231295-epson-workforce-pro-wf-c5390",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646231295-epson-workforce-pro-wf-c5390",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646231295-epson-workforce-pro-wf-c5390"
+    },
+    {
+      "id": 1784646445851,
+      "slug": "1784646445851-epson-workforce-pro-wf-c5890",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646445851-epson-workforce-pro-wf-c5890",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646445851-epson-workforce-pro-wf-c5890"
+    },
+    {
+      "id": 1784646618603,
+      "slug": "1784646618603-epson-workforce-pro-wf-c8690",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646618603-epson-workforce-pro-wf-c8690",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646618603-epson-workforce-pro-wf-c8690"
+    },
+    {
+      "id": 1784646662025,
+      "slug": "1784646662025-epson-workforce-pro-em-c800rdwf",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646662025-epson-workforce-pro-em-c800rdwf",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784646662025-epson-workforce-pro-em-c800rdwf"
+    },
+    {
+      "id": 1784735607551,
+      "slug": "1784735607551-epson-fx-890",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784735607551-epson-fx-890",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784735607551-epson-fx-890"
+    },
+    {
+      "id": 1784735657440,
+      "slug": "1784735657440-epson-lq-690",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784735657440-epson-lq-690",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784735657440-epson-lq-690"
+    },
+    {
+      "id": 1784735750903,
+      "slug": "1784735750903-lq-350",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1784735750903-lq-350",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1784735750903-lq-350"
+    },
+    {
+      "id": 1784826877595,
+      "slug": "1784826877595-300-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784826877595-300-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784826877595-300-50"
+    },
+    {
+      "id": 1784826911295,
+      "slug": "1784826911295-260-20",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784826911295-260-20",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784826911295-260-20"
+    },
+    {
+      "id": 1784826950531,
+      "slug": "1784826950531-150-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784826950531-150-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784826950531-150-50"
+    },
+    {
+      "id": 1784827045266,
+      "slug": "1784827045266-180",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827045266-180",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827045266-180"
+    },
+    {
+      "id": 1784827118752,
+      "slug": "1784827118752-260",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827118752-260",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827118752-260"
+    },
+    {
+      "id": 1784827146341,
+      "slug": "1784827146341-120",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827146341-120",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827146341-120"
+    },
+    {
+      "id": 1784827181199,
+      "slug": "1784827181199-108-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827181199-108-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827181199-108-50"
+    },
+    {
+      "id": 1784827212739,
+      "slug": "1784827212739-125-100",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827212739-125-100",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1784827212739-125-100"
+    },
+    {
+      "id": 1785436371873,
+      "slug": "1785436371873-500ml-sqm",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785436371873-500ml-sqm",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785436371873-500ml-sqm"
+    },
+    {
+      "id": 1785613292781,
+      "slug": "1785613292781-sqm-dye-0005",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785613292781-sqm-dye-0005",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785613292781-sqm-dye-0005"
+    },
+    {
+      "id": 1785614704244,
+      "slug": "1785614704244-100ml-qm",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614704244-100ml-qm",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614704244-100ml-qm"
+    },
+    {
+      "id": 1785614784716,
+      "slug": "1785614784716-1000ml-qm-wf-c20750",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614784716-1000ml-qm-wf-c20750",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614784716-1000ml-qm-wf-c20750"
+    },
+    {
+      "id": 1785614841661,
+      "slug": "1785614841661-sqm",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614841661-sqm",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614841661-sqm"
+    },
+    {
+      "id": 1785614888877,
+      "slug": "1785614888877-500ml-sqm",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614888877-500ml-sqm",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614888877-500ml-sqm"
+    },
+    {
+      "id": 1785614968465,
+      "slug": "1785614968465-500ml-sqm-dtf",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614968465-500ml-sqm-dtf",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785614968465-500ml-sqm-dtf"
+    },
+    {
+      "id": 1785615020399,
+      "slug": "1785615020399-500ml-sqm-5390",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785615020399-500ml-sqm-5390",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785615020399-500ml-sqm-5390"
+    },
+    {
+      "id": 1785615049745,
+      "slug": "1785615049745-500ml-sqm-8690",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785615049745-500ml-sqm-8690",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785615049745-500ml-sqm-8690"
+    },
+    {
+      "id": 1785615129114,
+      "slug": "1785615129114-500ml-sqm",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785615129114-500ml-sqm",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785615129114-500ml-sqm"
+    },
+    {
+      "id": 1785692107684,
+      "slug": "1785692107684-70ml-qm-4",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785692107684-70ml-qm-4",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785692107684-70ml-qm-4"
+    },
+    {
+      "id": 1785693562090,
+      "slug": "1785693562090-100ml-qm-6",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785693562090-100ml-qm-6",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785693562090-100ml-qm-6"
+    },
+    {
+      "id": 1785695633529,
+      "slug": "1785695633529-70ml-qm-6",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1785695633529-70ml-qm-6",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1785695633529-70ml-qm-6"
+    },
+    {
+      "id": 1786283698362,
+      "slug": "1786283698362-500ml-sqm-850",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1786283698362-500ml-sqm-850",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1786283698362-500ml-sqm-850"
+    },
+    {
+      "id": 1786284107858,
+      "slug": "1786284107858-100ml-qm-6",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1786284107858-100ml-qm-6",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1786284107858-100ml-qm-6"
+    },
+    {
+      "id": 1786284579967,
+      "slug": "1786284579967-1000ml-qm",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1786284579967-1000ml-qm",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1786284579967-1000ml-qm"
+    },
+    {
+      "id": 1786906285174,
+      "slug": "1786906285174-ecotank-l3160",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1786906285174-ecotank-l3160",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1786906285174-ecotank-l3160"
+    },
+    {
+      "id": 1786906349401,
+      "slug": "1786906349401-ecotank-l3266",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1786906349401-ecotank-l3266",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1786906349401-ecotank-l3266"
+    },
+    {
+      "id": 1786987310455,
+      "slug": "1786987310455-qm-500ml-4",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1786987310455-qm-500ml-4",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1786987310455-qm-500ml-4"
+    },
+    {
+      "id": 1787077597280,
+      "slug": "1787077597280-260-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077597280-260-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077597280-260-50"
+    },
+    {
+      "id": 1787077645183,
+      "slug": "1787077645183-300-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077645183-300-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077645183-300-50"
+    },
+    {
+      "id": 1787077749431,
+      "slug": "1787077749431-260-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077749431-260-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077749431-260-50"
+    },
+    {
+      "id": 1787077774752,
+      "slug": "1787077774752-230-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077774752-230-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077774752-230-50"
+    },
+    {
+      "id": 1787077980684,
+      "slug": "1787077980684-120-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077980684-120-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787077980684-120-50"
+    },
+    {
+      "id": 1787078005669,
+      "slug": "1787078005669-300-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787078005669-300-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787078005669-300-50"
+    },
+    {
+      "id": 1787078044896,
+      "slug": "1787078044896-108-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787078044896-108-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787078044896-108-50"
+    },
+    {
+      "id": 1787078995046,
+      "slug": "1787078995046-300-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787078995046-300-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787078995046-300-50"
+    },
+    {
+      "id": 1787079024041,
+      "slug": "1787079024041-260-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079024041-260-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079024041-260-50"
+    },
+    {
+      "id": 1787079042081,
+      "slug": "1787079042081-230-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079042081-230-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079042081-230-50"
+    },
+    {
+      "id": 1787079134565,
+      "slug": "1787079134565-180-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079134565-180-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079134565-180-50"
+    },
+    {
+      "id": 1787079166960,
+      "slug": "1787079166960-260-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079166960-260-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787079166960-260-50"
+    },
+    {
+      "id": 1787164511432,
+      "slug": "1787164511432-260-100",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787164511432-260-100",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787164511432-260-100"
+    },
+    {
+      "id": 1787164678440,
+      "slug": "1787164678440-260-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787164678440-260-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787164678440-260-50"
+    },
+    {
+      "id": 1787165665564,
+      "slug": "1787165665564-260-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787165665564-260-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787165665564-260-50"
+    },
+    {
+      "id": 1787165793164,
+      "slug": "1787165793164-230-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787165793164-230-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787165793164-230-50"
+    },
+    {
+      "id": 1787165889805,
+      "slug": "1787165889805-260",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787165889805-260",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787165889805-260"
+    },
+    {
+      "id": 1787166006424,
+      "slug": "1787166006424-120-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166006424-120-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166006424-120-50"
+    },
+    {
+      "id": 1787166125011,
+      "slug": "1787166125011-260",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166125011-260",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166125011-260"
+    },
+    {
+      "id": 1787166475684,
+      "slug": "1787166475684-150-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166475684-150-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166475684-150-50"
+    },
+    {
+      "id": 1787166576839,
+      "slug": "1787166576839-150-50",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166576839-150-50",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers/1787166576839-150-50"
+    },
+    {
+      "id": 1787597104874,
+      "slug": "1787597104874-ecotank-l4360",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597104874-ecotank-l4360",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597104874-ecotank-l4360"
+    },
+    {
+      "id": 1787597137519,
+      "slug": "1787597137519-ecotank-l5298",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597137519-ecotank-l5298",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597137519-ecotank-l5298"
+    },
+    {
+      "id": 1787597190746,
+      "slug": "1787597190746-ecotank-l6290",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597190746-ecotank-l6290",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597190746-ecotank-l6290"
+    },
+    {
+      "id": 1787597589190,
+      "slug": "1787597589190-ecotank-l5290",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597589190-ecotank-l5290",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787597589190-ecotank-l5290"
+    },
+    {
+      "id": 1787598658233,
+      "slug": "1787598658233-ecotank-l14150",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598658233-ecotank-l14150",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598658233-ecotank-l14150"
+    },
+    {
+      "id": 1787598690505,
+      "slug": "1787598690505-epson-workforce-pro-wf-c529r",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598690505-epson-workforce-pro-wf-c529r",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598690505-epson-workforce-pro-wf-c529r"
+    },
+    {
+      "id": 1787598795673,
+      "slug": "1787598795673-wf-m5799dwf",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598795673-wf-m5799dwf",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598795673-wf-m5799dwf"
+    },
+    {
+      "id": 1787598816157,
+      "slug": "1787598816157-ecotank-l15180",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598816157-ecotank-l15180",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1787598816157-ecotank-l15180"
+    },
+    {
+      "id": 1788286346249,
+      "slug": "1788286346249-hp",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788286346249-hp",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788286346249-hp"
+    },
+    {
+      "id": 1788374176447,
+      "slug": "1788374176447-hp",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788374176447-hp",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788374176447-hp"
+    },
+    {
+      "id": 1788629545462,
+      "slug": "1788629545462-canon",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788629545462-canon",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788629545462-canon"
+    },
+    {
+      "id": 1788631311908,
+      "slug": "1788631311908-samsung",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788631311908-samsung",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788631311908-samsung"
+    },
+    {
+      "id": 1788635618134,
+      "slug": "1788635618134-samsung",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788635618134-samsung",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788635618134-samsung"
+    },
+    {
+      "id": 1788716314529,
+      "slug": "1788716314529-brother",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788716314529-brother",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788716314529-brother"
+    },
+    {
+      "id": 1788719621020,
+      "slug": "1788719621020-brother",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788719621020-brother",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788719621020-brother"
+    },
+    {
+      "id": 1788720949429,
+      "slug": "1788720949429-qm-dye-500",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788720949429-qm-dye-500",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788720949429-qm-dye-500"
+    },
+    {
+      "id": 1788722994024,
+      "slug": "1788722994024-xerox",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788722994024-xerox",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788722994024-xerox"
+    },
+    {
+      "id": 1788723840192,
+      "slug": "1788723840192-xerox",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788723840192-xerox",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788723840192-xerox"
+    },
+    {
+      "id": 1788725258399,
+      "slug": "1788725258399-ricoh",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788725258399-ricoh",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788725258399-ricoh"
+    },
+    {
+      "id": 1788802115382,
+      "slug": "1788802115382-lexmark",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788802115382-lexmark",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788802115382-lexmark"
+    },
+    {
+      "id": 1788804218765,
+      "slug": "1788804218765-minolta",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks/1788804218765-minolta",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks/1788804218765-minolta"
+    },
+    {
+      "id": 1795975419507,
+      "slug": "1795975419507-ep-wf-m21000",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975419507-ep-wf-m21000",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975419507-ep-wf-m21000"
+    },
+    {
+      "id": 1795975494779,
+      "slug": "1795975494779-ep-5899",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975494779-ep-5899",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975494779-ep-5899"
+    },
+    {
+      "id": 1795975531187,
+      "slug": "1795975531187-ep-am-c400",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975531187-ep-am-c400",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975531187-ep-am-c400"
+    },
+    {
+      "id": 1795975586294,
+      "slug": "1795975586294-ep-wf-c8100",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975586294-ep-wf-c8100",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975586294-ep-wf-c8100"
+    },
+    {
+      "id": 1795975620055,
+      "slug": "1795975620055-ep-wf-c8101r",
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975620055-ep-wf-c8101r",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers/1795975620055-ep-wf-c8101r"
+    }
+  ],
+  "otherPages": [
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/categories",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/categories"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/printers",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/printers"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/papers",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/papers"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/inks",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/inks"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/laser-inks",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/laser-inks"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/maintenance",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/maintenance"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-ink-selection",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-ink-selection"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-l3250-vs-l4260",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-l3250-vs-l4260"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-l8050-guide",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-l8050-guide"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-l8050-vs-l18050",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-l8050-vs-l18050"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-office-printers",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/epson-office-printers"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/glossy-vs-matte-paper",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/glossy-vs-matte-paper"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/laser-toner-guide",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/laser-toner-guide"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/original-vs-compatible-ink",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/original-vs-compatible-ink"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/print-banding-troubleshooting",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/print-banding-troubleshooting"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/printer-buying-guide-yemen",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/printer-buying-guide-yemen"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/printhead-care",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/printhead-care"
+    },
+    {
+      "sitemapUrl": "https://ishaq-print-zeta.vercel.app/blog/reduce-printing-costs",
+      "canonicalUrl": "https://ishaq-print-zeta.vercel.app/blog/reduce-printing-costs"
+    }
+  ]
+}

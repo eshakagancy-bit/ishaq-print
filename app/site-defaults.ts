@@ -4,6 +4,8 @@ import type { PaperSpecifications } from "./paper-specifications";
 import type { InkSpecifications } from "./ink-specifications";
 import type { PrinterPageContent } from "./printer-page-content";
 import type { LaserInkColorMode } from "./laser-inks";
+import { businessProfile } from "./business-profile.js";
+import { formatArabicBusinessHours } from "./business-hours";
 
 export type AdminLoginRateLimitResult = { allowed: boolean; retryAfterSeconds: number };
 
@@ -64,8 +66,8 @@ export type ProductPurchaseBenefits = {
 };
 
 export const defaultProductPurchaseBenefits: ProductPurchaseBenefits = {
-  title: "لماذا تشتري من مجموعة إسحاق العالمية؟",
-  description: "اختيار الطابعة المناسبة لا يعتمد على المواصفات فقط، بل على طبيعة استخدامك وحجم العمل الذي تحتاج إليه. في مجموعة إسحاق العالمية نساعدك على اختيار الحل المناسب لاحتياجاتك، مع توفير المنتجات والمواد الاستهلاكية والخدمات المرتبطة بها حسب المتاح.",
+  title: `لماذا تشتري من ${businessProfile.name}؟`,
+  description: `اختيار الطابعة المناسبة لا يعتمد على المواصفات فقط، بل على طبيعة استخدامك وحجم العمل الذي تحتاج إليه. في ${businessProfile.name} نساعدك على اختيار الحل المناسب لاحتياجاتك، مع توفير المنتجات والمواد الاستهلاكية والخدمات المرتبطة بها حسب المتاح.`,
   items: [
     {
       title: "مساعدة في اختيار الطابعة المناسبة",
@@ -92,21 +94,22 @@ export const defaultSiteSettings: SiteSettings = {
   maintenanceDescription: "للفحص والصيانة والدعم الفني، اختر أحد الرقمين، وسيُفتح تطبيق واتساب أو تطبيق الاتصال مباشرة على جهازك.",
   contactKicker: "تبحث عن جهاز أو حل مناسب لعملك؟",
   contactTitle: "دعنا نساعدك في اختيار الحل الأنسب",
-  address: "صنعاء – شارع صخر من جهة الدائري",
-  salesPhone: "01472266",
-  customerServicePhone: "967774666202",
-  generalWhatsapp: "967777000725",
-  workDays: "السبت – الخميس",
-  workHours: "9:30 صباحًا – 10:00 مساءً",
-  workWeekdays: "sat,sun,mon,tue,wed,thu",
-  workStartTime: "09:30",
-  workEndTime: "22:00",
+  address: businessProfile.address,
+  salesPhone: businessProfile.phones.sales.replace(/^\+967/, "0"),
+  customerServicePhone: businessProfile.phones.customerService.slice(1),
+  generalWhatsapp: businessProfile.phones.consultation.slice(1),
+  workDays: businessProfile.hours.daysLabel,
+  workHours: formatArabicBusinessHours(businessProfile.hours.opens, businessProfile.hours.closes),
+  workWeekdays: businessProfile.hours.days,
+  workStartTime: businessProfile.hours.opens,
+  workEndTime: businessProfile.hours.closes,
   categoryImages: defaultCategoryImages,
   productPurchaseBenefits: defaultProductPurchaseBenefits,
 };
 
 export function normalizeLegacyArabicText(value: string) {
   return value
+    .replaceAll("مجموعة إسحاق العالمية", businessProfile.name)
     .replace(/تقنيات وحلول\s{2}كبرى/g, "تقنيات وحلول متكاملة")
     .replace(new RegExp(["الإكسسوارات", "الإلكترونية"].join("\\s+"), "g"), "الملحقات الإلكترونية")
     .replace(/من جهة\s*\(الدائري\)/g, "من جهة الدائري")

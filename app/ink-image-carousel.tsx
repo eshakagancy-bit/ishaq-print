@@ -42,7 +42,9 @@ export default function InkImageCarousel({ images, alt, variant = "card" }: InkI
       height={variant === "quick" ? 600 : 440}
       sizes={variant === "quick" ? "(max-width: 760px) calc(100vw - 56px), 420px" : "(max-width: 430px) 145px, (max-width: 760px) 175px, (max-width: 1000px) 30vw, 280px"}
       loading={variant === "quick" ? "eager" : "lazy"}
-      placeholder="blur"
+      fetchPriority={staticMode ? "low" : undefined}
+      unoptimized={staticMode ? false : undefined}
+      placeholder={staticMode ? undefined : "blur"}
       blurDataURL="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Crect width='16' height='12' fill='%23eef4f6'/%3E%3C/svg%3E"
       onError={() => setFailedImage(activeImage)}
       draggable={false}

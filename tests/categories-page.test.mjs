@@ -37,7 +37,7 @@ test("categories keeps its heading while shared links retain homepage responsive
   ]);
 
   assert.match(page, /className="collection-breadcrumb"/);
-  assert.match(page, /<div className="categories-index-title"><span>أقسام المنتجات<\/span><h1>تسوق حسب الفئة<\/h1><p>اختر القسم الذي تريد تصفحه<\/p><\/div>/);
+  assert.match(page, /<div className="categories-index-title"><h1>طابعات ومستلزمات الطباعة<\/h1><p>[^<]+<\/p><\/div>/);
   assert.match(component, /sizes="\(max-width: 760px\) 42vw/);
   assert.match(styles, /\.storefront-category-grid \{ display:grid; grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/);
   assert.match(styles, /@media \(max-width:760px\)[\s\S]*?\.storefront-category-image \{ width:min\(100%,150px\); \}/);

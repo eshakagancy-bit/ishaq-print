@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { normalizeYemenPhone, specialistWhatsappHref, yemenTelHref, yemenWhatsappHref } from "../app/contact-links.ts";
+import { businessProfile } from "../app/business-profile.js";
 
 test("normalizes Yemen telephone and WhatsApp links without changing their messages", () => {
   assert.equal(normalizeYemenPhone("01472266"), "9671472266");
@@ -41,9 +42,16 @@ test("keeps customer service, maintenance, sales and specialist numbers in their
 
   assert.doesNotMatch(combined, /about:invalid|href=""|wa\.me\/\+/);
   assert.doesNotMatch(home, /tel:\$\{settings\.salesPhone\}|tel:01472266/);
-  assert.match(defaults, /salesPhone: "01472266"/);
-  assert.match(defaults, /customerServicePhone: "967774666202"/);
-  assert.match(defaults, /generalWhatsapp: "967777000725"/);
+  assert.deepEqual(businessProfile.phones, {
+    primary: "+967778989866",
+    customerService: "+967774666202",
+    sales: "+9671472266",
+    consultation: "+967777000725",
+  });
+  assert.match(defaults, /salesPhone: businessProfile\.phones\.sales/);
+  assert.match(defaults, /customerServicePhone: businessProfile\.phones\.customerService/);
+  assert.match(defaults, /generalWhatsapp: businessProfile\.phones\.consultation/);
+  assert.match(footer, /yemenTelHref\(businessProfile\.phones\.primary\)/);
   assert.match(footer, /salesPhoneHref = yemenTelHref\(settings\.salesPhone, defaultSiteSettings\.salesPhone\)/);
   assert.match(footer, /customerPhoneHref = yemenTelHref\(settings\.customerServicePhone, defaultSiteSettings\.customerServicePhone\)/);
   assert.match(maintenance, /الصيانة 1", phone: "967777103838"/);

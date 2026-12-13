@@ -3,9 +3,9 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { BlogContentError, BLOG_CONTENT_BYTES, parseBlogImport, readBoundedBlogJson, safeBlogLink, validateBlogBody } from "../lib/blog-content.ts";
 
-const examples = [...(await readFile(new URL("../docs/blog/IMPORT_FORMAT.md", import.meta.url), "utf8")).matchAll(/```json\s+([\s\S]*?)\s+```/g)].map((match) => JSON.parse(match[1]));
+const examples = JSON.parse(await readFile(new URL("./fixtures/blog-import-examples.json", import.meta.url), "utf8"));
 
-test("documented Arabic, mixed-direction and table examples pass V1 validation", () => {
+test("Arabic, mixed-direction and table import fixtures pass V1 validation", () => {
   assert.equal(examples.length, 2);
   for (const source of examples) {
     const { body } = parseBlogImport(source);

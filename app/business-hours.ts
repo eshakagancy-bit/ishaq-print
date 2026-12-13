@@ -1,4 +1,6 @@
-export const ADEN_TIME_ZONE = "Asia/Aden";
+import { businessProfile } from "./business-profile.js";
+
+export const ADEN_TIME_ZONE = businessProfile.hours.timeZone;
 
 export const businessWeekdays = [
   { id: "sat", label: "السبت" },
@@ -23,7 +25,7 @@ const weekdayFromIntl: Record<string, BusinessWeekday> = {
   Fri: "fri",
 };
 
-export function normalizeBusinessWeekdays(value: string, fallback = "sat,sun,mon,tue,wed,thu") {
+export function normalizeBusinessWeekdays(value: string, fallback = businessProfile.hours.days) {
   const days = [...new Set(value.split(",").map((day) => day.trim().toLowerCase()).filter((day): day is BusinessWeekday => validWeekdays.has(day as BusinessWeekday)))];
   return days.length ? days.join(",") : fallback;
 }
@@ -47,6 +49,15 @@ export function formatArabicBusinessHours(startTime: string, endTime: string) {
   return `${format(startTime)} – ${format(endTime)}`;
 }
 
+export function publicBusinessSchedule(settings: { workWeekdays: string; workStartTime: string; workEndTime: string }) {
+  const configuredDays = normalizeBusinessWeekdays(settings.workWeekdays).split(",");
+  return {
+    days: businessWeekdays.filter(({ id }) => id !== "fri" && configuredDays.includes(id)),
+    opens: normalizeBusinessTime(settings.workStartTime, businessProfile.hours.opens),
+    closes: normalizeBusinessTime(settings.workEndTime, businessProfile.hours.closes),
+  };
+}
+
 export function isOpenInAden(
   date: Date,
   settings: { workWeekdays: string; workStartTime: string; workEndTime: string },
@@ -60,11 +71,12 @@ export function isOpenInAden(
   }).formatToParts(date);
   const part = (type: Intl.DateTimeFormatPartTypes) => parts.find((item) => item.type === type)?.value ?? "";
   const weekday = weekdayFromIntl[part("weekday")];
-  if (!weekday || weekday === "fri" || !normalizeBusinessWeekdays(settings.workWeekdays).split(",").includes(weekday)) return false;
+  const schedule = publicBusinessSchedule(settings);
+  if (!weekday || !schedule.days.some((day) => day.id === weekday)) return false;
 
   const currentMinutes = (Number(part("hour")) * 60) + Number(part("minute"));
-  const startMinutes = timeToMinutes(normalizeBusinessTime(settings.workStartTime, "09:30"));
-  const endMinutes = timeToMinutes(normalizeBusinessTime(settings.workEndTime, "22:00"));
+  const startMinutes = timeToMinutes(schedule.opens);
+  const endMinutes = timeToMinutes(schedule.closes);
   if (startMinutes <= endMinutes) return currentMinutes >= startMinutes && currentMinutes < endMinutes;
   return currentMinutes >= startMinutes || currentMinutes < endMinutes;
 }

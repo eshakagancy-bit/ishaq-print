@@ -16,9 +16,9 @@ test("public metadata contains canonical, Open Graph and Twitter values", () => 
 });
 
 test("main and category metadata mention only published categories", () => {
-  const sources = ["app/layout.tsx", "app/printers/page.tsx", "app/papers/page.tsx", "app/inks/page.tsx"]
+  const sources = ["app/layout.tsx", "app/category-intro.tsx", "app/printers/page.tsx", "app/papers/page.tsx", "app/inks/page.tsx"]
     .map(read).join("\n");
-  for (const published of ["الطابعات", "الأوراق", "الأحبار"]) assert.match(sources, new RegExp(published));
+  for (const published of ["طابعات", "الأوراق", "أحبار"]) assert.match(sources, new RegExp(published));
   for (const unpublished of ["لابتوبات", "شبكات", "كاميرات", "أجهزة إلكترونية"]) assert.doesNotMatch(sources, new RegExp(unpublished));
 });
 
@@ -58,10 +58,10 @@ test("sitemap uses real product update timestamps when available", () => {
 
 test("tested public page shells expose one intentional h1 per rendered route", () => {
   const home = read("app/home-client.tsx");
-  const lists = read("app/category-products-client.tsx");
+  const lists = read("app/category-intro.tsx");
   const categories = read("app/categories/page.tsx");
   assert.equal((home.match(/<h1\b/g) || []).length, 2);
-  assert.match(home, /pageView === "home" && <h1/);
+  assert.match(home, /className="container home-intro">\s*<h1>/);
   assert.match(home, /pageView === "maintenance"[\s\S]*?<h1 id="maintenance-page-title"/);
   assert.equal((lists.match(/<h1\b/g) || []).length, 1);
   assert.equal((categories.match(/<h1\b/g) || []).length, 1);

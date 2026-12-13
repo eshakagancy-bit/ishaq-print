@@ -1,5 +1,7 @@
 "use client";
 
+import { businessProfile } from "./business-profile.js";
+
 import { useState } from "react";
 import { normalizeYemenPhone, yemenTelHref } from "./contact-links";
 import { defaultSiteSettings, type SiteSettings } from "./site-defaults";
@@ -30,7 +32,7 @@ export default function PublicTopBar({ settings }: { settings: SiteSettings }) {
   return <div className="topbar">
     <div className="container topbar-inner">
       <span>📍 {settings.address}</span>
-      <div className="topbar-links"><span>توصيل إلى جميع المحافظات</span><span className="topbar-customer"><a dir="ltr" href={customerPhoneHref} aria-label={`الاتصال بخدمة العملاء على الرقم ${customerPhoneDisplay}`}>خدمة العملاء: {customerPhoneDisplay}</a><button type="button" onClick={copyCustomerPhone} aria-label={`نسخ رقم خدمة العملاء ${customerPhoneDisplay}`}>{copied ? "تم النسخ ✓" : "نسخ"}</button></span></div>
+      <div className="topbar-links"><span>{businessProfile.delivery}</span><span className="topbar-customer"><a dir="ltr" href={customerPhoneHref} aria-label={`الاتصال بخدمة العملاء على الرقم ${customerPhoneDisplay}`}>خدمة العملاء: {customerPhoneDisplay}</a><button type="button" onClick={copyCustomerPhone} aria-label={`نسخ رقم خدمة العملاء ${customerPhoneDisplay}`}>{copied ? "تم النسخ ✓" : "نسخ"}</button></span></div>
     </div>
   </div>;
 }

@@ -5,8 +5,8 @@ import { publicMetadata, SITE_NAME, SITE_URL } from "./seo";
 import { OrderCartProvider } from "./order-cart-provider";
 import StorefrontBlogHistory from "./storefront-blog-history";
 
-const title = "وكالة إسحاق العالمية | طابعات إبسون والأوراق والأحبار";
-const description = "وكالة إسحاق العالمية لحلول طباعة إبسون ومستلزماتها، من الطابعات والأوراق المتخصصة إلى الأحبار الموثوقة في اليمن.";
+const title = `${SITE_NAME} | طابعات إبسون ومستلزمات الطباعة في صنعاء`;
+const description = "توفّر وكالة إسحاق العالمية في شارع صخر بصنعاء حلول طباعة إبسون للأفراد والشركات، من الطابعات إلى الأحبار والأوراق، مع التوصيل إلى جميع محافظات اليمن.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

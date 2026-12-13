@@ -72,9 +72,9 @@ type ProductRow = {
   description: string;
   features: unknown;
   specifications: unknown | null;
-  printer_page_content: unknown | null;
-  specifications_source_url: string | null;
-  specifications_verified_at: string | null;
+  printer_page_content?: unknown;
+  specifications_source_url?: string | null;
+  specifications_verified_at?: string | null;
   sort_order: number;
   home_display_order: number | null;
   product_models?: ProductModelRow[] | null;
@@ -427,6 +427,7 @@ export type SiteData = {
 };
 
 const PRODUCT_SELECT = "*, product_models(*, product_model_variants(*))";
+const HOME_PRODUCT_SELECT = "id,name,family,image,category,type,size,badge,price,description,features,specifications,sort_order,home_display_order,product_models(*, product_model_variants(*))";
 const PRODUCT_SUMMARY_SELECT = "id,name,image,category,type,sort_order,images:specifications->images,paper_name:specifications->nameEn,paper_type:specifications->paperType";
 const SEARCH_SELECT = `${PRODUCT_SUMMARY_SELECT},family,description,ink_brand:specifications->brand,ink_type:specifications->inkType,product_models(id,model,part_number,compatibility,is_active,product_model_variants(id,color,part_number,is_active))`;
 
@@ -471,10 +472,10 @@ export async function getSiteSettings() {
 
 async function getProducts(categories?: string[], homeOrder = false) {
   const rows = await readAllPages<ProductRow>((from, to, count) => {
-    let query = getSupabaseAdmin().from("products").select(PRODUCT_SELECT, count ? { count: "exact" } : undefined);
+    let query = getSupabaseAdmin().from("products").select(homeOrder ? HOME_PRODUCT_SELECT : PRODUCT_SELECT, count ? { count: "exact" } : undefined);
     if (categories) query = query.in("category", categories);
     if (homeOrder) query = query.order("home_display_order", { ascending: true, nullsFirst: false });
-    return query.order("sort_order").order("id").range(from, to);
+    return query.order("sort_order").order("id").range(from, to).overrideTypes<ProductRow[], { merge: false }>();
   }, "تعذر تحميل المنتجات");
   return rows.map(productFromRow);
 }
