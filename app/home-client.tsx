@@ -913,7 +913,7 @@ export default function HomeClient({
 
       <section className="storefront-categories" id="categories" aria-labelledby="storefront-categories-title"><div className="container">
         <div className="storefront-section-heading"><h2 id="storefront-categories-title">تسوق حسب الفئة</h2></div>
-        <StorefrontCategoryLinks products={products}/>
+        <StorefrontCategoryLinks products={initialProducts}/>
       </div></section>
 
       </>}

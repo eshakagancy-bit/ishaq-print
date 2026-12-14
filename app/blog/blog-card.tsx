@@ -19,7 +19,7 @@ export function BlogCoverImage({ cover, sizes, priority }: {
 }) {
   return <div className={`blog-cover${cover ? "" : " blog-cover-placeholder"}`}>
     {!cover ? <Image src="/brand/eshak-logo.png" alt="" width={160} height={70} />
-      : cover.isStatic ? <Image src={cover.url} alt={cover.alt} sizes={sizes} fill
+      : cover.isStatic ? <Image src={cover.url} alt={cover.alt} sizes={sizes} fill unoptimized={false}
         loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} />
       : <BlogContentImage asset={cover} alt="" sizes={sizes} priority={priority} />}
   </div>;

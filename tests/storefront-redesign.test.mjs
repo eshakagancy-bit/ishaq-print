@@ -49,7 +49,7 @@ test("homepage categories are four unified square-artwork links without legacy c
   const categoryStart = home.indexOf('<section className="storefront-categories"');
   const section = home.slice(categoryStart, home.indexOf("</div></section>", categoryStart) + "</div></section>".length);
 
-  assert.match(section, /<StorefrontCategoryLinks products=\{products\}\/>/);
+  assert.match(section, /<StorefrontCategoryLinks products=\{initialProducts\}\/>/);
   assert.equal((categoryLinks.match(/className="storefront-category-card"/g) ?? []).length, 1, "one mapped category-link template renders the four current categories");
   assert.match(categoryLinks, /STOREFRONT_CATEGORY_ORDER\.map/);
   assert.match(categoryLinks, /href=\{PUBLIC_CATEGORY_DETAILS\[categoryId\]\.href\}/);
@@ -65,7 +65,7 @@ test("homepage categories are four unified square-artwork links without legacy c
   assert.match(categoryLinks, /isLaserInkCategory\(product\.category\)/);
   assert.match(styles, /\.storefront-category-image \{ width:clamp\(190px,20vw,270px\);/);
   assert.match(styles, /@media \(max-width:1100px\)[\s\S]*?\.storefront-category-image \{ width:clamp\(160px,19vw,210px\); \}/);
-  assert.match(categoryLinks, /sizes="\(max-width: 760px\) 42vw, \(max-width: 1100px\) clamp\(160px, 19vw, 210px\), clamp\(190px, 20vw, 270px\)"/);
+  assert.match(categoryLinks, /sizes="\(max-width: 760px\) 150px, \(max-width: 1100px\) clamp\(160px, 19vw, 210px\), clamp\(190px, 20vw, 270px\)"/);
   assert.match(styles, /@media \(prefers-reduced-motion:reduce\) \{ \.storefront-category-card,\.storefront-category-card:hover \{ transition:none; transform:none; \} \}/);
   assert.match(styles, /\.storefront-category-card \{[^}]*display:flex;[^}]*align-items:center;[^}]*cursor:pointer;/);
   assert.match(styles, /@media \(max-width:760px\)[\s\S]*?\.storefront-category-grid \{ grid-template-columns:repeat\(2,minmax\(0,1fr\)\); gap:24px 12px; \}/);

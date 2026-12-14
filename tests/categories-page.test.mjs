@@ -14,7 +14,7 @@ test("categories and homepage reuse the exact shared category artwork links", as
 
   assert.match(page, /getProductSummaries\("laser_inks"\)/);
   assert.match(page, /<StorefrontCategoryLinks products=\{products\}\/>/);
-  assert.match(home, /<StorefrontCategoryLinks products=\{products\}\/>/);
+  assert.match(home, /<StorefrontCategoryLinks products=\{initialProducts\}\/>/);
   assert.match(component, /STOREFRONT_CATEGORY_ORDER: PublicEnabledCategory\[\] = \["printers", "papers", "inks", "laser_inks"\]/);
   assert.match(component, /printers:\s*"\/categories\/printers-unified\.png"/);
   assert.match(component, /inks:\s*"\/categories\/inks-unified\.png"/);
@@ -38,7 +38,7 @@ test("categories keeps its heading while shared links retain homepage responsive
 
   assert.match(page, /className="collection-breadcrumb"/);
   assert.match(page, /<div className="categories-index-title"><h1>طابعات ومستلزمات الطباعة<\/h1><p>[^<]+<\/p><\/div>/);
-  assert.match(component, /sizes="\(max-width: 760px\) 42vw/);
+  assert.match(component, /sizes="\(max-width: 760px\) 150px/);
   assert.match(styles, /\.storefront-category-grid \{ display:grid; grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/);
   assert.match(styles, /@media \(max-width:760px\)[\s\S]*?\.storefront-category-image \{ width:min\(100%,150px\); \}/);
   assert.match(styles, /@media \(hover:hover\) and \(pointer:fine\) \{ \.storefront-category-card:hover/);

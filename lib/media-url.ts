@@ -1,6 +1,10 @@
 export const DEFAULT_SUPABASE_STORAGE_BUCKET = "site-media";
 export const MEDIA_PROXY_PATH_PREFIX = "/api/media/";
 
+export function isOptimizableStorefrontImage(value: string) {
+  return /^\/(?:api\/media|brand|categories|hero|products)\/[^?#]+$/.test(value);
+}
+
 const PREOPTIMIZED_IMAGE_EXTENSION = /\.(?:avif|webp)$/i;
 
 export function isPreoptimizedImageSource(value: string) {

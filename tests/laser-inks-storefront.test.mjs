@@ -36,7 +36,7 @@ test("homepage renders the laser section dynamically after normal inks", async (
 
 test("homepage and category index use a real loaded laser product image", async () => {
   const [home, categories, links] = await Promise.all([read("app/home-client.tsx"), read("app/categories/page.tsx"), read("app/storefront-category-links.tsx")]);
-  assert.match(home, /<StorefrontCategoryLinks products=\{products\}\/>/);
+  assert.match(home, /<StorefrontCategoryLinks products=\{initialProducts\}\/>/);
   assert.match(categories, /<StorefrontCategoryLinks products=\{products\}\/>/);
   assert.match(links, /products\.find\(\(product\) => isLaserInkCategory\(product\.category\) && product\.image\.trim\(\)\)\?\.image/);
 });
