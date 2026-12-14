@@ -150,16 +150,16 @@ class DatabaseOperationError extends Error {
   code?: string;
   status?: number;
 
-  constructor(prefix: string, error: DatabaseErrorLike) {
+  constructor(prefix: string, error: DatabaseErrorLike, status?: number) {
     super(`${prefix}: ${error.message}`);
     this.name = "DatabaseOperationError";
     this.code = error.code;
-    this.status = error.status;
+    this.status = status ?? error.status;
   }
 }
 
-function databaseError(message: string, error: DatabaseErrorLike | null) {
-  if (error) throw new DatabaseOperationError(message, error);
+function databaseError(message: string, error: DatabaseErrorLike | null, status?: number) {
+  if (error) throw new DatabaseOperationError(message, error, status);
 }
 
 function isTransientDatabaseError(error: unknown): boolean {
@@ -168,7 +168,7 @@ function isTransientDatabaseError(error: unknown): boolean {
   if (error instanceof DatabaseOperationError) {
     const code = error.code;
     const status = error.status;
-    if (status === 401 || status === 403 || code === "42501" || code === "PGRST301") return false;
+    if (status === 401 || status === 403 || code === "42501" || code === "PGRST301" || code === "PGRST303") return false;
     if (code && (code.startsWith("42") || code.startsWith("22") || code.startsWith("23"))) return false;
     if (status && (status >= 500 || status === 408 || status === 429)) return true;
     if (code && (code.startsWith("08") || code.startsWith("57") || code === "53300")) return true;
@@ -438,7 +438,7 @@ function storedCategories(category: PublicEnabledCategory): string[] {
 // Use the returned row count, not the requested range: PostgREST can cap a
 // range below our page size. An exact total also avoids an extra empty request.
 async function readAllPages<T>(
-  read: (from: number, to: number, count: boolean) => PromiseLike<{ data: T[] | null; count: number | null; error: DatabaseErrorLike | null }>,
+  read: (from: number, to: number, count: boolean) => PromiseLike<{ data: T[] | null; count: number | null; error: DatabaseErrorLike | null; status: number }>,
   errorMessage: string,
 ): Promise<T[]> {
   const rows: T[] = [];
@@ -446,7 +446,7 @@ async function readAllPages<T>(
   while (true) {
     const page = await withDatabaseRetry(async () => {
       const result = await read(rows.length, rows.length + 249, rows.length === 0);
-      databaseError(errorMessage, result.error);
+      databaseError(errorMessage, result.error, result.status);
       return result;
     });
     if (total === null) total = page.count;
@@ -462,7 +462,7 @@ async function readAllPages<T>(
 export async function getSiteSettings() {
   return withDatabaseRetry(async () => {
     const result = await getSupabaseAdmin().from("site_settings").select("payload").eq("id", 1).maybeSingle();
-    databaseError("تعذر تحميل إعدادات الموقع", result.error);
+    databaseError("تعذر تحميل إعدادات الموقع", result.error, result.status);
     return normalizeSiteSettingsMedia({
       ...defaultSiteSettings,
       ...((result.data?.payload ?? {}) as Partial<SiteSettings>),
@@ -606,7 +606,7 @@ export async function getProductById(id: number) {
       .select(PRODUCT_SELECT)
       .eq("id", id)
       .maybeSingle();
-    databaseError("تعذر تحميل المنتج", result.error);
+    databaseError("تعذر تحميل المنتج", result.error, result.status);
     return result.data ? productFromRow(result.data as ProductRow) : null;
   });
 }
@@ -616,7 +616,7 @@ export async function getPublicProductsByIds(ids: readonly number[]) {
   const products = await withDatabaseRetry(async () => {
     const result = await getSupabaseAdmin().from("products").select(PRODUCT_SELECT)
       .in("id", ids).in("category", PUBLIC_ENABLED_CATEGORIES.flatMap(storedCategories));
-    databaseError("تعذّر تحميل المنتجات", result.error);
+    databaseError("تعذّر تحميل المنتجات", result.error, result.status);
     return new Map(((result.data ?? []) as ProductRow[]).map((row) => [row.id, productFromRow(row)]));
   });
   return ids.flatMap((id) => {
@@ -834,8 +834,8 @@ export async function getHeroData(activeOnly: boolean): Promise<HeroData> {
       slidesQuery.order("display_order", { ascending: true }).order("id", { ascending: true }),
       client.from("hero_settings").select("*").eq("id", 1).maybeSingle(),
     ]);
-    databaseError("تعذر تحميل شرائح البانر", slidesResult.error);
-    databaseError("تعذر تحميل إعدادات البانر", settingsResult.error);
+    databaseError("تعذر تحميل شرائح البانر", slidesResult.error, slidesResult.status);
+    databaseError("تعذر تحميل إعدادات البانر", settingsResult.error, settingsResult.status);
 
     return {
       slides: ((slidesResult.data ?? []) as HeroSlideRow[]).map(heroSlideFromRow),

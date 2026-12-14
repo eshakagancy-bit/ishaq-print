@@ -11,12 +11,12 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const require = createRequire(import.meta.url);
 const plain = (value) => JSON.parse(JSON.stringify(value));
 
-function fixture(rows, cap = 1000) {
+function fixture(rows, cap = 1000, failures = []) {
   const calls = [];
   const modules = new Map();
   const supabase = {
     from(table) {
-      assert.equal(table, "products");
+      assert.ok(table === "products" || table === "site_settings");
       const filters = [];
       const sorts = [];
       return {
@@ -26,15 +26,18 @@ function fixture(rows, cap = 1000) {
         in(key, values) { filters.push([key, values, "in"]); return this; },
         order(key) { sorts.push(key); return this; },
         async maybeSingle() {
-          calls.push({ fields: this.fields, filters });
-          return { data: rows.find((row) => row.id === filters[0][1]) ?? null, error: null };
+          calls.push({ table, fields: this.fields, filters });
+          if (failures.length) return { data: null, ...failures.shift() };
+          const data = table === "site_settings" ? { payload: {} } : rows.find((row) => row.id === filters[0][1]) ?? null;
+          return { data, error: null, status: 200 };
         },
         async range(from, to) {
-          calls.push({ fields: this.fields, filters, sorts, from, to });
+          calls.push({ table, fields: this.fields, filters, sorts, from, to });
+          if (failures.length) return { data: null, count: null, ...failures.shift() };
           const matches = rows.filter((row) => filters.every(([key, values, op]) =>
             op === "in" ? values.includes(row[key]) : op === "neq" ? row[key] !== values : true));
           return { data: matches.slice(from, Math.min(to + 1, from + cap)),
-            count: this.options?.count === "exact" ? matches.length : null, error: null };
+            count: this.options?.count === "exact" ? matches.length : null, error: null, status: 200 };
         },
       };
     },
@@ -51,7 +54,7 @@ function fixture(rows, cap = 1000) {
       compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
     });
     vm.runInNewContext(outputText, {
-      exports, Request, Response, URL, AbortSignal, process: { env: {} },
+      exports, Request, Response, URL, AbortSignal, setTimeout, process: { env: {} },
       require: (name) => name.startsWith(".") ? load(resolve(dirname(file), name)) : require(name),
     }, { filename: file });
     return exports;
@@ -60,6 +63,7 @@ function fixture(rows, cap = 1000) {
     calls,
     detail: load(resolve(root, "lib/product-details-data")).getProductDetails,
     sitemap: load(resolve(root, "lib/site-database")).getSitemapProducts,
+    settings: load(resolve(root, "lib/site-database")).getSiteSettings,
     search: load(resolve(root, "app/api/product-search/route.ts")).GET,
   };
 }
@@ -110,4 +114,27 @@ test("subsequent reads observe changed catalog data and do not reuse a previous 
   assert.equal(await f.detail("inks", "7-sample-toner"), null);
   assert.equal((await f.detail("inks", "7-updated-toner")).name, "Updated toner");
   assert.equal((await (await f.search()).json())[0].name, "Updated toner");
+});
+
+test("PostgREST JWT failures preserve the upstream status and reject reads without retrying or returning missing data", async () => {
+  for (const read of [f => f.detail("inks", "7-sample-toner"), f => f.sitemap(), f => f.settings()]) {
+    const f = fixture([row(7)], 1000, [{ status: 401, error: { code: "PGRST303", message: "JWT issued at future" } }]);
+    await assert.rejects(read(f), { name: "DatabaseOperationError", code: "PGRST303", status: 401 });
+    assert.equal(f.calls.length, 1);
+  }
+});
+
+test("retry classification uses the upstream HTTP status when error text is ambiguous", async () => {
+  const denied = fixture([row(7)], 1000, [{ status: 403, error: { message: "Network policy rejected request" } }]);
+  await assert.rejects(denied.detail("inks", "7-sample-toner"), { status: 403 });
+  assert.equal(denied.calls.length, 1);
+
+  const unavailable = { status: 503, error: { message: "Service unavailable" } };
+  const recovered = fixture([row(7)], 1000, [unavailable]);
+  assert.equal((await recovered.detail("inks", "7-sample-toner")).id, 7);
+  assert.equal(recovered.calls.length, 2);
+
+  const exhausted = fixture([row(7)], 1000, [unavailable, unavailable, unavailable]);
+  await assert.rejects(exhausted.sitemap(), { status: 503 });
+  assert.equal(exhausted.calls.length, 3);
 });
