@@ -18,7 +18,7 @@ test("availability is not invented and the collection CTA opens product details"
   const category = read("app/category-products-client.tsx");
   assert.doesNotMatch(home, />متوفر</);
   assert.doesNotMatch(category, />متوفر</);
-  assert.match(category, /<Link href=\{detailsHref\}>لمعرفة المزيد<\/Link>/);
+  assert.match(category, /<Link href=\{detailsHref\}>لمعرفة المزيد<span className="sr-only"> عن \{displayName\(product\)\}<\/span><\/Link>/);
   assert.match(home, /whatsappLabel="اعرف السعر والتوفر"/);
   assert.match(read("app/paper-specifications.ts"), /specifications\.availability \? \{ key: "availability", label: "التوفر"/);
 });

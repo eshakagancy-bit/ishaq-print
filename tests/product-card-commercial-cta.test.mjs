@@ -13,7 +13,7 @@ test("collection cards link to full details while homepage tiles stay lightweigh
 
   assert.doesNotMatch(homeCard, /product-footer|اعرف السعر والتوفر|target="_blank"/);
   assert.match(homeCard, /product-category-line/);
-  assert.match(categoryCard, /<div className="category-product-actions"><Link href=\{detailsHref\}>لمعرفة المزيد<\/Link><\/div>/);
+  assert.match(categoryCard, /<div className="category-product-actions"><Link href=\{detailsHref\}>لمعرفة المزيد<span className="sr-only"> عن \{displayName\(product\)\}<\/span><\/Link><\/div>/);
   assert.equal((homeCard.match(/target="_blank"/g) ?? []).length, 0);
   assert.equal((categoryCard.match(/target="_blank"/g) ?? []).length, 0);
   assert.doesNotMatch(homeCard, />اطلب من المختص<\/a>/);

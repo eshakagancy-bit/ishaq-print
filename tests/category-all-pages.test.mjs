@@ -25,7 +25,7 @@ test("category collection cards use the storefront grid and preserve independent
   assert.doesNotMatch(client, /product-grid|product-group/);
   assert.match(client, /onClick=\{\(\) => toggleFavorite\(product\.id\)\}/);
   assert.match(client, /className="quick-view" onClick=\{\(event\) => openQuickView\(product, event\.currentTarget\)\}/);
-  assert.match(client, /<div className="category-product-actions"><Link href=\{detailsHref\}>لمعرفة المزيد<\/Link><\/div>/);
+  assert.match(client, /<div className="category-product-actions"><Link href=\{detailsHref\}>لمعرفة المزيد<span className="sr-only"> عن \{displayName\(product\)\}<\/span><\/Link><\/div>/);
   assert.doesNotMatch(client, /homepage-product-text-panel|printer-text-panel/);
   assert.match(client, /className="product-image-link" href=\{detailsHref\}/);
   assert.match(home, /STOREFRONT_CATEGORY_ORDER\.map/);

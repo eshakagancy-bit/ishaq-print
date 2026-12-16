@@ -2,8 +2,27 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { BlogContentError, BLOG_CONTENT_BYTES, parseBlogImport, readBoundedBlogJson, safeBlogLink, validateBlogBody } from "../lib/blog-content.ts";
+import { assertArabicIntegrity } from "../scripts/arabic-content-integrity.mjs";
 
 const examples = JSON.parse(await readFile(new URL("./fixtures/blog-import-examples.json", import.meta.url), "utf8"));
+
+test("contextual editorial links retain readable Arabic and their destinations", async () => {
+  const articles = JSON.parse(await readFile(new URL("../content/blog/articles.json", import.meta.url), "utf8"));
+  const targets = {
+    "laser-toner-guide": ["/laser-inks", "/blog/reduce-printing-costs"],
+    "glossy-vs-matte-paper": ["/papers", "/blog/epson-l8050-guide"],
+    "reduce-printing-costs": ["/blog/epson-ink-selection", "/blog/epson-office-printers", "/blog/laser-toner-guide"],
+  };
+  for (const [slug, expected] of Object.entries(targets)) {
+    const article = articles.find((item) => item.slug === slug);
+    assert.ok(article, slug);
+    const paragraph = article.article.doc.content.find((node) => node.type === "paragraph" && node.content?.some((item) => item.text === "للمزيد من الخيارات والإرشادات: "));
+    assert.ok(paragraph, slug);
+    assertArabicIntegrity(paragraph, slug);
+    const links = paragraph.content.flatMap((item) => (item.marks ?? []).filter((mark) => mark.type === "link").map((mark) => mark.attrs.href));
+    assert.deepEqual(links, expected);
+  }
+});
 
 test("Arabic, mixed-direction and table import fixtures pass V1 validation", () => {
   assert.equal(examples.length, 2);

@@ -2766,6 +2766,50 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "للمزيد من الخيارات والإرشادات: "
+              },
+              {
+                "type": "text",
+                "text": "تصفح أحبار الليزر",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/laser-inks"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "، "
+              },
+              {
+                "type": "text",
+                "text": "دليل تقليل تكاليف الطباعة",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/reduce-printing-costs"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
           }
         ]
       },
@@ -2784,7 +2828,8 @@
         "width": 1000,
         "height": 736
       }
-    ]
+    ],
+    "modifiedAt": "2026-12-15T15:35:38Z"
   },
   {
     "slug": "glossy-vs-matte-paper",
@@ -3213,6 +3258,50 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "للمزيد من الخيارات والإرشادات: "
+              },
+              {
+                "type": "text",
+                "text": "تصفح أوراق الطباعة",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/papers"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "، "
+              },
+              {
+                "type": "text",
+                "text": "دليل طابعة الصور EPSON L8050",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/epson-l8050-guide"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
           }
         ]
       },
@@ -3231,7 +3320,8 @@
         "width": 1000,
         "height": 736
       }
-    ]
+    ],
+    "modifiedAt": "2026-12-15T15:35:38Z"
   },
   {
     "slug": "print-banding-troubleshooting",
@@ -6569,6 +6659,66 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "paragraph",
+            "attrs": {
+              "dir": "rtl"
+            },
+            "content": [
+              {
+                "type": "text",
+                "text": "للمزيد من الخيارات والإرشادات: "
+              },
+              {
+                "type": "text",
+                "text": "دليل اختيار أحبار الطابعات",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/epson-ink-selection"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "، "
+              },
+              {
+                "type": "text",
+                "text": "دليل شراء الطابعات المكتبية",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/epson-office-printers"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "، "
+              },
+              {
+                "type": "text",
+                "text": "دليل اختيار خرطوشة الليزر",
+                "marks": [
+                  {
+                    "type": "link",
+                    "attrs": {
+                      "href": "/blog/laser-toner-guide"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
           }
         ]
       },
@@ -6587,6 +6737,7 @@
         "width": 1000,
         "height": 736
       }
-    ]
+    ],
+    "modifiedAt": "2026-12-15T15:35:38Z"
   }
 ]

@@ -64,7 +64,8 @@ export default async function PrinterDetailsPage({ params, searchParams }: PageP
   const pageContent = product.printerPageContent;
   const keyInformation = technicalRows.slice(0, 6);
   const similarProducts = printers
-    .filter((printer) => printer.id !== product.id && printer.printerCategory === product.printerCategory)
+    .filter((printer) => printer.id !== product.id && Boolean(product.printerCategory) && printer.printerCategory === product.printerCategory)
+    .sort((a, b) => Number(Boolean(product.type?.trim()) && b.type?.trim() === product.type.trim()) - Number(Boolean(product.type?.trim()) && a.type?.trim() === product.type.trim()))
     .slice(0, 4);
   const purchaseBenefits = settings.productPurchaseBenefits;
   const visiblePurchaseBenefitItems = purchaseBenefits.items.filter((item) => item.title || item.description);
@@ -146,7 +147,7 @@ export default async function PrinterDetailsPage({ params, searchParams }: PageP
         {pageContent?.faq.some((item) => item.question) ? <section id="faq"><h2>الأسئلة الشائعة</h2><div className="printer-faq">{pageContent.faq.filter((item) => item.question).map((item, index) => <details key={`${item.question}-${index}`}><summary>{item.question}</summary>{item.answer && <p>{item.answer}</p>}</details>)}</div></section> : null}
         {similarProducts.length > 0 && <section id="similar-products"><h2>منتجات مشابهة</h2><div className="similar-printers">{similarProducts.map((printer) => <Link href={`/printers/${getPrinterSlug(printer)}`} key={printer.id}><Image src={printer.image || "/brand/eshak-logo.png"} alt={printer.name} width={320} height={230} sizes="(max-width: 600px) 82vw, 240px" /><b>{printer.name}</b><span>{getPrinterCategoryLabel(printer.printerCategory)}</span></Link>)}</div></section>}
       </div>
-      <StorefrontBlogArticles target={product.id} />
+      <StorefrontBlogArticles target={product.id} fallbackCategory="printers" />
     <CartDrawerOverlay/>
       <StorefrontFooter settings={settings} />
     </main></>
