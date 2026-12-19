@@ -100,3 +100,27 @@ test("direct updates reject omitted models while creation can still omit them", 
   assert.equal(calls[0][1].p_create, true);
   assert.deepEqual(json(calls[0][1].p_models), []);
 });
+
+test("SEO keys cross the API and atomic RPC boundary independently", async () => {
+  const { route, calls } = fixture();
+  for (const fields of [
+    { seoTitle: 42 }, { seoDescription: [] }, { seoTitle: "x".repeat(201) },
+    { seoDescription: "x".repeat(501) }, { seoTitle: "bad\0input" },
+  ]) {
+    assert.equal((await route.PATCH(request("PATCH", { models: [], ...fields }))).status, 400);
+  }
+  assert.deepEqual(calls, []);
+  const create = await route.POST(request("POST", { seoTitle: " عنوان عربي ", seoDescription: "وصف عربي" }));
+  assert.equal(create.status, 201);
+  const created = (await create.json()).product;
+  assert.equal(created.seoTitle, "عنوان عربي");
+  assert.equal(created.seoDescription, "وصف عربي");
+  for (const fields of [{ seoTitle: null }, { seoDescription: " \t " }, {}]) {
+    assert.equal((await route.PATCH(request("PATCH", { models: [], ...fields }))).status, 200);
+  }
+  const rows = calls.filter(([name]) => name === "save_product_with_models").map(([, args]) => args.p_product);
+  assert.deepEqual(rows.map((row) => Object.fromEntries(Object.entries(row).filter(([key]) => key.startsWith("seo_")))), [
+    { seo_title: "عنوان عربي", seo_description: "وصف عربي" },
+    { seo_title: null }, { seo_description: null }, {},
+  ]);
+});

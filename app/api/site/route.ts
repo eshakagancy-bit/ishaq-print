@@ -128,6 +128,8 @@ function normalizeProduct(value: unknown, index: number): StoredProduct | null {
     badge: category === "printers" ? undefined : String(input.badge ?? "").trim().slice(0, 80) || undefined,
     price: String(input.price ?? "").trim().slice(0, 80) || undefined,
     description: String(input.description ?? "").trim().slice(0, 1200),
+    ...(input.seoTitle !== undefined && { seoTitle: typeof input.seoTitle === "string" ? input.seoTitle.trim() || null : null }),
+    ...(input.seoDescription !== undefined && { seoDescription: typeof input.seoDescription === "string" ? input.seoDescription.trim() || null : null }),
     features: Array.isArray(input.features)
       ? input.features.map(String).map((item) => item.trim().slice(0, 120)).filter(Boolean).slice(0, 8)
       : [],

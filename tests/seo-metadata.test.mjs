@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { publicMetadata, SITE_URL } from "../app/seo.ts";
+import { productMetadata, publicMetadata, SITE_NAME, SITE_URL } from "../app/seo.ts";
 
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 
@@ -26,7 +26,24 @@ test("product metadata is dynamic and uses real product content", () => {
   for (const source of ["app/printers/[slug]/page.tsx", "app/papers/[slug]/page.tsx", "app/inks/[slug]/page.tsx"].map(read)) {
     assert.match(source, /generateMetadata/);
     assert.match(source, /product\.description/);
-    assert.match(source, /publicMetadata/);
+    assert.match(source, /productMetadata\(product,/);
+  }
+});
+
+test("product SEO overrides independently and preserves paper fallback, social metadata and canonical", () => {
+  const paper = { category: "papers", name: "ورق", paperSpecifications: { nameEn: " Photo Paper " }, description: "" };
+  const path = "/papers/42-photo-paper";
+  const fallback = productMetadata(paper, path);
+  assert.equal(fallback.title, `Photo Paper | ${SITE_NAME}`);
+  assert.equal(fallback.description, "تفاصيل ومواصفات Photo Paper");
+  assert.deepEqual(productMetadata({ ...paper, seoTitle: " \t", seoDescription: null }, path), fallback);
+  const custom = productMetadata({ ...paper, seoTitle: `عنوان | ${SITE_NAME} | ${SITE_NAME}`, seoDescription: " وصف مستقل " }, path);
+  assert.equal(custom.title, `عنوان | ${SITE_NAME}`);
+  assert.equal(custom.description, "وصف مستقل");
+  assert.deepEqual(custom.alternates, fallback.alternates);
+  for (const social of [custom.openGraph, custom.twitter]) {
+    assert.equal(social.title, custom.title);
+    assert.equal(social.description, custom.description);
   }
 });
 
@@ -65,4 +82,18 @@ test("tested public page shells expose one intentional h1 per rendered route", (
   assert.match(home, /pageView === "maintenance"[\s\S]*?<h1 id="maintenance-page-title"/);
   assert.equal((lists.match(/<h1\b/g) || []).length, 1);
   assert.equal((categories.match(/<h1\b/g) || []).length, 1);
+});
+
+
+test("blank SEO preserves the exact legacy title in every product category", () => {
+  for (const category of ["printers", "inks", "laser_inks", "papers"]) {
+    const product = { category, name: `Name | ${SITE_NAME}`, description: "Existing description" };
+    for (const seoTitle of [undefined, null, "", "   "]) {
+      const result = productMetadata({ ...product, seoTitle }, "/fixture");
+      assert.equal(result.title, `${product.name} | ${SITE_NAME}`);
+      assert.equal(result.openGraph.title, result.title);
+      assert.equal(result.twitter.title, result.title);
+    }
+    assert.equal(productMetadata({ ...product, seoTitle: `Custom | ${SITE_NAME}` }, "/fixture").title, `Custom | ${SITE_NAME}`);
+  }
 });

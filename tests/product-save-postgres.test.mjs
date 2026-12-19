@@ -6,20 +6,23 @@ import { promisify } from "node:util";
 
 const exec = promisify(execFile);
 const testUrl = process.env.PRODUCT_SAVE_TEST_DATABASE_URL;
-const migrationUrl = new URL("../supabase/migrations/20261118090000_save_product_with_models.sql", import.meta.url);
+const migrationUrl = new URL("../supabase/migrations/20261217090000_add_product_seo_fields.sql", import.meta.url);
 
 test("the fresh setup installs the same atomic product save function and grants as the migration", async () => {
   const [migration, setup] = await Promise.all([
     readFile(migrationUrl, "utf8"),
     readFile(new URL("../supabase/setup.sql", import.meta.url), "utf8"),
   ]);
+  const normalizedSetup = setup.replaceAll("\r\n", "\n");
   const block = migration.slice(migration.indexOf("create or replace function"), migration.lastIndexOf("commit;")).trim();
-  assert.ok(setup.replaceAll("\r\n", "\n").includes(block.replaceAll("\r\n", "\n")));
+  assert.ok(normalizedSetup.includes(block.replaceAll("\r\n", "\n")));
+  assert.match(normalizedSetup, /revoke all on function public\.save_product_with_models\(jsonb, jsonb, boolean\) from public, anon, authenticated;/);
+  assert.match(normalizedSetup, /grant execute on function public\.save_product_with_models\(jsonb, jsonb, boolean\) to service_role;/);
 });
 
 test("PostgreSQL saves products, models and variants atomically and rejects unauthorized callers", {
   skip: !testUrl && "Requires psql and a disposable local product save database",
-}, async () => {
+}, async (t) => {
   const url = new URL(testUrl);
   assert.ok(["127.0.0.1", "localhost", "[::1]"].includes(url.hostname));
   assert.ok(["postgres:", "postgresql:"].includes(url.protocol));
@@ -41,7 +44,8 @@ test("PostgreSQL saves products, models and variants atomically and rejects unau
     });
     return stdout.trim();
   }
-  const literal = (value) => `'${JSON.stringify(value).replaceAll("'", "''")}'::jsonb`;
+  // Pass ASCII arguments to psql even on Windows code pages that cannot encode Arabic.
+  const literal = (value) => `convert_from(decode('${Buffer.from(JSON.stringify(value)).toString("hex")}', 'hex'), 'UTF8')::jsonb`;
   const product = (id, name) => ({
     id, name, family: "", category: "laser_inks", image: "/ink.webp", type: "", size: "",
     description: "", features: [], sort_order: 8,
@@ -56,6 +60,7 @@ test("PostgreSQL saves products, models and variants atomically and rejects unau
 
   // The caller must provision roles and schema on an empty disposable database first.
   assert.equal(await sql("select count(*) from public.products"), "0");
+  t.after(() => sql("delete from public.products where id in (101, 102, 103, 104, 201, 202, 203, 204, 301, 302, 303, 304)"));
   for (const role of ["anon", "authenticated"]) {
     await assert.rejects(sql(call(product(101, "Forbidden"), models, true), role), { message: "42501" });
   }
@@ -104,4 +109,71 @@ test("PostgreSQL saves products, models and variants atomically and rejects unau
   const added = await Promise.all([103, 104].map(async (id) =>
     JSON.parse(await sql(call(product(id, `New ${id}`), models, true)))));
   assert.deepEqual(added.map((p) => p.home_display_order).sort((a, b) => a - b), [1, 2]);
+
+  for (const [index, category] of ["ecotank", "inks", "laser_inks", "papers"].entries()) {
+    await t.test(`legacy RPC create and update for ${category}`, async () => {
+      const legacy = {
+        ...product(201 + index, "منتج اختباري"),
+        category, description: "وصف مستقل", features: ["ميزة"],
+        specifications: category === "papers" ? { weightGsm: 90 } : { brand: "Fixture" },
+        printer_page_content: ["ecotank", "papers"].includes(category)
+          ? { detailedDescription: "محتوى محفوظ" } : null,
+      };
+      const created = JSON.parse(await sql(call(legacy, models, true)));
+      assert.equal(created.seo_title, null);
+      assert.equal(created.seo_description, null);
+      const [savedModel] = created.product_models;
+      const updatedModels = [{
+        ...models[0], id: savedModel.id, model: "Updated model",
+        variants: [{
+          ...models[0].variants[0], id: savedModel.product_model_variants[0].id,
+        }],
+      }];
+      const updated = JSON.parse(await sql(call({ ...legacy, name: "اسم محدث" }, updatedModels)));
+      assert.equal(updated.name, "اسم محدث");
+      for (const key of ["id", "category", "image", "description", "features", "specifications", "printer_page_content"]) {
+        assert.deepEqual(updated[key], legacy[key]);
+      }
+      assert.equal(updated.product_models[0].model, "Updated model");
+      assert.equal(updated.product_models[0].id, savedModel.id);
+      assert.equal(updated.product_models[0].product_model_variants[0].id, savedModel.product_model_variants[0].id);
+      const beforeFailure = await sql(snapshot(legacy.id));
+      await assert.rejects(sql(call({ ...legacy, name: "Invalid update" }, [
+        ...updatedModels, { model: "Invalid", availability: "invalid" },
+      ])), { message: "23514" });
+      assert.equal(await sql(snapshot(legacy.id)), beforeFailure);
+    });
+    await t.test(`SEO persistence and clearing for ${category}`, async () => {
+      const legacy = { ...product(301 + index, "Synthetic SEO fixture"), category };
+      const title = "عنوان الطابعة";
+      const description = "وصف عربي للطباعة";
+      const created = JSON.parse(await sql(call({
+        ...legacy, seo_title: ` ${title} `, seo_description: description,
+      }, models, true)));
+      const [savedModel] = created.product_models;
+      const existingModels = [{
+        ...models[0], id: savedModel.id,
+        variants: [{ ...models[0].variants[0], id: savedModel.product_model_variants[0].id }],
+      }];
+      const fields = (row) => [row.seo_title, row.seo_description];
+      const save = async (patch) => fields(JSON.parse(await sql(call({ ...legacy, ...patch }, existingModels))));
+      assert.deepEqual(fields(created), [title, description]);
+      assert.deepEqual(await save({}), [title, description]);
+      assert.deepEqual(await save({ seo_title: null }), [null, description]);
+      assert.deepEqual(await save({ seo_title: title, seo_description: "" }), [title, null]);
+      assert.deepEqual(await save({ seo_description: description }), [title, description]);
+      await Promise.all([
+        save({ seo_title: "Concurrent title" }),
+        save({ seo_description: "Concurrent description" }),
+      ]);
+      const beforeFailure = await sql(snapshot(legacy.id));
+      const [persisted] = JSON.parse(beforeFailure);
+      assert.deepEqual(fields(persisted), ["Concurrent title", "Concurrent description"]);
+      await assert.rejects(sql(call({ ...legacy, seo_title: "Rolled back" }, [
+        ...existingModels, { model: "Invalid", availability: "invalid" },
+      ])), { message: "23514" });
+      assert.equal(await sql(snapshot(legacy.id)), beforeFailure);
+      assert.deepEqual(await save({ seo_title: "\t\u00a0\u2003\n" }), [null, "Concurrent description"]);
+    });
+  }
 });

@@ -2,6 +2,7 @@ import { categoryImageDefinitions } from "../../site-defaults";
 // Admin login rate limits are server-controlled RPC policy, not site settings.
 // Deliberately keep limiter tables/limits out of every client payload allowlist.
 import { isPrinterCategory } from "../../printer-categories";
+import { PRODUCT_SEO_LIMITS } from "../../seo";
 import { LASER_INK_CATEGORY, LASER_INK_COLOR_MODES, LASER_INK_TYPE } from "../../laser-inks";
 import {
   AdminValidationError,
@@ -17,7 +18,7 @@ import {
   strictStringArray,
 } from "../admin-validation";
 
-const productKeys = ["id", "slug", "name", "family", "image", "images", "category", "printerCategory", "type", "size", "badge", "price", "description", "features", "specifications", "printerPageContent", "paperPageContent", "paperSpecifications", "inkSpecifications", "specificationsSourceUrl", "specificationsVerifiedAt", "sortOrder", "homeDisplayOrder", "models"];
+const productKeys = ["id", "slug", "name", "family", "image", "images", "category", "printerCategory", "type", "size", "badge", "price", "description", "seoTitle", "seoDescription", "features", "specifications", "printerPageContent", "paperPageContent", "paperSpecifications", "inkSpecifications", "specificationsSourceUrl", "specificationsVerifiedAt", "sortOrder", "homeDisplayOrder", "models"];
 const productModelKeys = ["id", "productId", "model", "partNumber", "color", "compatibility", "availability", "price", "image", "sortOrder", "isActive", "variants"];
 const productModelVariantKeys = ["id", "productModelId", "color", "partNumber", "availability", "image", "sortOrder", "isActive"];
 const settingsKeys = ["logoImage", "featureEyebrow", "featureTitle", "featureDescription", "featureImage", "maintenanceTitle", "maintenanceDescription", "contactKicker", "contactTitle", "address", "salesPhone", "customerServicePhone", "generalWhatsapp", "workDays", "workHours", "workWeekdays", "workStartTime", "workEndTime", "categoryImages", "productPurchaseBenefits"];
@@ -100,6 +101,16 @@ function validatePageContent(value: unknown, label: string) {
 export function validateProductPayload(value: unknown, { requireModels = false } = {}) {
   const wrapper = strictObject(value, ["product"], "طلب المنتج");
   const product = strictObject(wrapper.product, productKeys, "المنتج");
+  for (const [key, limit, label] of [
+    ["seoTitle", PRODUCT_SEO_LIMITS.title, "عنوان SEO"],
+    ["seoDescription", PRODUCT_SEO_LIMITS.description, "وصف SEO"],
+  ] as const) {
+    const value = product[key];
+    if (value === undefined || value === null) continue;
+    if (typeof value !== "string" || value.length > limit || value.includes("\0")) {
+      throw new AdminValidationError(`${label} يجب أن يكون نصًا لا يتجاوز ${limit} حرفًا`);
+    }
+  }
   positiveInteger(product.id, "معرّف المنتج");
   requiredString(product.name, "اسم المنتج", 180);
   const category = requiredString(product.category, "الفئة", 80);

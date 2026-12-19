@@ -3,6 +3,7 @@
 
 import { ChangeEvent, FormEvent, MouseEvent as ReactMouseEvent, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import ProductSeoEditor from "./product-seo-editor";
 import { MAX_IMAGE_UPLOAD_BYTES, isSupportedImageMimeType } from "../../lib/image-file-validation";
 import { MEDIA_PROXY_PATH_PREFIX, normalizeMediaUrl } from "../../lib/media-url";
 import { optimizeImageForUpload } from "../image-upload-optimizer";
@@ -936,6 +937,7 @@ export default function AdminDashboard({ userName, signOutPath }: { userName: st
         }}>{PRICE_MODE_OPTIONS.map((mode) => <option key={mode.value} value={mode.value}>{mode.label}</option>)}</select></label></div>}
         {!isLaserInkCategory(productForm.category) && priceMode === "fixed" && <label>السعر المحدد<input value={productForm.price ?? ""} onChange={(e) => updateProductForm({ price: e.target.value })} placeholder="أدخل السعر كما سيظهر للزبون" /></label>}
         <label>الوصف القصير<textarea value={productForm.description} aria-invalid={productForm.description.length > 160} onChange={(e) => updateProductForm({ description: e.target.value })} /><span className={productForm.description.length > 160 ? "description-counter over-limit" : "description-counter"}>{productForm.description.length} / 160 حرفاً</span>{productForm.description.length > 160 && <span className="admin-field-error" role="alert">الوصف يتجاوز الحد الأقصى المسموح وهو 160 حرفاً.</span>}</label>
+        <ProductSeoEditor product={productForm} onChange={updateProductForm} />
         {!isInkCategory(productForm.category) && <label>المميزات القديمة، افصل بفاصلة <small>للتوافق مع المنتجات الحالية فقط</small><input value={featuresText} onChange={(e) => updateProductFeatures(e.target.value)} /></label>}
         {isInkCategory(productForm.category)
           ? <InkImagesEditor

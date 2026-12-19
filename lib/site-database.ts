@@ -70,6 +70,8 @@ type ProductRow = {
   badge: string | null;
   price: string | null;
   description: string;
+  seo_title?: string | null;
+  seo_description?: string | null;
   features: unknown;
   specifications: unknown | null;
   printer_page_content?: unknown;
@@ -302,6 +304,8 @@ function productToRow(product: StoredProduct, index: number): ProductRow {
     badge: product.badge || null,
     price: product.price || null,
     description: product.description,
+    ...(product.seoTitle !== undefined && { seo_title: product.seoTitle }),
+    ...(product.seoDescription !== undefined && { seo_description: product.seoDescription }),
     features: product.features,
     specifications: product.category === "papers"
       ? { ...(product.paperSpecifications ?? {}), images: product.images ?? product.paperSpecifications?.images ?? (product.image ? [product.image] : []) }
@@ -344,6 +348,8 @@ function productFromRow(row: ProductRow): StoredProduct {
     badge: row.badge || undefined,
     price: row.price || undefined,
     description: row.description,
+    ...(row.seo_title !== undefined && { seoTitle: row.seo_title }),
+    ...(row.seo_description !== undefined && { seoDescription: row.seo_description }),
     features: normalizeFeatures(row.features),
     specifications: category === "printers" ? normalizePrinterSpecifications(row.specifications) : undefined,
     printerPageContent: category === "printers" && hasPrinterPageContent(storedPrinterPageContent)

@@ -12,7 +12,7 @@ import type { StoredProduct } from "../../site-defaults";
 import { getPrinterSlug } from "../product-slug";
 import ProductGallery from "../../product-gallery";
 import { isPublicCategoryEnabled } from "../../public-categories";
-import { publicMetadata } from "../../seo";
+import { productMetadata } from "../../seo";
 import { productPriceLabel } from "../../product-commerce";
 import ProductFavoriteButton from "../../product-favorite-button";
 import StorefrontFooter from "../../storefront-footer";
@@ -44,12 +44,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const product = await getPrinter(slug);
   if (!product) return {};
-  return publicMetadata({
-    title: `${product.name} | وكالة إسحاق العالمية`,
-    description: product.description || `تفاصيل ومواصفات ${product.name}`,
-    path: `/printers/${slug}`,
-    image: product.image || undefined,
-  });
+  return productMetadata(product, `/printers/${slug}`, product.image || undefined);
 }
 
 export default async function PrinterDetailsPage({ params, searchParams }: PageProps) {

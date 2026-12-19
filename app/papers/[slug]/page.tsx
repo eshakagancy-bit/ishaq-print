@@ -11,7 +11,7 @@ import ProductGallery from "../../product-gallery";
 import type { StoredProduct } from "../../site-defaults";
 import { getPaperSlug } from "../product-slug";
 import { isPublicCategoryEnabled } from "../../public-categories";
-import { publicMetadata } from "../../seo";
+import { productMetadata } from "../../seo";
 import { productPriceLabel } from "../../product-commerce";
 import ProductFavoriteButton from "../../product-favorite-button";
 import StorefrontFooter from "../../storefront-footer";
@@ -37,13 +37,7 @@ function whatsappLink(product: StoredProduct) {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const product = await getPaper(slug);
-  const title = product?.paperSpecifications?.nameEn?.trim() || product?.name;
-  return product ? publicMetadata({
-    title: `${title} | وكالة إسحاق العالمية`,
-    description: product.description || `تفاصيل ومواصفات ${title}`,
-    path: `/papers/${slug}`,
-    image: product.images?.[0] || product.image || undefined,
-  }) : {};
+  return product ? productMetadata(product, `/papers/${slug}`, product.images?.[0] || product.image || undefined) : {};
 }
 
 export default async function PaperDetailsPage({ params, searchParams }: PageProps) {

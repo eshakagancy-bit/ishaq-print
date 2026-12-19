@@ -137,6 +137,8 @@ export type StoredProduct = {
   badge?: string;
   price?: string;
   description: string;
+  seoTitle?: string | null;
+  seoDescription?: string | null;
   features: string[];
   specifications?: PrinterSpecifications;
   printerPageContent?: PrinterPageContent;

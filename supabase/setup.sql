@@ -498,6 +498,11 @@ grant execute on function public.consume_admin_login_attempt(text) to service_ro
 
 
 -- Save one product and its full model/variant list in the caller's transaction.
+alter table public.products
+  add column if not exists seo_title text,
+  add column if not exists seo_description text;
+
+
 create or replace function public.save_product_with_models(
   p_product jsonb, p_models jsonb, p_create boolean
 ) returns jsonb
@@ -506,6 +511,7 @@ as $$
 declare
   incoming public.products%rowtype;
   saved public.products%rowtype;
+  seo_whitespace constant text := U&'\0009\000A\000B\000C\000D\0020\00A0\1680\2000\2001\2002\2003\2004\2005\2006\2007\2008\2009\200A\2028\2029\202F\205F\3000\FEFF';
   printer_categories constant text[] := array['printers', 'workforce', 'ecotank', 'ecotank-6-color', 'lq'];
   order_categories text[];
 begin
@@ -529,6 +535,9 @@ begin
     raise exception 'Invalid product model list' using errcode = '22023';
   end if;
 
+  incoming.seo_title := nullif(btrim(incoming.seo_title, seo_whitespace), '');
+  incoming.seo_description := nullif(btrim(incoming.seo_description, seo_whitespace), '');
+
   if p_create then
     if incoming.home_display_order is null then
       order_categories := case
@@ -547,13 +556,13 @@ begin
     insert into public.products (
       id, name, family, image, category, type, size, badge, price, description, features,
       specifications, printer_page_content, specifications_source_url, specifications_verified_at,
-      sort_order, home_display_order
+      sort_order, home_display_order, seo_title, seo_description
     ) values (
       incoming.id, incoming.name, incoming.family, incoming.image, incoming.category,
       incoming.type, incoming.size, incoming.badge, incoming.price, incoming.description,
       incoming.features, incoming.specifications, incoming.printer_page_content,
       incoming.specifications_source_url, incoming.specifications_verified_at,
-      incoming.sort_order, incoming.home_display_order
+      incoming.sort_order, incoming.home_display_order, incoming.seo_title, incoming.seo_description
     ) returning * into saved;
   else
     -- The update locks this product until model synchronization and the response
@@ -567,6 +576,9 @@ begin
       specifications_source_url = incoming.specifications_source_url,
       specifications_verified_at = incoming.specifications_verified_at,
       sort_order = incoming.sort_order, home_display_order = incoming.home_display_order,
+      -- Test key presence independently to distinguish omission from explicit clearing.
+      seo_title = case when p_product ? 'seo_title' then incoming.seo_title else p.seo_title end,
+      seo_description = case when p_product ? 'seo_description' then incoming.seo_description else p.seo_description end,
       updated_at = clock_timestamp()
     where p.id = incoming.id
     returning p.* into saved;

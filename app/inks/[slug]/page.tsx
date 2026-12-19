@@ -9,7 +9,7 @@ import { specialistWhatsappHref } from "../../contact-links";
 import { buildInkSpecificationRows } from "../../ink-specifications";
 import type { StoredProduct } from "../../site-defaults";
 import { isPublicCategoryEnabled } from "../../public-categories";
-import { publicMetadata } from "../../seo";
+import { productMetadata } from "../../seo";
 import { productPriceLabel } from "../../product-commerce";
 import ProductFavoriteButton from "../../product-favorite-button";
 import StorefrontFooter from "../../storefront-footer";
@@ -38,12 +38,7 @@ function whatsappLink(product: StoredProduct) {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const product = await getInk(slug);
-  return product ? publicMetadata({
-    title: `${product.name} | وكالة إسحاق العالمية`,
-    description: product.description || `تفاصيل ومواصفات ${product.name}`,
-    path: `/inks/${slug}`,
-    image: product.images?.[0] || product.image || undefined,
-  }) : {};
+  return product ? productMetadata(product, `/inks/${slug}`, product.images?.[0] || product.image || undefined) : {};
 }
 
 export default async function InkDetailsPage({ params, searchParams }: PageProps) {

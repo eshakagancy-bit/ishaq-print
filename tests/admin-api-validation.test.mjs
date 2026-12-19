@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { registerHooks } from "node:module";
 import {
   AdminValidationError,
   enumValue,
@@ -10,6 +11,44 @@ import {
   strictObject,
   strictStringArray,
 } from "../app/api/admin-validation.ts";
+
+test("legacy product create and update bodies validate in all four categories", async () => {
+  // Next resolves extensionless TypeScript imports, including names shared with route folders.
+  const hook = registerHooks({
+    resolve(specifier, context, next) {
+      try {
+        return next(specifier, context);
+      } catch (error) {
+        if (!specifier.startsWith(".") || !["ERR_MODULE_NOT_FOUND", "ERR_UNSUPPORTED_DIR_IMPORT"].includes(error.code)) throw error;
+        return next(`${specifier}.ts`, context);
+      }
+    },
+  });
+  let validateProductPayload;
+  let LASER_INK_TYPE;
+  try {
+    ({ validateProductPayload } = await import("../app/api/site/validation.ts"));
+    ({ LASER_INK_TYPE } = await import("../app/laser-inks.ts"));
+  } finally {
+    hook.deregister();
+  }
+  for (const category of ["printers", "inks", "laser_inks", "papers"]) {
+    const product = {
+      id: 51, category, name: "منتج اختباري", family: "", image: "/fixture.webp",
+      type: "", size: "", description: "وصف المنتج", features: ["ميزة"],
+      ...(category === "laser_inks" ? {
+        inkSpecifications: { brand: "Fixture", inkType: LASER_INK_TYPE, colorMode: "black", variants: [] },
+      } : {}),
+    };
+    const model = { model: "Fixture model", partNumber: "TEST-1", availability: "on_request", sortOrder: 0, isActive: true };
+    assert.doesNotThrow(() => validateProductPayload({ product }));
+    assert.throws(() => validateProductPayload({ product }, { requireModels: true }), AdminValidationError);
+    assert.doesNotThrow(() => validateProductPayload({ product: { ...product, models: [model] } }, { requireModels: true }));
+    assert.throws(() => validateProductPayload({
+      product: { ...product, models: [model, { ...model, model: model.model.toUpperCase() }] },
+    }, { requireModels: true }), AdminValidationError);
+  }
+});
 
 test("strict admin validation accepts allowlisted payloads and rejects mass assignment", () => {
   assert.deepEqual(strictObject({ id: 7, name: "منتج" }, ["id", "name"], "المنتج"), { id: 7, name: "منتج" });
